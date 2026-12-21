@@ -1,0 +1,13 @@
+{
+  "_uitleg": "Prototype-data. Zelfde vorm als Shopify product-JSON (prijs in centen). In Shopify komt dit uit Liquid (collection 'formations'). variant_id = null tot we de echte ids hebben.",
+  "modules": [
+    {"nr": "01", "handle": "jupes", "title": "Jupes", "price": 32000, "variant_id": null, "url": "#", "accent": "#C99A9A", "requires": [], "front": "img/carnets/C01.webp", "back": "img/carnets/B01.webp", "reveal": "img/reveal/J01.webp", "garment": "la jupe"},
+    {"nr": "02", "handle": "hauts-robes", "title": "Hauts & robes", "price": 45000, "variant_id": null, "url": "#", "accent": "#9DAE98", "requires": [], "front": "img/carnets/C02.webp", "back": "img/carnets/B02.webp", "reveal": "img/reveal/R02.webp", "garment": "la robe"},
+    {"nr": "03", "handle": "pantalons-combinaisons", "title": "Pantalons & combinaisons", "price": 38000, "variant_id": null, "url": "#", "accent": "#7F93AE", "requires": ["01"], "front": "img/carnets/C03.webp", "back": "img/carnets/B03.webp", "reveal": "img/reveal/R03.webp", "garment": "le pantalon"},
+    {"nr": "04", "handle": "vestes-manteaux", "title": "Vestes & manteaux", "price": 35000, "variant_id": null, "url": "#", "accent": "#B48A5E", "requires": ["01"], "front": "img/carnets/C04.webp", "back": "img/carnets/B04.webp", "reveal": "img/reveal/R04.webp", "garment": "la veste"},
+    {"nr": "05", "handle": "tenues-de-soiree", "title": "Tenues de soirée", "price": 38500, "variant_id": null, "url": "#", "accent": "#7A2E3A", "requires": ["01"], "front": "img/carnets/C05.webp", "back": "img/carnets/B05.webp", "reveal": "img/reveal/R05.webp", "garment": "la robe du soir"},
+    {"nr": "06", "handle": "tenues-traditionnelles", "title": "Tenues traditionnelles", "price": 42000, "variant_id": null, "url": "#", "accent": "#C7A15B", "requires": ["01", "02"], "front": "img/carnets/C06.webp", "back": "img/carnets/B06.webp", "reveal": "img/reveal/R06.webp", "garment": "le caftan"}
+  ],
+  "bundle": {"title": "Tous les modules", "price": 207450, "discount_label": "−10 %", "variant_id": null},
+  "mini": {"title": "Mini Formation", "price": 49000, "price_with_coaching": 69000, "variant_id": null}
+}

@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en" class="bg-nacht">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <meta name="robots" content="noindex" />
+    <title>HIJOY — Dream Garden · Hero</title>
+    <meta name="description" content="HIJOY Dream Garden — one scroll through the whole garden: eight scenes, one dream." />
+
+    <!-- Intro-startstaat: alleen als beweging toegestaan is -->
+    <script>
+      if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.documentElement.setAttribute("data-intro", "");
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Italiana&family=Manrope:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              nacht: "#050505",
+              warmzwart: "#0D0A08",
+              ivoor: "#F2EDE4",
+              grijs: "#9A938A",
+              koraal: "#D9634A",
+              oker: "#C9A24A",
+              olijf: "#4B5232",
+            },
+            fontFamily: {
+              logo: ['"Cinzel"', "serif"],
+              display: ['"Italiana"', '"Bodoni Moda"', "serif"],
+              serif: ['"Cormorant Garamond"', "Georgia", "serif"],
+              sans: ['"Manrope"', "system-ui", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body class="overflow-x-hidden bg-nacht font-sans text-ivoor antialiased selection:bg-koraal/40">
+    <!-- =========================================================
+         HEADER — vast logo
+         ========================================================= -->
+    <header class="pointer-events-none fixed inset-x-0 top-0 z-50">
+      <div class="absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-nacht/70 to-transparent" aria-hidden="true"></div>
+      <div class="relative flex justify-center px-4 pt-5 md:pt-7">
+        <a href="#hero" class="pointer-events-auto flex flex-col items-center gap-3 focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-8 focus-visible:outline-ivoor" aria-label="HIJOY — back to top">
+          <span class="pl-[0.35em] font-logo text-lg tracking-[0.35em] md:text-xl">HIJOY</span>
+          <span class="h-px w-16 bg-ivoor/50" aria-hidden="true"></span>
+        </a>
+        <a
+          href="index.html"
+          class="pointer-events-auto absolute right-4 top-6 text-[0.65rem] uppercase tracking-[0.2em] text-ivoor/80 transition-colors hover:text-koraal md:right-8 md:top-8 focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-ivoor"
+          >Full site</a
+        >
+      </div>
+    </header>
+
+    <main>
+      <!-- =========================================================
+           HERO — acht scènes in één gepinde sectie (md+)
+           Mobiel: de scènes staan onder elkaar (geen pin)
+           ========================================================= -->
+      <section id="hero" class="relative flex flex-col bg-nacht md:block md:h-svh md:overflow-hidden" aria-labelledby="hero-titel">
+
+        <!-- ---------- Scène 1 — marmeren gezicht (gelaagd) ---------- -->
+        <div data-scene="1" class="order-1 relative h-svh overflow-hidden md:absolute md:inset-0 md:z-10">
+          <div class="absolute left-[-18vw] top-0 aspect-[1448/1086] w-[175vw] sm:left-[-10vw] sm:w-[130vw] md:left-1/2 md:top-1/2 md:w-[max(100vw,133.4svh)] md:-translate-x-1/2 md:-translate-y-1/2" aria-hidden="true">
+            <div data-laag="boven" data-diepte="10" class="absolute left-[53.87%] top-0 h-[51.57%] w-[46.13%] origin-top-right">
+              <div data-lus class="h-full w-full origin-top-right">
+                <img src="img/webp/hero-rechts-boven.webp" srcset="img/webp/hero-rechts-boven-half.webp 334w, img/webp/hero-rechts-boven.webp 668w" sizes="(min-width: 768px) 46vw, 80vw" width="668" height="560" alt="" fetchpriority="high" decoding="async" class="h-full w-full" />
+              </div>
+            </div>
+            <div data-laag="onder" data-diepte="14" class="absolute left-[53.87%] top-[51.57%] h-[48.43%] w-[46.13%] origin-bottom-right">
+              <div data-lus class="h-full w-full origin-bottom-right">
+                <img src="img/webp/hero-rechts-onder.webp" srcset="img/webp/hero-rechts-onder-half.webp 334w, img/webp/hero-rechts-onder.webp 668w" sizes="(min-width: 768px) 46vw, 80vw" width="668" height="526" alt="" fetchpriority="high" decoding="async" class="h-full w-full" />
+              </div>
+            </div>
+            <div data-laag="links" data-diepte="6" class="absolute left-0 top-0 h-full w-[53.87%] origin-left">
+              <div data-lus class="h-full w-full origin-left">
+                <img id="gezicht" src="img/webp/hero-links.webp" srcset="img/webp/hero-links-half.webp 390w, img/webp/hero-links.webp 780w" sizes="(min-width: 768px) 54vw, 90vw" width="780" height="1086" alt="" fetchpriority="high" decoding="async" class="h-full w-full origin-[20%_30%]" />
+              </div>
+            </div>
+          </div>
+
+          <div class="absolute inset-x-0 bottom-0 h-3/5 bg-gradient-to-t from-nacht via-nacht/85 to-transparent lg:hidden" aria-hidden="true"></div>
+
+          <div class="absolute inset-x-0 bottom-[9svh] px-6 text-center sm:px-12 lg:inset-x-auto lg:bottom-auto lg:left-[42%] lg:top-1/2 lg:-translate-y-1/2 lg:px-0 lg:text-left">
+            <div id="hero-tekst">
+              <h1 id="hero-titel" class="font-display text-[clamp(2rem,8.4vw,3.5rem)] uppercase leading-none lg:text-[clamp(2.75rem,5.5vw,5.5rem)]">
+                <span data-titel-regel class="block lg:whitespace-nowrap [html[data-intro]_&]:opacity-0">Dress the dream</span>
+                <span data-titel-regel class="block lg:whitespace-nowrap [html[data-intro]_&]:opacity-0">before it wakes</span>
+              </h1>
+              <p data-reveal class="mx-auto mt-6 max-w-[26rem] text-xs uppercase leading-relaxed tracking-[0.08em] text-ivoor/80 lg:mx-0 [html[data-intro]_&]:opacity-0">
+                Garments grown from midnight gardens — tailored, botanical, made to be remembered.
+              </p>
+              <a
+                href="#scene-5"
+                id="ontdek"
+                data-reveal
+                class="mt-8 inline-flex h-11 items-center gap-3 rounded-[2px] bg-ivoor px-6 text-xs font-medium uppercase tracking-[0.12em] text-nacht transition-colors hover:bg-koraal hover:text-ivoor focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-ivoor [html[data-intro]_&]:opacity-0"
+              >
+                Explore the dream
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7" /><path d="M7 7h10v10" /></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Scroll-hint (desktop) -->
+          <p id="scroll-hint" class="absolute bottom-16 left-1/2 hidden -translate-x-1/2 text-[0.6rem] uppercase tracking-[0.3em] text-grijs md:block [html[data-intro]_&]:opacity-0">Scroll</p>
+        </div>
+
+        <!-- ---------- Scène 3 — citroenen (ligt onder scène 2) ---------- -->
+        <figure data-scene="3" class="order-3 relative overflow-hidden md:absolute md:inset-0 md:z-20">
+          <div class="relative aspect-[1448/1086] w-full md:absolute md:left-1/2 md:top-1/2 md:w-[max(100vw,133.4svh)] md:-translate-x-1/2 md:-translate-y-1/2">
+            <div data-beeld class="absolute inset-0">
+              <img src="img/webp/hero-citroenen-half.webp" srcset="img/webp/hero-citroenen-half.webp 724w, img/webp/hero-citroenen.webp 1448w" sizes="100vw" width="1448" height="1086" alt="" aria-hidden="true" loading="lazy" decoding="async" class="h-full w-full object-cover" />
+            </div>
+          </div>
+          <figcaption data-bijschrift class="px-6 py-10 md:[text-shadow:0_2px_18px_rgba(5,5,5,0.85)] md:absolute md:right-[12%] md:top-1/2 md:max-w-sm md:-translate-y-1/2 md:p-0">
+            <span class="text-[0.65rem] uppercase tracking-[0.2em] text-grijs">Chapter II</span>
+            <span class="mt-3 block font-display text-4xl leading-tight md:text-5xl">Citrus at midnight</span>
+            <span class="mt-4 block text-sm leading-relaxed text-grijs">Lemons and orange blossom, picked by moonlight and printed on silk.</span>
+          </figcaption>
+        </figure>
+
+        <!-- ---------- Scène 2 — het kader ademt (twee helften) ---------- -->
+        <figure data-scene="2" class="order-2 relative overflow-hidden md:absolute md:inset-0 md:z-30">
+          <div class="relative aspect-[1448/1086] w-full md:absolute md:left-1/2 md:top-1/2 md:w-[max(100vw,133.4svh)] md:-translate-x-1/2 md:-translate-y-1/2" aria-hidden="true">
+            <div data-helft="links" class="absolute left-0 top-0 h-full w-[59.39%]">
+              <img src="img/webp/variant-links-half.webp" srcset="img/webp/variant-links-half.webp 430w, img/webp/variant-links.webp 860w" sizes="60vw" width="860" height="1086" alt="" loading="lazy" decoding="async" class="h-full w-full" />
+            </div>
+            <div data-helft="rechts" class="absolute left-[48.34%] top-0 h-full w-[51.66%]">
+              <img src="img/webp/variant-rechts-half.webp" srcset="img/webp/variant-rechts-half.webp 374w, img/webp/variant-rechts.webp 748w" sizes="52vw" width="748" height="1086" alt="" loading="lazy" decoding="async" class="h-full w-full" />
+            </div>
+          </div>
+          <figcaption data-bijschrift class="px-6 py-10 md:[text-shadow:0_2px_18px_rgba(5,5,5,0.85)] md:absolute md:left-[46%] md:top-1/2 md:max-w-sm md:-translate-y-1/2 md:p-0">
+            <span class="text-[0.65rem] uppercase tracking-[0.2em] text-grijs">Chapter I</span>
+            <span class="mt-3 block font-display text-4xl leading-tight md:text-5xl">The garden breathes</span>
+            <span class="mt-4 block text-sm leading-relaxed text-grijs">Stone and lily, star and moth — every piece begins as a still life that refuses to stay still.</span>
+          </figcaption>
+        </figure>
+
+        <!-- ---------- Scène 4 — oogbloem ---------- -->
+        <figure data-scene="4" class="order-4 relative overflow-hidden bg-nacht md:absolute md:inset-0 md:z-40">
+          <div class="relative aspect-[1448/1086] w-full md:absolute md:left-1/2 md:top-1/2 md:w-[max(100vw,133.4svh)] md:-translate-x-1/2 md:-translate-y-1/2">
+            <div data-beeld class="absolute inset-0 origin-[64%_57%]">
+              <img src="img/webp/oogbloem-half.webp" srcset="img/webp/oogbloem-half.webp 724w, img/webp/oogbloem.webp 1448w" sizes="100vw" width="1448" height="1086" alt="A coral dahlia with a human eye at its heart." loading="lazy" decoding="async" class="h-full w-full object-cover" />
+            </div>
+          </div>
+          <div class="pointer-events-none absolute inset-0 hidden bg-[radial-gradient(ellipse_at_64%_57%,transparent_45%,rgba(5,5,5,0.8)_100%)] md:block" aria-hidden="true"></div>
+          <figcaption data-bijschrift class="px-6 py-10 md:[text-shadow:0_2px_18px_rgba(5,5,5,0.85)] md:absolute md:bottom-[10%] md:left-[6%] md:max-w-xs md:p-0">
+            <span class="text-[0.65rem] uppercase tracking-[0.2em] text-grijs md:text-ivoor/70">Chapter III</span>
+            <span class="mt-3 block font-display text-4xl leading-tight md:text-5xl">The garden is watching</span>
+          </figcaption>
+        </figure>
+
+        <!-- ---------- Scène 5 — lookbook: zetel + man ---------- -->
+        <figure id="scene-5" data-scene="5" class="order-5 relative overflow-hidden bg-nacht md:absolute md:inset-0 md:z-50">
+          <div class="relative aspect-[1448/1086] w-full md:absolute md:left-1/2 md:top-0 md:w-[max(100vw,133.4svh)] md:-translate-x-1/2">
+            <div data-beeld class="absolute inset-0 origin-[75%_0%]">
+              <img src="img/webp/lookbook-modellen-half.webp" srcset="img/webp/lookbook-modellen-half.webp 724w, img/webp/lookbook-modellen.webp 1448w" sizes="100vw" width="1448" height="1086" alt="A woman in a lily-print headscarf and ivory silk blouse sits in an olive velvet chair; beside her a man in a floral oversized blazer." loading="lazy" decoding="async" class="h-full w-full object-cover" />
+            </div>
+          </div>
+          <div class="pointer-events-none absolute inset-x-0 bottom-0 hidden h-1/3 bg-gradient-to-t from-nacht/90 to-transparent md:block" aria-hidden="true"></div>
+          <figcaption data-bijschrift class="px-6 py-10 md:[text-shadow:0_2px_18px_rgba(5,5,5,0.85)] md:absolute md:bottom-[8%] md:right-[5%] md:max-w-xs md:p-0 md:text-right">
+            <span class="text-[0.65rem] uppercase tracking-[0.2em] text-grijs md:text-ivoor/70">Lookbook · Look I &amp; II</span>
+            <span class="mt-3 block font-serif text-3xl font-light leading-tight md:text-4xl">The Velvet Chair</span>
+            <span class="mt-2 block text-xs leading-relaxed text-grijs md:text-ivoor/70">Silk blouse · Lily palazzo · Oversized blazer</span>
+          </figcaption>
+        </figure>
+
+        <!-- ---------- Scène 6 — donkere overgang (borstbeeld) ---------- -->
+        <figure data-scene="6" class="order-6 relative overflow-hidden bg-nacht md:absolute md:inset-0 md:z-[60]">
+          <div class="relative aspect-[1448/1086] w-full md:absolute md:left-1/2 md:top-1/2 md:w-[max(100vw,133.4svh)] md:-translate-x-1/2 md:-translate-y-1/2">
+            <div data-beeld class="absolute inset-0 origin-bottom-left">
+              <img src="img/webp/lookbook-overgang-half.webp" srcset="img/webp/lookbook-overgang-half.webp 724w, img/webp/lookbook-overgang.webp 1448w" sizes="100vw" width="1448" height="1086" alt="" aria-hidden="true" loading="lazy" decoding="async" class="h-full w-full object-cover" />
+            </div>
+          </div>
+          <figcaption data-bijschrift class="px-6 py-10 md:[text-shadow:0_2px_18px_rgba(5,5,5,0.85)] md:absolute md:left-[50%] md:top-1/2 md:max-w-sm md:-translate-y-1/2 md:p-0">
+            <span class="text-[0.65rem] uppercase tracking-[0.2em] text-grijs">Interlude</span>
+            <span class="mt-3 block font-display text-4xl leading-tight md:text-5xl">Between dusk and dawn</span>
+            <span class="mt-4 block text-sm leading-relaxed text-grijs">A marble memory, a tulip still closed. The night changes its clothes.</span>
+          </figcaption>
+        </figure>
+
+        <!-- ---------- Scène 7 — lookbook: fiets ---------- -->
+        <figure data-scene="7" class="order-7 relative overflow-hidden bg-nacht md:absolute md:inset-0 md:z-[70]">
+          <div class="relative aspect-[1448/1086] w-full md:absolute md:left-1/2 md:top-0 md:w-[max(100vw,133.4svh)] md:-translate-x-1/2">
+            <div data-beeld class="absolute inset-0 origin-[60%_0%]">
+              <img src="img/webp/lookbook-fiets-half.webp" srcset="img/webp/lookbook-fiets-half.webp 724w, img/webp/lookbook-fiets.webp 1448w" sizes="100vw" width="1448" height="1086" alt="A woman in a black satin bomber jacket and floral leggings leans on a racing bicycle." loading="lazy" decoding="async" class="h-full w-full object-cover" />
+            </div>
+          </div>
+          <div class="pointer-events-none absolute inset-y-0 right-0 hidden w-2/5 bg-gradient-to-l from-nacht/90 to-transparent md:block" aria-hidden="true"></div>
+          <figcaption data-bijschrift class="px-6 py-10 md:[text-shadow:0_2px_18px_rgba(5,5,5,0.85)] md:absolute md:bottom-[8%] md:right-[5%] md:max-w-xs md:p-0 md:text-right">
+            <span class="text-[0.65rem] uppercase tracking-[0.2em] text-grijs md:text-ivoor/70">Lookbook · Look III</span>
+            <span class="mt-3 block font-serif text-3xl font-light leading-tight md:text-4xl">The Morning Ride</span>
+            <span class="mt-2 block text-xs leading-relaxed text-grijs md:text-ivoor/70">Bomber jacket · Floral leggings</span>
+          </figcaption>
+        </figure>
+
+        <!-- ---------- Scène 8 — collectie (titels op de ingebakken lijnen) ---------- -->
+        <figure data-scene="8" class="order-8 relative overflow-hidden bg-nacht md:absolute md:inset-0 md:z-[80]">
+          <div class="relative aspect-[1448/1086] w-full md:absolute md:left-1/2 md:top-1/2 md:w-[max(100vw,133.4svh)] md:-translate-x-1/2 md:-translate-y-1/2">
+            <div data-beeld class="absolute inset-0">
+              <img src="img/webp/collectie-volledig-half.webp" srcset="img/webp/collectie-volledig-half.webp 724w, img/webp/collectie-volledig.webp 1448w" sizes="100vw" width="1448" height="1086" alt="" aria-hidden="true" loading="lazy" decoding="async" class="h-full w-full object-cover" />
+            </div>
+            <!-- Rijen tussen de lijnen (lijnen op 16,8 / 31,7 / 46,7 / 61,7 / 76,6 %) — alleen md+ -->
+            <div class="absolute inset-0 hidden md:block">
+              <div data-rij class="absolute left-[37.5%] top-[20.5%] w-[55%]">
+                <p class="font-serif text-[clamp(1.25rem,1.9vw,1.75rem)] font-light">Oversized Blazer</p>
+                <p class="mt-1 text-[0.8rem] text-grijs">Velvet-soft wool, cut generous through the shoulder and lined in lemon-grove print.</p>
+              </div>
+              <div data-rij class="absolute left-[37.5%] top-[35.4%] w-[55%]">
+                <p class="font-serif text-[clamp(1.25rem,1.9vw,1.75rem)] font-light">Wide-Leg Trousers</p>
+                <p class="mt-1 text-[0.8rem] text-grijs">High-waisted and fluid, they move like tall grass after rain.</p>
+              </div>
+              <div data-rij class="absolute left-[37.5%] top-[50.4%] w-[55%]">
+                <p class="font-serif text-[clamp(1.25rem,1.9vw,1.75rem)] font-light">Leather Belt</p>
+                <p class="mt-1 text-[0.8rem] text-grijs">Hand-burnished leather with an antique gold buckle shaped like a closed bud.</p>
+              </div>
+              <div data-rij class="absolute left-[37.5%] top-[65.4%] w-[55%]">
+                <p class="font-serif text-[clamp(1.25rem,1.9vw,1.75rem)] font-light">Silk Blouse</p>
+                <p class="mt-1 text-[0.8rem] text-grijs">Liquid ivory silk with a soft bow, pale as a lily at dusk.</p>
+              </div>
+            </div>
+          </div>
+          <figcaption class="px-6 py-10 md:hidden">
+            <span class="text-[0.65rem] uppercase tracking-[0.2em] text-grijs">The collection</span>
+            <span class="mt-3 block font-serif text-3xl font-light">Oversized Blazer · Wide-Leg Trousers · Leather Belt · Silk Blouse</span>
+          </figcaption>
+        </figure>
+
+        <!-- Zwart voor de harde overgangen -->
+        <div id="zwart" class="pointer-events-none absolute inset-0 z-[90] hidden bg-nacht opacity-0 md:block" aria-hidden="true"></div>
+
+        <!-- Voortgang (md+) -->
+        <div id="voortgang" class="pointer-events-none absolute bottom-6 left-1/2 z-[95] hidden -translate-x-1/2 items-center gap-4 md:flex [text-shadow:0_1px_10px_rgba(5,5,5,0.9)] [html[data-intro]_&]:opacity-0" aria-hidden="true">
+          <span id="teller" class="w-14 text-[0.65rem] tracking-[0.2em] text-ivoor/80">01 / 08</span>
+          <span class="relative h-px w-24 bg-ivoor/20"><span id="balk" class="absolute inset-0 origin-left scale-x-0 bg-oker"></span></span>
+          <span id="hoofdstuk" class="text-[0.65rem] uppercase tracking-[0.2em] text-grijs">Dress the dream</span>
+        </div>
+      </section>
+
+      <!-- Kleine afsluiter zodat de pin netjes eindigt -->
+      <section class="bg-nacht px-6 py-24 text-center">
+        <p class="font-display text-4xl md:text-5xl">Wake up wearing the garden.</p>
+        <a href="index.html" class="mt-8 inline-flex h-11 items-center gap-3 rounded-[2px] border border-ivoor/30 px-6 text-xs uppercase tracking-[0.12em] transition-colors hover:border-koraal hover:text-koraal focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-ivoor">
+          Enter the full garden
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7" /><path d="M7 7h10v10" /></svg>
+        </a>
+      </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="js/hero2.js"></script>
+  </body>
+</html>

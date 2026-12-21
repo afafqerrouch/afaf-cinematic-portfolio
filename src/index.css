@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: #000;
+}
+
+/* Zichtbare focus voor wie met het toetsenbord door de pagina gaat */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #d4af37;
+  outline-offset: 3px;
+}
+
+/* De hero-foto komt rustig in beeld met een lichte inzoom. */
+@keyframes hero-foto-in {
+  from {
+    opacity: 0;
+    transform: scale(1.05);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.hero-foto {
+  transform-origin: bottom;
+  animation: hero-foto-in 2.2s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* De titel, de rollen, de tekst en de knoppen komen na elkaar in beeld (elk met een eigen vertraging). */
+@keyframes hero-stap-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-stap {
+  animation: hero-stap-in 1.1s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Het citaat rechts schuift iets later in beeld. */
+@keyframes hero-citaat-in {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.hero-citaat {
+  animation: hero-citaat-in 1.2s cubic-bezier(0.16, 1, 0.3, 1) 0.8s both;
+}
+
+/* Het embleem zweeft zacht op en neer. */
+@keyframes zweef {
+  0%,
+  100% {
+    transform: translateY(-3px) scale(1);
+  }
+  50% {
+    transform: translateY(3px) scale(1.03);
+  }
+}
+
+.zweef {
+  animation: zweef 4.5s ease-in-out infinite;
+}
+
+/* Het gouden punt volgt de muis met een kleine vertraging (zie CustomCursor.tsx). */
+.eigen-cursor-punt {
+  transition:
+    transform 0.12s ease-out,
+    width 0.2s ease-out,
+    height 0.2s ease-out,
+    background-color 0.2s ease-out,
+    opacity 0.2s ease-out;
+}
+
+/* De gewone pijl verdwijnt op de hele site, behalve in tekstvakken. */
+.eigen-cursor,
+.eigen-cursor * {
+  cursor: none;
+}
+
+.eigen-cursor input,
+.eigen-cursor textarea,
+.eigen-cursor select {
+  cursor: auto;
+}
+
+/* Wie "minder beweging" heeft ingesteld, ziet alles meteen, zonder animatie. */
+@media (prefers-reduced-motion: reduce) {
+  .hero-foto,
+  .hero-stap,
+  .hero-citaat,
+  .zweef {
+    animation: none;
+  }
+}

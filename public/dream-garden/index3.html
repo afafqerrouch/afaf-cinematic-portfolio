@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en" class="bg-nacht">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <meta name="robots" content="noindex" />
+    <title>HIJOY — Dream Garden</title>
+    <meta name="description" content="HIJOY Dream Garden — garments grown from midnight gardens. Tailored, botanical, made to be remembered." />
+
+    <script>
+      if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.documentElement.setAttribute("data-intro", "");
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Cormorant+Garamond:wght@300;400&family=Italiana&family=Manrope:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              nacht: "#050505",
+              warmzwart: "#0D0A08",
+              paneel: "#14110F",
+              ivoor: "#F2EDE4",
+              grijs: "#9A938A",
+              koraal: "#D9634A",
+              oker: "#C9A24A",
+              olijf: "#4B5232",
+            },
+            fontFamily: {
+              logo: ['"Cinzel"', "serif"],
+              display: ['"Italiana"', '"Bodoni Moda"', "serif"],
+              serif: ['"Cormorant Garamond"', "Georgia", "serif"],
+              sans: ['"Manrope"', "system-ui", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body class="overflow-x-hidden bg-nacht font-sans text-ivoor antialiased selection:bg-koraal/40">
+    <!-- =========================================================
+         HEADER — logo gecentreerd, winkelmand rechts (verschijnt bij de collectie)
+         ========================================================= -->
+    <header class="pointer-events-none fixed inset-x-0 top-0 z-50">
+      <div class="relative flex justify-center px-4 pt-5 md:pt-8">
+        <a href="#top" id="logo" data-verborgen="false" class="pointer-events-auto flex flex-col items-center gap-3 transition-opacity duration-500 data-[verborgen=true]:pointer-events-none data-[verborgen=true]:opacity-0 focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-8 focus-visible:outline-ivoor" aria-label="HIJOY — back to top">
+          <span class="pl-[0.35em] font-logo text-xl tracking-[0.35em] md:text-2xl">HIJOY</span>
+          <span class="h-px w-24 bg-ivoor/60 md:w-28" aria-hidden="true"></span>
+        </a>
+        <button
+          id="mand"
+          type="button"
+          class="pointer-events-auto absolute right-4 top-5 flex items-center gap-2 opacity-0 transition-opacity duration-500 data-[zichtbaar=true]:opacity-100 md:right-10 md:top-9 focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-ivoor"
+          data-zichtbaar="false"
+          aria-label="Shopping bag, 0 items"
+        >
+          <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" /><path d="M3 6h18" /><path d="M16 10a4 4 0 0 1-8 0" /></svg>
+          <span class="text-xs font-semibold">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- =========================================================
+           DROOMSECTIE — gepind op md+: één doorlopende camerarit
+           hero → citroenen → oogbloem (door de pupil) → podium/lookbook
+           ========================================================= -->
+      <section id="top" class="relative flex flex-col bg-nacht md:block md:h-svh md:overflow-hidden" aria-label="Dream Garden">
+
+        <!-- ---------- A. Oogbloem (achterste laag) ---------- -->
+        <div data-scene="oog" class="relative order-3 h-[70svh] overflow-hidden md:absolute md:inset-0 md:h-auto md:opacity-0">
+          <div class="absolute inset-0 md:inset-auto md:left-1/2 md:top-1/2 md:aspect-[1448/1086] md:w-[max(100vw,133.4svh)] md:-translate-x-1/2 md:-translate-y-1/2">
+            <div id="oog" class="h-full w-full origin-[65.4%_53.1%] [mask-image:radial-gradient(circle_at_65.4%_53.1%,#000_var(--m),transparent_calc(var(--m)_+_22%))]">
+              <img src="img/webp/oogbloem-half.webp" srcset="img/webp/oogbloem-half.webp 724w, img/webp/oogbloem.webp 1448w" sizes="100vw" width="1448" height="1086" alt="A coral dahlia with a human eye at its heart." loading="lazy" decoding="async" class="h-full w-full object-cover object-[65%_53%]" />
+            </div>
+          </div>
+        </div>
+
+        <!-- ---------- B. Citroenkader + tekst ---------- -->
+        <div data-scene="citroen" class="relative order-2 h-svh overflow-hidden md:absolute md:inset-0 md:h-auto">
+          <div id="citroen" class="absolute inset-0 md:inset-auto md:left-1/2 md:top-1/2 md:aspect-[1448/1086] md:w-[max(100vw,133.4svh)] md:-translate-x-1/2 md:-translate-y-1/2 md:opacity-0" aria-hidden="true">
+            <img src="img/webp/citroenen-laag-half.webp" srcset="img/webp/citroenen-laag-half.webp 724w, img/webp/citroenen-laag.webp 1448w" sizes="100vw" width="1448" height="1086" alt="" loading="lazy" decoding="async" class="h-full w-full object-cover object-left" />
+          </div>
+          <div class="absolute inset-0 flex items-center justify-center px-6">
+            <p id="recut" class="max-w-[14ch] text-center font-display text-[clamp(2.2rem,5.6vw,5.4rem)] uppercase leading-[1.05] md:opacity-0 md:[text-shadow:0_2px_30px_rgba(5,5,5,0.8)]">
+              Reality, recut into something you can wear
+            </p>
+          </div>
+        </div>
+
+        <!-- ---------- C. Hero (voorste laag) ---------- -->
+        <div data-scene="hero" class="relative order-1 h-svh overflow-hidden md:absolute md:inset-0 md:h-auto">
+          <div class="absolute left-[-30vw] top-0 aspect-[1448/1086] w-[190vw] sm:left-[-12vw] sm:w-[130vw] md:left-1/2 md:top-1/2 md:w-[max(100vw,133.4svh)] md:-translate-x-1/2 md:-translate-y-1/2" aria-hidden="true">
+            <div data-laag="boven" data-diepte="10" class="absolute left-[53.87%] top-0 h-[51.57%] w-[46.13%] origin-top-right">
+              <div data-lus class="h-full w-full origin-top-right">
+                <img src="img/webp/hero-rechts-boven.webp" srcset="img/webp/hero-rechts-boven-half.webp 334w, img/webp/hero-rechts-boven.webp 668w" sizes="(min-width: 768px) 46vw, 80vw" width="668" height="560" alt="" fetchpriority="high" decoding="async" class="h-full w-full" />
+              </div>
+            </div>
+            <div data-laag="onder" data-diepte="14" class="absolute left-[53.87%] top-[51.57%] h-[48.43%] w-[46.13%] origin-bottom-right">
+              <div data-lus class="h-full w-full origin-bottom-right">
+                <img src="img/webp/hero-rechts-onder.webp" srcset="img/webp/hero-rechts-onder-half.webp 334w, img/webp/hero-rechts-onder.webp 668w" sizes="(min-width: 768px) 46vw, 80vw" width="668" height="526" alt="" fetchpriority="high" decoding="async" class="h-full w-full" />
+              </div>
+            </div>
+            <div data-laag="links" data-diepte="6" class="absolute left-0 top-0 h-full w-[53.87%] origin-left">
+              <div data-lus class="h-full w-full origin-left">
+                <img id="gezicht" src="img/webp/hero-links.webp" srcset="img/webp/hero-links-half.webp 390w, img/webp/hero-links.webp 780w" sizes="(min-width: 768px) 54vw, 90vw" width="780" height="1086" alt="" fetchpriority="high" decoding="async" class="h-full w-full origin-[20%_30%]" />
+              </div>
+            </div>
+          </div>
+          <div class="absolute inset-x-0 bottom-0 h-3/5 bg-gradient-to-t from-nacht via-nacht/80 to-transparent md:hidden" aria-hidden="true"></div>
+
+          <!-- Gecentreerde tekst, zoals in de opname -->
+          <div class="absolute inset-0 flex flex-col items-center justify-end px-6 pb-[10svh] text-center md:justify-center md:pb-0 md:pt-[6svh]">
+            <h1 id="titel" class="font-display text-[clamp(2.2rem,9vw,3.4rem)] uppercase leading-[1.02] md:text-[clamp(3rem,6.2vw,6.4rem)] md:[text-shadow:0_2px_30px_rgba(5,5,5,0.7)]">
+              <span data-titel-regel class="block md:whitespace-nowrap [html[data-intro]_&]:opacity-0">Dress the dream</span>
+              <span data-titel-regel class="block md:whitespace-nowrap [html[data-intro]_&]:opacity-0">before it wakes</span>
+            </h1>
+            <div id="sub" class="flex flex-col items-center">
+              <p data-reveal class="mt-8 max-w-[46rem] text-balance text-xs uppercase leading-relaxed tracking-[0.06em] text-ivoor/85 md:mt-10 md:text-[clamp(0.8rem,1.15vw,1.05rem)] md:leading-[1.9] [html[data-intro]_&]:opacity-0">
+                Garments grown from midnight gardens — tailored, botanical, made to be remembered.
+              </p>
+              <a
+                href="#podium"
+                id="ontdek"
+                data-reveal
+                class="mt-8 inline-flex h-12 items-center gap-8 rounded-[2px] bg-ivoor px-8 text-xs font-medium uppercase tracking-[0.08em] text-nacht transition-colors hover:bg-koraal hover:text-ivoor md:mt-10 md:h-14 md:px-12 md:text-sm focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-ivoor [html[data-intro]_&]:opacity-0"
+              >
+                Explore the dream
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7" /><path d="M7 7h10v10" /></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ---------- D. Podium / lookbook ---------- -->
+        <div id="podium" data-scene="podium" class="relative order-4 flex flex-col gap-4 pt-16 md:pointer-events-none md:absolute md:inset-0 md:block md:pt-0">
+
+          <!-- Look I -->
+          <div class="relative aspect-[1448/1086] w-full overflow-hidden md:absolute md:inset-0 md:aspect-auto">
+            <div class="absolute inset-0 md:inset-auto md:left-1/2 md:top-0 md:aspect-[1448/1086] md:w-[max(100vw,133.4svh)] md:-translate-x-1/2">
+              <!-- volledig frame (met decor) -->
+              <img data-decor="1" src="img/webp/lookbook-modellen-half.webp" srcset="img/webp/lookbook-modellen-half.webp 724w, img/webp/lookbook-modellen.webp 1448w" sizes="100vw" width="1448" height="1086" alt="A woman in a lily-print headscarf and ivory silk blouse sits in an olive velvet chair; beside her a man in a floral oversized blazer." loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-cover md:opacity-0 md:[mask-image:linear-gradient(to_right,#000_88%,transparent_100%)]" />
+              <!-- alleen de modellen: het decor links wordt weggemaskeerd -->
+              <img data-model="1" src="img/webp/lookbook-modellen-half.webp" srcset="img/webp/lookbook-modellen-half.webp 724w, img/webp/lookbook-modellen.webp 1448w" sizes="100vw" width="1448" height="1086" alt="" aria-hidden="true" loading="lazy" decoding="async" class="absolute inset-0 hidden h-full w-full origin-[60%_100%] object-cover opacity-0 [mask-image:linear-gradient(to_right,transparent_25%,#000_33%,#000_88%,transparent_100%)] md:block" />
+            </div>
+          </div>
+          <aside data-paneel="1" class="relative mx-4 rounded-[2px] border border-ivoor/10 bg-paneel/95 p-6 md:absolute md:right-[2.2%] md:top-[3%] md:mx-0 md:w-[34%] md:p-[clamp(1.25rem,2.4vw,2.5rem)] md:opacity-0 md:backdrop-blur-md lg:w-[29%]" aria-label="Look I details">
+            <p class="text-[0.7rem] font-semibold uppercase tracking-[0.12em] text-grijs">Lookbook / Details</p>
+            <h2 class="mt-2 font-display text-[clamp(1.8rem,2.6vw,2.6rem)] leading-tight">Look Descriptions</h2>
+            <ul class="mt-4">
+              <li class="border-b border-ivoor/10 py-4">
+                <div class="flex items-baseline justify-between gap-4"><h3 class="font-display text-[clamp(1.3rem,1.7vw,1.7rem)]">Silk Blouse</h3><span class="font-display text-[clamp(1.1rem,1.5vw,1.5rem)]">€1&nbsp;900</span></div>
+                <p class="mt-2 text-[0.78rem] leading-relaxed text-grijs">A relaxed silhouette with a delicate sheen, soft draping, and an open neckline for an elegant everyday look</p>
+              </li>
+              <li class="border-b border-ivoor/10 py-4">
+                <div class="flex items-baseline justify-between gap-4"><h3 class="font-display text-[clamp(1.3rem,1.7vw,1.7rem)]">Maxi Dress</h3><span class="font-display text-[clamp(1.1rem,1.5vw,1.5rem)]">€7&nbsp;300</span></div>
+                <p class="mt-2 text-[0.78rem] leading-relaxed text-grijs">Lightweight fabric, refined tailoring, and gentle volume create an elegant look for evening outings</p>
+              </li>
+              <li class="pt-4">
+                <div class="flex items-baseline justify-between gap-4"><h3 class="font-display text-[clamp(1.3rem,1.7vw,1.7rem)]">Knitwear Set</h3><span class="font-display text-[clamp(1.1rem,1.5vw,1.5rem)]">€6&nbsp;100</span></div>
+                <p class="mt-2 text-[0.78rem] leading-relaxed text-grijs">Soft knitwear, straight trousers, and a restrained palette create a comfortable look that easily transitions</p>
+              </li>
+            </ul>
+          </aside>
+
+          <!-- Look II -->
+          <div class="relative mt-8 aspect-[1448/1086] w-full overflow-hidden md:absolute md:inset-0 md:mt-0 md:aspect-auto">
+            <div class="absolute inset-0 md:inset-auto md:left-1/2 md:top-0 md:aspect-[1448/1086] md:w-[max(100vw,133.4svh)] md:-translate-x-1/2">
+              <img data-decor="2" src="img/webp/lookbook-fiets-half.webp" srcset="img/webp/lookbook-fiets-half.webp 724w, img/webp/lookbook-fiets.webp 1448w" sizes="100vw" width="1448" height="1086" alt="A woman in a black satin bomber jacket and floral leggings leans on a racing bicycle." loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-cover md:opacity-0 md:[mask-image:linear-gradient(to_right,#000_88%,transparent_100%)]" />
+              <img data-model="2" src="img/webp/lookbook-fiets-half.webp" srcset="img/webp/lookbook-fiets-half.webp 724w, img/webp/lookbook-fiets.webp 1448w" sizes="100vw" width="1448" height="1086" alt="" aria-hidden="true" loading="lazy" decoding="async" class="absolute inset-0 hidden h-full w-full origin-[55%_100%] object-cover opacity-0 [mask-image:linear-gradient(to_right,transparent_22%,#000_30%,#000_88%,transparent_100%)] md:block" />
+            </div>
+          </div>
+          <aside data-paneel="2" class="relative mx-4 mb-8 rounded-[2px] border border-ivoor/10 bg-paneel/95 p-6 md:absolute md:right-[2.2%] md:top-[3%] md:mx-0 md:mb-0 md:w-[34%] md:p-[clamp(1.25rem,2.4vw,2.5rem)] md:opacity-0 md:backdrop-blur-md lg:w-[29%]" aria-label="Look II details">
+            <p class="text-[0.7rem] font-semibold uppercase tracking-[0.12em] text-grijs">Lookbook / Details</p>
+            <h2 class="mt-2 font-display text-[clamp(1.8rem,2.6vw,2.6rem)] leading-tight">Look Descriptions</h2>
+            <ul class="mt-4">
+              <li class="border-b border-ivoor/10 py-4">
+                <div class="flex items-baseline justify-between gap-4"><h3 class="font-display text-[clamp(1.3rem,1.7vw,1.7rem)]">Oversized Blazer</h3><span class="font-display text-[clamp(1.1rem,1.5vw,1.5rem)]">€1&nbsp;900</span></div>
+                <p class="mt-2 text-[0.78rem] leading-relaxed text-grijs">A structured oversized blazer with clean lines and a soft drape, paired with tailored trousers for a polished everyday look</p>
+              </li>
+              <li class="border-b border-ivoor/10 py-4">
+                <div class="flex items-baseline justify-between gap-4"><h3 class="font-display text-[clamp(1.3rem,1.7vw,1.7rem)]">Wide-Leg Trousers</h3><span class="font-display text-[clamp(1.1rem,1.5vw,1.5rem)]">€7&nbsp;300</span></div>
+                <p class="mt-2 text-[0.78rem] leading-relaxed text-grijs">Wide-leg trousers with refined tailoring create a graceful, modern look for day-to-night wear</p>
+              </li>
+              <li class="pt-4">
+                <div class="flex items-baseline justify-between gap-4"><h3 class="font-display text-[clamp(1.3rem,1.7vw,1.7rem)]">Leather Belt</h3><span class="font-display text-[clamp(1.1rem,1.5vw,1.5rem)]">€6&nbsp;100</span></div>
+                <p class="mt-2 text-[0.78rem] leading-relaxed text-grijs">A slim leather belt with a subtle metallic buckle adds definition to the waist and elevates the overall outfit</p>
+              </li>
+            </ul>
+          </aside>
+
+          <!-- Voorgrond: bloemen en gras links + gespiegeld rechts (vormt een 'U') -->
+          <div id="voorgrond" class="pointer-events-none absolute inset-x-0 bottom-0 hidden h-[24svh] md:block" aria-hidden="true">
+            <div class="absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-nacht via-nacht/70 to-transparent"></div>
+            <img src="img/webp/voorgrond.webp" srcset="img/webp/voorgrond-half.webp 500w, img/webp/voorgrond.webp 1000w" sizes="60vw" width="1000" height="286" alt="" loading="lazy" decoding="async" class="absolute bottom-0 left-0 h-full w-auto max-w-none" />
+            <img src="img/webp/voorgrond.webp" srcset="img/webp/voorgrond-half.webp 500w, img/webp/voorgrond.webp 1000w" sizes="60vw" width="1000" height="286" alt="" loading="lazy" decoding="async" class="absolute bottom-0 right-0 h-full w-auto max-w-none -scale-x-100" />
+          </div>
+        </div>
+
+        <!-- Zwart voor de overgangen -->
+        <div id="zwart" class="pointer-events-none absolute inset-0 z-40 hidden bg-nacht opacity-0 md:block" aria-hidden="true"></div>
+      </section>
+
+      <!-- =========================================================
+           COLLECTIE — "Pieces of the dream" (gewone scroll)
+           ========================================================= -->
+      <section id="collectie" class="relative overflow-hidden bg-nacht pb-10 pt-40 md:pt-48" aria-labelledby="collectie-titel">
+        <img id="rand-links" src="img/webp/collectie-rand-half.webp" srcset="img/webp/collectie-rand-half.webp 235w, img/webp/collectie-rand.webp 470w" sizes="20vw" width="470" height="1086" alt="" aria-hidden="true" loading="lazy" decoding="async" class="pointer-events-none absolute -left-[3vw] top-[22%] hidden h-auto w-[21vw] max-w-none [mask-image:linear-gradient(to_bottom,transparent,#000_14%,#000_86%,transparent)] md:block" />
+        <img id="rand-rechts" src="img/webp/collectie-rand-half.webp" srcset="img/webp/collectie-rand-half.webp 235w, img/webp/collectie-rand.webp 470w" sizes="20vw" width="470" height="1086" alt="" aria-hidden="true" loading="lazy" decoding="async" class="pointer-events-none absolute -right-[2vw] top-[40%] hidden h-auto w-[19vw] max-w-none -scale-x-100 md:block" />
+
+        <div class="relative mx-auto w-full max-w-[64rem] px-6 md:w-[64%] md:px-0">
+          <div class="flex flex-col items-center" aria-hidden="true">
+            <span class="pl-[0.35em] font-logo text-3xl tracking-[0.35em] md:text-4xl">HIJOY</span>
+            <span class="mt-3 h-px w-28 bg-ivoor/60"></span>
+          </div>
+          <h2 id="collectie-titel" class="mt-14 text-center font-display text-[clamp(2rem,3.4vw,3.2rem)] uppercase">Pieces of the dream</h2>
+
+          <ul class="mt-12">
+            <li data-rij class="group border-b border-ivoor/10 py-7">
+              <div class="flex items-baseline justify-between gap-6"><h3 class="font-display text-[clamp(1.5rem,2.2vw,2.1rem)] transition-colors group-hover:text-koraal">Oversized Blazer</h3><span class="font-display text-[clamp(1.25rem,1.9vw,1.8rem)]">€1&nbsp;900</span></div>
+              <p class="mt-3 text-sm leading-relaxed text-grijs transition-colors group-hover:text-ivoor">A structured oversized blazer with clean lines and a soft drape, paired with tailored trousers for a polished everyday look</p>
+            </li>
+            <li data-rij class="group border-b border-ivoor/10 py-7">
+              <div class="flex items-baseline justify-between gap-6"><h3 class="font-display text-[clamp(1.5rem,2.2vw,2.1rem)] transition-colors group-hover:text-koraal">Wide-Leg Trousers</h3><span class="font-display text-[clamp(1.25rem,1.9vw,1.8rem)]">€7&nbsp;300</span></div>
+              <p class="mt-3 text-sm leading-relaxed text-grijs transition-colors group-hover:text-ivoor">Wide-leg trousers with refined tailoring create a graceful, modern look for day-to-night wear</p>
+            </li>
+            <li data-rij class="group border-b border-ivoor/10 py-7">
+              <div class="flex items-baseline justify-between gap-6"><h3 class="font-display text-[clamp(1.5rem,2.2vw,2.1rem)] transition-colors group-hover:text-koraal">Leather Belt</h3><span class="font-display text-[clamp(1.25rem,1.9vw,1.8rem)]">€6&nbsp;100</span></div>
+              <p class="mt-3 text-sm leading-relaxed text-grijs transition-colors group-hover:text-ivoor">A slim leather belt with a subtle metallic buckle adds definition to the waist and elevates the overall outfit</p>
+            </li>
+            <li data-rij class="group border-b border-ivoor/10 py-7">
+              <div class="flex items-baseline justify-between gap-6"><h3 class="font-display text-[clamp(1.5rem,2.2vw,2.1rem)] transition-colors group-hover:text-koraal">Silk Blouse</h3><span class="font-display text-[clamp(1.25rem,1.9vw,1.8rem)]">€1&nbsp;900</span></div>
+              <p class="mt-3 text-sm leading-relaxed text-grijs transition-colors group-hover:text-ivoor">A relaxed silhouette with a delicate sheen, soft draping, and an open neckline for an elegant everyday look</p>
+            </li>
+            <li data-rij class="group border-b border-ivoor/10 py-7">
+              <div class="flex items-baseline justify-between gap-6"><h3 class="font-display text-[clamp(1.5rem,2.2vw,2.1rem)] transition-colors group-hover:text-koraal">Maxi Dress</h3><span class="font-display text-[clamp(1.25rem,1.9vw,1.8rem)]">€7&nbsp;300</span></div>
+              <p class="mt-3 text-sm leading-relaxed text-grijs transition-colors group-hover:text-ivoor">Lightweight fabric, refined tailoring, and gentle volume create an elegant look for evening outings</p>
+            </li>
+            <li data-rij class="group py-7">
+              <div class="flex items-baseline justify-between gap-6"><h3 class="font-display text-[clamp(1.5rem,2.2vw,2.1rem)] transition-colors group-hover:text-koraal">Knitwear Set</h3><span class="font-display text-[clamp(1.25rem,1.9vw,1.8rem)]">€6&nbsp;100</span></div>
+              <p class="mt-3 text-sm leading-relaxed text-grijs transition-colors group-hover:text-ivoor">Soft knitwear, straight trousers, and a restrained palette create a comfortable look that easily transitions</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================================================
+         FOOTER (afgeleid: in de opname alleen net zichtbaar)
+         ========================================================= -->
+    <footer class="bg-nacht px-6 pb-12">
+      <div class="mx-auto w-full max-w-[64rem] border-t border-ivoor/10 pt-12 md:w-[64%]">
+        <div class="flex flex-col justify-between gap-10 md:flex-row">
+          <div>
+            <p class="font-logo text-5xl tracking-[0.12em] md:text-6xl">HIJOY</p>
+            <p class="mt-4 max-w-xs text-sm leading-relaxed text-grijs">Garments grown from midnight gardens. Wake up wearing the garden.</p>
+          </div>
+          <nav aria-label="Footer" class="grid grid-cols-2 gap-x-16 gap-y-3 text-sm">
+            <p class="col-span-2 font-display text-xl">The dream</p>
+            <a href="#top" class="text-grijs transition-colors hover:text-ivoor focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-ivoor">Home</a>
+            <a href="#podium" class="text-grijs transition-colors hover:text-ivoor focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-ivoor">Lookbook</a>
+            <a href="#collectie" class="text-grijs transition-colors hover:text-ivoor focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-ivoor">Collection</a>
+            <a href="mailto:hello@hijoy.example" class="text-grijs transition-colors hover:text-ivoor focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-ivoor">Contact</a>
+          </nav>
+        </div>
+        <p class="mt-12 text-[0.7rem] tracking-[0.08em] text-grijs">© 2026 HIJOY. Dream Garden collection.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="js/hero3.js"></script>
+  </body>
+</html>

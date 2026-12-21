@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex" />
+    <title>Le Grand Chic France – Formations en modélisme</title>
+  <meta name="description" content="Devenez modéliste grâce à la méthode italienne Le Grand Chic : six modules en ligne, à votre rythme.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+  <!-- ?v=… verhogen na een CSS-wijziging, anders toont de browser soms een oude versie uit de cache -->
+  <link rel="stylesheet" href="css/lgc-motion.css?v=21">
+  <!-- import map: zodat RoundedBoxGeometry 'three' kan importeren (zelf gehost, geen CDN) -->
+  <script type="importmap">{ "imports": { "three": "./js/vendor/three.module.min.js" } }</script>
+</head>
+<body>
+  <a class="skip" href="#main">Aller au contenu</a>
+
+  <!-- Loader: goud lijntje dat zich tekent tot de textures geladen zijn -->
+  <div class="loader" aria-hidden="true">
+    <img class="loader__logo" src="img/logo-lgc.svg" alt="" width="876" height="810">
+    <span class="loader__line"></span>
+  </div>
+
+  <!-- Prototype-header (in Shopify blijft de bestaande header van het thema) -->
+  <header class="site-header">
+    <!-- logo als <img>: de SVG heeft eigen stijlklassen (.st0 …) die anders met de pagina botsen -->
+    <a class="site-header__logo" href="#" aria-label="Le Grand Chic France – accueil">
+      <img src="img/logo-lgc.svg" alt="Le Grand Chic France" width="876" height="810">
+    </a>
+    <nav class="site-header__menu" aria-label="Menu principal">
+      <a href="#">Accueil</a><a href="#formations">Formations</a><a href="outils.html">Nos outils</a><a href="#">Notre histoire</a><a href="#">Contact</a>
+    </nav>
+    <div class="site-header__icons">
+      <a href="#" aria-label="Connexion"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></a>
+      <a href="#" class="cart-icon" aria-label="Panier"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="cart-icon__badge" data-cart-count>0</span></a>
+    </div>
+  </header>
+
+  <!-- Pill-navigatie met scrollspy -->
+  <nav class="pillnav" aria-label="Sections de la page">
+    <span class="pillnav__thumb" aria-hidden="true"></span>
+    <a href="#modules" class="pillnav__link">Modules</a>
+    <a href="#methode" class="pillnav__link">Méthode</a>
+    <a href="#formations" class="pillnav__link">Formations</a>
+    <a href="#parcours" class="pillnav__link">Parcours</a>
+  </nav>
+
+  <!-- Vast 3D-canvas over de hele pagina -->
+  <canvas class="stage" aria-hidden="true"></canvas>
+
+  <main id="main">
+    <!-- ===== SECTIE 1: HERO (wordt sections/lgc-motion-hero.liquid) ===== -->
+    <section class="hero" id="modules" aria-roledescription="carrousel" aria-label="Choisissez votre module">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__bg-base"></div>
+      </div>
+
+      <div class="hero__sprites" aria-hidden="true">
+        <img src="img/sprites/S06.webp" alt="" class="sprite" style="--x:9%;--y:30%;--s:140px;--r:-18deg" data-depth="1.0">
+        <img src="img/sprites/S02.webp" alt="" class="sprite" style="--x:21%;--y:34%;--s:90px;--r:8deg" data-depth="0.6">
+        <img src="img/sprites/S01.webp" alt="" class="sprite" style="--x:28%;--y:58%;--s:80px;--r:30deg" data-depth="0.4">
+        <img src="img/sprites/S11.webp" alt="" class="sprite" style="--x:68%;--y:15%;--s:64px;--r:0deg" data-depth="0.5">
+        <img src="img/sprites/S05.webp" alt="" class="sprite" style="--x:83%;--y:27%;--s:160px;--r:12deg" data-depth="0.9">
+        <img src="img/sprites/S12.webp" alt="" class="sprite" style="--x:78%;--y:62%;--s:84px;--r:-10deg" data-depth="0.7">
+        <img src="img/sprites/S08.webp" alt="" class="sprite" style="--x:4%;--y:44%;--s:70px;--r:20deg" data-depth="0.3">
+        <img src="img/tools/T07.webp" alt="" class="sprite" style="--x:87%;--y:44%;--s:150px;--r:-8deg" data-depth="0.8">
+      </div>
+
+      <!-- Fallback zonder WebGL / reduced motion: statisch carnet -->
+      <img class="hero__fallback" src="img/carnets/C01.webp" alt="" width="768" height="1088">
+
+      <div class="hero__inner">
+        <h1 class="hero__h1">Devenez modéliste grâce à la méthode Le Grand Chic Italien</h1>
+
+        <div class="hero__bottom">
+          <div class="hero__name-wrap">
+            <p class="label">— Module <span data-hero-nr>01</span> / 06 —</p>
+            <h2 class="hero__name" aria-live="polite"><span class="hero__name-mask" data-hero-name>Jupes</span></h2>
+            <div class="hero__ctas">
+              <a href="#methode" class="btn btn--light">Découvrir le module</a>
+              <a href="#formations" class="link">Voir toutes les formations</a>            </div>
+          </div>
+
+          <div class="hero__counter" aria-hidden="true"><span class="outline-nr" data-hero-big>01</span></div>
+
+          <div class="hero__controls">
+            <button class="round-btn" data-hero-prev aria-label="Module précédent">←</button>
+            <button class="round-btn" data-hero-next aria-label="Module suivant">→</button>
+            <button class="autoplay" data-hero-autoplay aria-pressed="true">
+              <span class="autoplay__bar"><span class="autoplay__fill"></span></span>
+              <span class="label">Lecture auto</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTIE 2: LA MÉTHODE – gepind, 3 stappen (wordt sections/lgc-motion-inside.liquid) ===== -->
+    <section class="methode" id="methode" aria-label="La méthode">
+      <div class="methode__shade" aria-hidden="true"></div>
+      <span class="outline-nr methode__nr" aria-hidden="true" data-step-nr>01</span>
+
+      <div class="methode__text">
+        <p class="label">— La méthode —</p>
+        <h2 class="methode__titles">
+          <span class="methode__title">La méthode italienne, authentique</span>
+          <span class="methode__title">À votre rythme, accès à vie</span>
+          <span class="methode__title">Correction personnalisée</span>
+        </h2>
+      </div>
+
+      <!-- gouden onderschrift dat verschijnt als de rok uit het patroon opstijgt (journey.js) -->
+      <p class="methode__reveal" aria-hidden="true">
+        <span class="label">Module 01 · Jupes</span>
+        <span class="methode__reveal-title">Du patron<br>à la jupe</span>
+      </p>
+
+      <!-- alleen zichtbaar zonder 3D-reis (reduced motion / geen WebGL) -->
+      <img class="methode__still" src="img/carnets/C01.webp" alt="" width="768" height="1088" loading="lazy">
+
+      <ol class="methode__icons" aria-label="Étapes">
+        <li class="methode__icon is-active"><span>01</span><span class="sr-only">La méthode italienne</span></li>
+        <li class="methode__icon"><span>02</span><span class="sr-only">À votre rythme</span></li>
+        <li class="methode__icon"><span>03</span><span class="sr-only">Correction personnalisée</span></li>
+        <li class="methode__icon"><span>04</span><span class="sr-only">L'atelier</span></li>
+      </ol>
+
+      <div class="methode__labels">
+        <p class="label methode__label">Transmise par Nabila, formée en Italie.</p>
+        <p class="label methode__label">100 % en ligne · certificat inclus.</p>
+        <p class="label methode__label">Vos exercices corrigés un par un.</p>
+      </div>
+    </section>
+
+    <!-- ===== OVERGANG: LA TEMPÊTE DE L'ATELIER (storm) ===== -->
+    <section class="atelier" id="atelier" aria-label="L'atelier">
+      <div class="atelier__sticky">
+        <span class="outline-nr atelier__nr" aria-hidden="true">04</span>
+        <p class="label atelier__label">— L'atelier —</p>
+      </div>
+    </section>
+
+    <!-- ===== SECTIE 3: NOS FORMATIONS (wordt sections/lgc-motion-shop.liquid) =====
+         In Shopify: kaarten via Liquid uit collection "formations"; hier via JS uit formations.json -->
+    <section class="shop" id="formations" aria-labelledby="shop-title">
+      <div class="shop__head">
+        <div>
+          <p class="label">— Nos formations —</p>
+          <h2 class="shop__title" id="shop-title">Nos<br>formations</h2>
+        </div>
+        <div class="shop__intro">
+          <p>Six modules, une méthode. Commencez par les bases ou suivez le parcours complet.</p>
+          <a class="link" href="outils.html">Découvrir nos outils →</a>
+        </div>
+      </div>
+
+      <ul class="shop__grid" data-shop-grid aria-label="Modules de la formation complète"></ul>
+
+      <article class="mini" data-mini>
+        <div class="mini__text">
+          <p class="label">— Pour commencer —</p>
+          <h3 class="mini__title">Mini Formation</h3>
+          <p class="mini__price">À partir de <strong data-mini-from></strong></p>
+          <div class="mini__options" role="group" aria-label="Choisir une option">
+            <button class="chip" aria-pressed="true" data-mini-opt="price">Sans accompagnement · <span data-mini-p1></span></button>
+            <button class="chip" aria-pressed="false" data-mini-opt="price_with_coaching">Avec accompagnement · <span data-mini-p2></span></button>
+          </div>
+        </div>
+        <img class="mini__img" src="img/sprites/S05.webp" alt="" width="512" height="502" loading="lazy">
+        <button class="plus" data-mini-add aria-label="Ajouter la Mini Formation au panier">+</button>
+      </article>
+    </section>
+
+    <!-- ===== SECTIE 4: COMPOSEZ VOTRE PARCOURS (wordt sections/lgc-motion-parcours.liquid) ===== -->
+    <section class="parcours" id="parcours" aria-labelledby="parcours-title">
+      <div class="parcours__left">
+        <p class="label">— Composez votre parcours —</p>
+        <h2 class="parcours__title" id="parcours-title">
+          Votre parcours de <span class="parcours__three">3</span> modules
+          <span class="parcours__save">&amp; économisez <span class="todo">[À CONFIRMER]</span></span>
+        </h2>
+
+        <ul class="pick" data-pick aria-label="Choisissez trois modules"></ul>
+        <p class="parcours__msg" data-pick-msg aria-live="polite"></p>
+      </div>
+
+      <div class="parcours__right">
+        <div class="pack" aria-label="Votre parcours">
+          <div class="pack__glow" aria-hidden="true"></div>
+          <ol class="pack__slots" data-slots>
+            <li class="slot" data-slot="0"><span class="slot__empty" aria-hidden="true">×</span></li>
+            <li class="slot" data-slot="1"><span class="slot__empty" aria-hidden="true">×</span></li>
+            <li class="slot" data-slot="2"><span class="slot__empty" aria-hidden="true">×</span></li>
+          </ol>
+        </div>
+        <p class="pack__discount">Remise parcours : <span class="todo">[À CONFIRMER]</span></p>
+        <button class="btn btn--gold pack__cta" data-pack-cta aria-disabled="true">Choisissez 3 modules</button>
+
+        <div class="bundle">
+          <div>
+            <p class="bundle__title" data-bundle-title></p>
+            <p class="bundle__price"><strong data-bundle-price></strong> <span class="bundle__off" data-bundle-off></span></p>
+          </div>
+          <button class="plus" data-bundle-add aria-label="Ajouter tous les modules au panier">+</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
+  <script src="js/vendor/lenis.min.js"></script>
+  <script type="module" src="js/lgc-motion.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+# Afaf Qerrouech
+
+> Portfolio van Afaf Qerrouech, webontwikkelaar in opleiding uit de regio Kortrijk (België). Ze volgt de opleiding Full Stack Developer bij Syntra West, met focus op frontend en interactie.
+
+De site is één pagina in het Nederlands met de secties Over mij, Projecten, Skills, Ervaring en Contact.
+
+## Pagina's
+
+- [Portfolio](https://afaftech.be/): alle secties op één pagina
+- [Projecten](https://afaftech.be/#projecten): MELT., Le Grand Chic, Maandbalans, Dream Garden, Roast & Co., Tamarind en Velaro Aurea GTS
+- [Contact](https://afaftech.be/#contact): contactformulier en e-mailadres hello@afaftech.be
+
+## Demo's
+
+- [MELT.](https://afaftech.be/melt/index.html): interactief webconcept over chocolade
+- [Roast & Co.](https://afaftech.be/roast-co/index.html): website voor een fictieve koffiebar
+- [Maandbalans](https://afafqerrouch.github.io/maandbalans-v2/): budgetplanner, teamproject bij Syntra West

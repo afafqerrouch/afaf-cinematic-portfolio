@@ -1,0 +1,531 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Laag_1" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="70 108 876 810">
+  <!-- Generator: Adobe Illustrator 30.3.0, SVG Export Plug-In . SVG Version: 2.1.3 Build 182)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: url(#Naamloos_verloop_3);
+        stroke: url(#Naamloos_verloop_27);
+      }
+
+      .st0, .st1, .st2, .st3, .st4, .st5, .st6, .st7, .st8, .st9, .st10, .st11, .st12, .st13, .st14, .st15, .st16, .st17, .st18, .st19, .st20, .st21, .st22, .st23, .st24, .st25, .st26, .st27, .st28, .st29, .st30, .st31, .st32, .st33, .st34, .st35, .st36, .st37, .st38, .st39, .st40, .st41, .st42, .st43, .st44, .st45, .st46 {
+        stroke-miterlimit: 10;
+      }
+
+      .st0, .st1, .st2, .st4, .st7, .st8, .st9, .st11, .st12, .st13, .st14, .st16, .st18, .st24, .st25, .st31, .st34, .st38, .st40, .st42, .st45, .st46 {
+        stroke-width: .75px;
+      }
+
+      .st1 {
+        stroke: url(#Naamloos_verloop_114913);
+      }
+
+      .st1, .st9, .st29, .st34, .st43 {
+        fill: #fff;
+        opacity: 0;
+      }
+
+      .st47 {
+        fill: url(#Naamloos_verloop_554);
+      }
+
+      .st2 {
+        fill: url(#Naamloos_verloop_77710);
+        stroke: url(#Naamloos_verloop_10991);
+      }
+
+      .st3 {
+        fill: url(#Naamloos_verloop_77714);
+        stroke: url(#Naamloos_verloop_114912);
+        stroke-width: .73px;
+      }
+
+      .st4 {
+        fill: url(#Naamloos_verloop_77719);
+        stroke: url(#Naamloos_verloop_114928);
+      }
+
+      .st48 {
+        fill: url(#Naamloos_verloop_552);
+      }
+
+      .st5 {
+        fill: url(#Naamloos_verloop_3271);
+        stroke: url(#Naamloos_verloop_114918);
+      }
+
+      .st5, .st6, .st17, .st19, .st22, .st23, .st27, .st28, .st29, .st33, .st35, .st36, .st37, .st44 {
+        stroke-width: 2px;
+      }
+
+      .st6 {
+        fill: url(#Naamloos_verloop_327);
+        stroke: url(#Naamloos_verloop_114917);
+      }
+
+      .st7 {
+        fill: url(#Naamloos_verloop_7778);
+        stroke: url(#Naamloos_verloop_11496);
+      }
+
+      .st49 {
+        fill: url(#Naamloos_verloop_55);
+      }
+
+      .st8 {
+        fill: url(#Naamloos_verloop_77712);
+        stroke: url(#Naamloos_verloop_11499);
+      }
+
+      .st9 {
+        stroke: url(#Naamloos_verloop_11493);
+      }
+
+      .st10 {
+        stroke: url(#Essen);
+      }
+
+      .st10, .st50, .st15, .st19, .st20, .st26, .st28, .st30, .st33, .st35, .st39 {
+        fill: none;
+      }
+
+      .st10, .st15, .st20, .st26, .st30, .st32, .st39 {
+        stroke-width: 3px;
+      }
+
+      .st11 {
+        fill: url(#Naamloos_verloop_3279);
+        opacity: .85;
+        stroke: url(#Naamloos_verloop_114929);
+      }
+
+      .st12 {
+        fill: url(#Naamloos_verloop_77715);
+        stroke: url(#Naamloos_verloop_114914);
+      }
+
+      .st13 {
+        fill: url(#Naamloos_verloop_7774);
+        stroke: url(#Naamloos_verloop_11495);
+      }
+
+      .st14 {
+        fill: url(#Naamloos_verloop_77711);
+        stroke: url(#Naamloos_verloop_11498);
+      }
+
+      .st15 {
+        stroke: url(#Essen9);
+      }
+
+      .st16 {
+        fill: url(#Naamloos_verloop_77717);
+        stroke: url(#Naamloos_verloop_114916);
+      }
+
+      .st51 {
+        fill: url(#Naamloos_verloop_551);
+      }
+
+      .st17 {
+        fill: url(#Naamloos_verloop_3273);
+        stroke: url(#Naamloos_verloop_114921);
+      }
+
+      .st18 {
+        fill: url(#Naamloos_verloop_7779);
+        stroke: url(#Naamloos_verloop_11497);
+      }
+
+      .st19 {
+        stroke: url(#Essen3);
+      }
+
+      .st20 {
+        stroke: url(#Essen5);
+      }
+
+      .st21 {
+        fill: url(#Naamloos_verloop_7775);
+        stroke: url(#Naamloos_verloop_479);
+      }
+
+      .st21, .st41 {
+        stroke-width: 4px;
+      }
+
+      .st52 {
+        fill: url(#Naamloos_verloop_7776);
+      }
+
+      .st22 {
+        fill: url(#Naamloos_verloop_3277);
+        stroke: url(#Naamloos_verloop_114925);
+      }
+
+      .st23 {
+        fill: url(#Naamloos_verloop_3275);
+        stroke: url(#Naamloos_verloop_114923);
+      }
+
+      .st24 {
+        fill: url(#Naamloos_verloop_77716);
+        stroke: url(#Naamloos_verloop_114915);
+      }
+
+      .st25 {
+        fill: url(#Naamloos_verloop_7771);
+        stroke: url(#Naamloos_verloop_11491);
+      }
+
+      .st26 {
+        stroke: url(#Essen6);
+      }
+
+      .st27 {
+        fill: url(#Naamloos_verloop_3276);
+        stroke: url(#Naamloos_verloop_114924);
+      }
+
+      .st28 {
+        stroke: url(#Essen4);
+      }
+
+      .st29 {
+        stroke: url(#Naamloos_verloop_114920);
+      }
+
+      .st30 {
+        stroke: url(#Essen7);
+      }
+
+      .st31 {
+        fill: url(#Naamloos_verloop_777);
+        stroke: url(#Naamloos_verloop_1149);
+      }
+
+      .st32 {
+        fill: url(#Naamloos_verloop_4791);
+        stroke: url(#Naamloos_verloop_4792);
+      }
+
+      .st33 {
+        stroke: url(#Essen2);
+      }
+
+      .st34 {
+        stroke: url(#Naamloos_verloop_114911);
+      }
+
+      .st35 {
+        stroke: url(#Essen1);
+      }
+
+      .st36 {
+        fill: url(#Naamloos_verloop_3278);
+        stroke: url(#Naamloos_verloop_114926);
+      }
+
+      .st53 {
+        fill: url(#Naamloos_verloop_555);
+      }
+
+      .st54 {
+        fill: url(#Naamloos_verloop_553);
+      }
+
+      .st37 {
+        fill: url(#Naamloos_verloop_3274);
+        stroke: url(#Messing_radiaal);
+      }
+
+      .st38 {
+        fill: url(#Naamloos_verloop_77713);
+        stroke: url(#Naamloos_verloop_114910);
+      }
+
+      .st39 {
+        stroke: url(#Essen8);
+      }
+
+      .st40 {
+        fill: url(#Naamloos_verloop_7773);
+        stroke: url(#Naamloos_verloop_11494);
+      }
+
+      .st41 {
+        fill: url(#Naamloos_verloop_4793);
+        stroke: url(#Naamloos_verloop_4794);
+      }
+
+      .st42 {
+        fill: url(#Naamloos_verloop_7772);
+        stroke: url(#Naamloos_verloop_11492);
+      }
+
+      .st43 {
+        stroke: url(#Naamloos_verloop_114922);
+        stroke-width: 1.06px;
+      }
+
+      .st44 {
+        fill: url(#Naamloos_verloop_3272);
+        stroke: url(#Naamloos_verloop_114919);
+      }
+
+      .st55 {
+        fill: url(#Naamloos_verloop_721);
+      }
+
+      .st45 {
+        fill: url(#Naamloos_verloop_77718);
+        stroke: url(#Naamloos_verloop_114927);
+      }
+
+      .st46 {
+        fill: url(#Naamloos_verloop_7777);
+        stroke: url(#Naamloos_verloop_1099);
+      }
+    </style>
+    <linearGradient id="Naamloos_verloop_55" data-name="Naamloos verloop 55" x1="465.55" y1="172.07" x2="465.97" y2="172.07" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fccb00"/>
+      <stop offset=".25" stop-color="#fffad2"/>
+      <stop offset=".29" stop-color="#f9f0c0"/>
+      <stop offset=".36" stop-color="#ecd893"/>
+      <stop offset=".46" stop-color="#d7b14c"/>
+      <stop offset=".53" stop-color="#c9961a"/>
+      <stop offset=".8" stop-color="#e9cd75"/>
+      <stop offset=".87" stop-color="#f2dc8e"/>
+      <stop offset="1" stop-color="#fffad2"/>
+    </linearGradient>
+    <linearGradient id="Naamloos_verloop_551" data-name="Naamloos verloop 55" x1="321.34" y1="523.14" x2="324.24" y2="523.14" xlink:href="#Naamloos_verloop_55"/>
+    <linearGradient id="Naamloos_verloop_552" data-name="Naamloos verloop 55" x1="481.8" y1="181.56" x2="484.69" y2="181.56" xlink:href="#Naamloos_verloop_55"/>
+    <linearGradient id="Naamloos_verloop_553" data-name="Naamloos verloop 55" x1="482.64" y1="189.3" x2="485.54" y2="189.3" xlink:href="#Naamloos_verloop_55"/>
+    <linearGradient id="Naamloos_verloop_554" data-name="Naamloos verloop 55" x1="720.85" y1="349.31" x2="502.89" y2="422.95" xlink:href="#Naamloos_verloop_55"/>
+    <linearGradient id="Naamloos_verloop_555" data-name="Naamloos verloop 55" x1="283.17" y1="348.05" x2="501.13" y2="421.69" xlink:href="#Naamloos_verloop_55"/>
+    <linearGradient id="Essen" x1="1399.56" y1="-1809.52" x2="1399.56" y2="-1809.52" gradientUnits="userSpaceOnUse">
+      <stop offset=".01" stop-color="#fef4d8"/>
+      <stop offset=".17" stop-color="#fce0a9"/>
+      <stop offset=".3" stop-color="#fce8b7"/>
+      <stop offset=".54" stop-color="#efd8aa"/>
+      <stop offset=".66" stop-color="#f6dbaa"/>
+      <stop offset=".78" stop-color="#fdf2da"/>
+      <stop offset=".96" stop-color="#fbe7c2"/>
+    </linearGradient>
+    <linearGradient id="Naamloos_verloop_777" data-name="Naamloos verloop 777" x1="77.15" y1="770.02" x2="153.88" y2="770.02" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fccb00"/>
+      <stop offset=".25" stop-color="#fffad2"/>
+      <stop offset=".3" stop-color="#f9f0c0"/>
+      <stop offset=".39" stop-color="#ecd893"/>
+      <stop offset=".51" stop-color="#d7b14c"/>
+      <stop offset=".6" stop-color="#c9961a"/>
+      <stop offset=".81" stop-color="#e9cd75"/>
+      <stop offset=".87" stop-color="#f2dc8e"/>
+      <stop offset="1" stop-color="#fffad2"/>
+    </linearGradient>
+    <radialGradient id="Naamloos_verloop_1149" data-name="Naamloos verloop 1149" cx="115.5" cy="770.02" fx="115.5" fy="770.02" r="46.3" gradientUnits="userSpaceOnUse">
+      <stop offset=".18" stop-color="#f8f0e4"/>
+      <stop offset=".59" stop-color="#f2d78f"/>
+      <stop offset="1" stop-color="#c58511"/>
+    </radialGradient>
+    <linearGradient id="Naamloos_verloop_7771" data-name="Naamloos verloop 777" x1="374.22" y1="789.71" x2="416.48" y2="789.71" xlink:href="#Naamloos_verloop_777"/>
+    <radialGradient id="Naamloos_verloop_11491" data-name="Naamloos verloop 1149" cx="395.47" cy="789.71" fx="395.47" fy="789.71" r="28.58" xlink:href="#Naamloos_verloop_1149"/>
+    <linearGradient id="Naamloos_verloop_7772" data-name="Naamloos verloop 777" x1="570.27" y1="770.91" x2="640.09" y2="770.91" xlink:href="#Naamloos_verloop_777"/>
+    <radialGradient id="Naamloos_verloop_11492" data-name="Naamloos verloop 1149" cx="605.18" cy="770.91" fx="605.18" fy="770.91" r="45.4" xlink:href="#Naamloos_verloop_1149"/>
+    <radialGradient id="Naamloos_verloop_11493" data-name="Naamloos verloop 1149" cx="598.59" cy="788.21" fx="598.59" fy="788.21" r="25.16" xlink:href="#Naamloos_verloop_1149"/>
+    <linearGradient id="Naamloos_verloop_7773" data-name="Naamloos verloop 777" x1="767.45" y1="770.04" x2="836.15" y2="770.04" xlink:href="#Naamloos_verloop_777"/>
+    <radialGradient id="Naamloos_verloop_11494" data-name="Naamloos verloop 1149" cx="801.91" cy="770.09" fx="801.91" fy="770.09" r="45.7" xlink:href="#Naamloos_verloop_1149"/>
+    <linearGradient id="Naamloos_verloop_7774" data-name="Naamloos verloop 777" x1="842.54" y1="787.87" x2="871.77" y2="787.87" xlink:href="#Naamloos_verloop_777"/>
+    <radialGradient id="Naamloos_verloop_11495" data-name="Naamloos verloop 1149" cx="856.46" cy="787.84" fx="856.46" fy="787.84" r="27.2" xlink:href="#Naamloos_verloop_1149"/>
+    <linearGradient id="Essen1" data-name="Essen" x1="309.85" y1="875.5" x2="309.85" y2="875.5" xlink:href="#Essen"/>
+    <linearGradient id="Essen2" data-name="Essen" x1="88.51" y1="878.88" x2="88.51" y2="878.88" xlink:href="#Essen"/>
+    <linearGradient id="Naamloos_verloop_7775" data-name="Naamloos verloop 777" x1="583.44" y1="700.09" x2="583.44" y2="700.09" xlink:href="#Naamloos_verloop_777"/>
+    <radialGradient id="Naamloos_verloop_479" data-name="Naamloos verloop 479" cx="583.44" cy="700.09" fx="583.44" fy="700.09" r="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fccb00"/>
+      <stop offset=".25" stop-color="#fffad2"/>
+      <stop offset=".3" stop-color="#f9f0c0"/>
+      <stop offset=".39" stop-color="#ecd893"/>
+      <stop offset=".51" stop-color="#d7b14c"/>
+      <stop offset=".6" stop-color="#c9961a"/>
+      <stop offset=".81" stop-color="#e9cd75"/>
+      <stop offset=".87" stop-color="#f2dc8e"/>
+      <stop offset="1" stop-color="#fffad2"/>
+    </radialGradient>
+    <linearGradient id="Naamloos_verloop_7776" data-name="Naamloos verloop 777" x1="851.01" y1="736.25" x2="866.01" y2="736.25" xlink:href="#Naamloos_verloop_777"/>
+    <linearGradient id="Naamloos_verloop_7777" data-name="Naamloos verloop 777" x1="300.01" y1="877.75" x2="311.01" y2="877.75" xlink:href="#Naamloos_verloop_777"/>
+    <linearGradient id="Naamloos_verloop_1099" data-name="Naamloos verloop 1099" x1="299.52" y1="877.75" x2="311.5" y2="877.75" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#efc981"/>
+      <stop offset=".19" stop-color="#f2d78f"/>
+      <stop offset=".41" stop-color="#f8f0e4"/>
+      <stop offset=".73" stop-color="#c58511"/>
+      <stop offset=".9" stop-color="#e4b76c"/>
+      <stop offset=".95" stop-color="#eec687"/>
+    </linearGradient>
+    <linearGradient id="Naamloos_verloop_7778" data-name="Naamloos verloop 777" x1="76.7" y1="877.75" x2="90.01" y2="877.75" xlink:href="#Naamloos_verloop_777"/>
+    <radialGradient id="Naamloos_verloop_11496" data-name="Naamloos verloop 1149" cx="83.37" cy="877.75" fx="83.37" fy="877.75" r="6.66" xlink:href="#Naamloos_verloop_1149"/>
+    <linearGradient id="Naamloos_verloop_7779" data-name="Naamloos verloop 777" x1="89.51" y1="877.25" x2="300.51" y2="877.25" xlink:href="#Naamloos_verloop_777"/>
+    <radialGradient id="Naamloos_verloop_11497" data-name="Naamloos verloop 1149" cx="195.2" cy="877.25" fx="195.2" fy="877.25" r="74.75" xlink:href="#Naamloos_verloop_1149"/>
+    <linearGradient id="Essen3" data-name="Essen" x1="938" y1="875.51" x2="938" y2="875.51" xlink:href="#Essen"/>
+    <linearGradient id="Essen4" data-name="Essen" x1="754.63" y1="878.88" x2="754.63" y2="878.88" gradientTransform="translate(1681.98) rotate(-180) scale(1 -1)" xlink:href="#Essen"/>
+    <linearGradient id="Naamloos_verloop_77710" data-name="Naamloos verloop 777" x1="966.13" y1="877.75" x2="977.13" y2="877.75" gradientTransform="translate(1681.98) rotate(-180) scale(1 -1)" xlink:href="#Naamloos_verloop_777"/>
+    <linearGradient id="Naamloos_verloop_10991" data-name="Naamloos verloop 1099" x1="965.64" y1="877.75" x2="977.63" y2="877.75" gradientTransform="translate(1681.98) rotate(-180) scale(1 -1)" xlink:href="#Naamloos_verloop_1099"/>
+    <linearGradient id="Naamloos_verloop_77711" data-name="Naamloos verloop 777" x1="742.82" y1="877.76" x2="756.13" y2="877.76" gradientTransform="translate(1681.98) rotate(-180) scale(1 -1)" xlink:href="#Naamloos_verloop_777"/>
+    <radialGradient id="Naamloos_verloop_11498" data-name="Naamloos verloop 1149" cx="749.49" cy="877.76" fx="749.49" fy="877.76" r="6.66" gradientTransform="translate(1681.98) rotate(-180) scale(1 -1)" xlink:href="#Naamloos_verloop_1149"/>
+    <linearGradient id="Naamloos_verloop_77712" data-name="Naamloos verloop 777" x1="755.63" y1="877.26" x2="966.63" y2="877.26" gradientTransform="translate(1681.98) rotate(-180) scale(1 -1)" xlink:href="#Naamloos_verloop_777"/>
+    <radialGradient id="Naamloos_verloop_11499" data-name="Naamloos verloop 1149" cx="861.32" cy="877.26" fx="861.32" fy="877.26" r="74.75" gradientTransform="translate(1681.98) rotate(-180) scale(1 -1)" xlink:href="#Naamloos_verloop_1149"/>
+    <linearGradient id="Naamloos_verloop_77713" data-name="Naamloos verloop 777" x1="428.09" y1="788.78" x2="491.57" y2="788.78" xlink:href="#Naamloos_verloop_777"/>
+    <radialGradient id="Naamloos_verloop_114910" data-name="Naamloos verloop 1149" cx="459.83" cy="788.78" fx="459.83" fy="788.78" r="34.24" gradientTransform="translate(0 23.69) scale(1 .97)" xlink:href="#Naamloos_verloop_1149"/>
+    <radialGradient id="Naamloos_verloop_114911" data-name="Naamloos verloop 1149" cx="454.59" cy="800.33" fx="454.59" fy="800.33" r="15.21" gradientTransform="translate(0 24.03) scale(1 .97)" xlink:href="#Naamloos_verloop_1149"/>
+    <linearGradient id="Naamloos_verloop_77714" data-name="Naamloos verloop 777" x1="164.29" y1="788.88" x2="222.51" y2="788.88" xlink:href="#Naamloos_verloop_777"/>
+    <radialGradient id="Naamloos_verloop_114912" data-name="Naamloos verloop 1149" cx="193.52" cy="788.88" fx="193.52" fy="788.88" r="32.96" gradientTransform="translate(0 23.69) scale(1 .97)" xlink:href="#Naamloos_verloop_1149"/>
+    <radialGradient id="Naamloos_verloop_114913" data-name="Naamloos verloop 1149" cx="193.52" cy="768.37" fx="193.52" fy="768.37" r="14.64" gradientTransform="translate(0 23.08) scale(1 .97)" xlink:href="#Naamloos_verloop_1149"/>
+    <linearGradient id="Naamloos_verloop_77715" data-name="Naamloos verloop 777" x1="673.66" y1="770.27" x2="760.51" y2="770.27" xlink:href="#Naamloos_verloop_777"/>
+    <radialGradient id="Naamloos_verloop_114914" data-name="Naamloos verloop 1149" cx="717.09" cy="770.27" fx="717.09" fy="770.27" r="49.19" xlink:href="#Naamloos_verloop_1149"/>
+    <linearGradient id="Naamloos_verloop_77716" data-name="Naamloos verloop 777" x1="876.41" y1="789.93" x2="933.52" y2="789.93" xlink:href="#Naamloos_verloop_777"/>
+    <radialGradient id="Naamloos_verloop_114915" data-name="Naamloos verloop 1149" cx="905.41" cy="789.93" fx="905.41" fy="789.93" r="33.11" xlink:href="#Naamloos_verloop_1149"/>
+    <linearGradient id="Naamloos_verloop_77717" data-name="Naamloos verloop 777" x1="265.89" y1="770.83" x2="367.83" y2="770.83" xlink:href="#Naamloos_verloop_777"/>
+    <radialGradient id="Naamloos_verloop_114916" data-name="Naamloos verloop 1149" cx="316.86" cy="770.83" fx="316.86" fy="770.83" r="53.07" xlink:href="#Naamloos_verloop_1149"/>
+    <radialGradient id="Naamloos_verloop_327" data-name="Naamloos verloop 327" cx="372.22" cy="852.46" fx="372.22" fy="852.46" r="9.78" gradientTransform="translate(-51.9 -730.54) scale(1.08 1.85)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2d2377"/>
+      <stop offset=".09" stop-color="#2e277a"/>
+      <stop offset=".19" stop-color="#333382"/>
+      <stop offset=".28" stop-color="#3c4891"/>
+      <stop offset=".38" stop-color="#4866a6"/>
+      <stop offset=".48" stop-color="#578bc1"/>
+      <stop offset=".49" stop-color="#598ec3"/>
+      <stop offset=".59" stop-color="#47699f"/>
+      <stop offset=".71" stop-color="#354278"/>
+      <stop offset=".83" stop-color="#28255d"/>
+      <stop offset=".93" stop-color="#1f144c"/>
+      <stop offset="1" stop-color="#1d0e46"/>
+    </radialGradient>
+    <radialGradient id="Naamloos_verloop_114917" data-name="Naamloos verloop 1149" cx="372.22" cy="851.71" fx="372.22" fy="851.71" r="10.66" gradientTransform="translate(-51.9 -730.54) scale(1.08 1.85)" xlink:href="#Naamloos_verloop_1149"/>
+    <radialGradient id="Naamloos_verloop_3271" data-name="Naamloos verloop 327" cx="370.4" cy="867.6" fx="370.4" fy="867.6" r="13.79" xlink:href="#Naamloos_verloop_327"/>
+    <radialGradient id="Naamloos_verloop_114918" data-name="Naamloos verloop 1149" cx="370.4" cy="867.69" fx="370.4" fy="867.69" r="14.73" gradientTransform="translate(-51.9 -730.54) scale(1.08 1.85)" xlink:href="#Naamloos_verloop_1149"/>
+    <radialGradient id="Naamloos_verloop_3272" data-name="Naamloos verloop 327" cx="429.68" cy="865.83" fx="429.68" fy="865.83" r="15.8" xlink:href="#Naamloos_verloop_327"/>
+    <radialGradient id="Naamloos_verloop_114919" data-name="Naamloos verloop 1149" cx="429.68" cy="865.83" fx="429.68" fy="865.83" r="16.79" gradientTransform="translate(-51.9 -730.54) scale(1.08 1.85)" xlink:href="#Naamloos_verloop_1149"/>
+    <radialGradient id="Naamloos_verloop_114920" data-name="Naamloos verloop 1149" cx="428.5" cy="858.71" fx="428.5" fy="858.71" r="9.3" gradientTransform="translate(-51.9 -730.54) scale(1.08 1.85)" xlink:href="#Naamloos_verloop_1149"/>
+    <radialGradient id="Naamloos_verloop_3273" data-name="Naamloos verloop 327" cx="439.18" cy="876.19" fx="439.18" fy="876.19" r="8.68" xlink:href="#Naamloos_verloop_327"/>
+    <radialGradient id="Naamloos_verloop_114921" data-name="Naamloos verloop 1149" cx="439.6" cy="876.36" fx="439.6" fy="876.36" r="9.71" gradientTransform="translate(-51.9 -730.54) scale(1.08 1.85)" xlink:href="#Naamloos_verloop_1149"/>
+    <radialGradient id="Naamloos_verloop_3274" data-name="Naamloos verloop 327" cx="491.4" cy="865.78" fx="491.4" fy="865.78" r="18.06" xlink:href="#Naamloos_verloop_327"/>
+    <radialGradient id="Messing_radiaal" data-name="Messing radiaal" cx="493.14" cy="865.37" fx="493.14" fy="865.37" r="20.9" gradientTransform="translate(-51.9 -730.54) scale(1.08 1.85)" gradientUnits="userSpaceOnUse">
+      <stop offset=".18" stop-color="#f8f0e4"/>
+      <stop offset=".59" stop-color="#f2d78f"/>
+      <stop offset="1" stop-color="#c58511"/>
+    </radialGradient>
+    <radialGradient id="Naamloos_verloop_114922" data-name="Naamloos verloop 1149" cx="490.98" cy="863.34" fx="490.98" fy="863.34" r="6.26" gradientTransform="translate(-51.9 -730.54) scale(1.08 1.85)" xlink:href="#Naamloos_verloop_1149"/>
+    <radialGradient id="Naamloos_verloop_3275" data-name="Naamloos verloop 327" cx="555.51" cy="866.88" fx="555.51" fy="866.88" r="18.91" xlink:href="#Naamloos_verloop_327"/>
+    <radialGradient id="Naamloos_verloop_114923" data-name="Naamloos verloop 1149" cx="555.51" cy="866.88" fx="555.51" fy="866.88" r="19.91" gradientTransform="translate(-51.9 -730.54) scale(1.08 1.85)" xlink:href="#Naamloos_verloop_1149"/>
+    <radialGradient id="Naamloos_verloop_3276" data-name="Naamloos verloop 327" cx="620.32" cy="866.6" fx="620.32" fy="866.6" r="17.74" xlink:href="#Naamloos_verloop_327"/>
+    <radialGradient id="Naamloos_verloop_114924" data-name="Naamloos verloop 1149" cx="620.32" cy="866.6" fx="620.32" fy="866.6" r="18.74" gradientTransform="translate(-51.9 -730.54) scale(1.08 1.85)" xlink:href="#Naamloos_verloop_1149"/>
+    <radialGradient id="Naamloos_verloop_3277" data-name="Naamloos verloop 327" cx="679.25" cy="852.43" fx="679.25" fy="852.43" r="9.57" xlink:href="#Naamloos_verloop_327"/>
+    <radialGradient id="Naamloos_verloop_114925" data-name="Naamloos verloop 1149" cx="679.17" cy="853.58" fx="679.17" fy="853.58" r="10.84" gradientTransform="translate(-51.9 -730.54) scale(1.08 1.85)" xlink:href="#Naamloos_verloop_1149"/>
+    <radialGradient id="Naamloos_verloop_3278" data-name="Naamloos verloop 327" cx="679.8" cy="868.44" fx="679.8" fy="868.44" r="15.63" xlink:href="#Naamloos_verloop_327"/>
+    <radialGradient id="Naamloos_verloop_114926" data-name="Naamloos verloop 1149" cx="680.14" cy="868.54" fx="680.14" fy="868.54" r="16.42" gradientTransform="translate(-51.9 -730.54) scale(1.08 1.85)" xlink:href="#Naamloos_verloop_1149"/>
+    <radialGradient id="Naamloos_verloop_4791" data-name="Naamloos verloop 479" cx="501.73" cy="141.71" fx="501.73" fy="141.71" r="24.73" xlink:href="#Naamloos_verloop_479"/>
+    <radialGradient id="Naamloos_verloop_4792" data-name="Naamloos verloop 479" cx="500.7" cy="141.71" fx="500.7" fy="141.71" r="26.85" xlink:href="#Naamloos_verloop_479"/>
+    <linearGradient id="Essen5" data-name="Essen" x1="527.9" y1="169.34" x2="527.9" y2="169.34" xlink:href="#Essen"/>
+    <linearGradient id="Essen6" data-name="Essen" x1="480.16" y1="171.39" x2="480.16" y2="171.39" xlink:href="#Essen"/>
+    <linearGradient id="Essen7" data-name="Essen" x1="478.03" y1="169.72" x2="478.03" y2="169.72" xlink:href="#Essen"/>
+    <linearGradient id="Essen8" data-name="Essen" x1="522.62" y1="169.34" x2="522.62" y2="169.34" xlink:href="#Essen"/>
+    <radialGradient id="Naamloos_verloop_4793" data-name="Naamloos verloop 479" cx="501.03" cy="171.28" fx="501.03" fy="171.28" r="16.3" xlink:href="#Naamloos_verloop_479"/>
+    <radialGradient id="Naamloos_verloop_4794" data-name="Naamloos verloop 479" cx="500.94" cy="171.56" fx="500.94" fy="171.56" r="17.46" xlink:href="#Naamloos_verloop_479"/>
+    <linearGradient id="Naamloos_verloop_77718" data-name="Naamloos verloop 777" x1="232.93" y1="443.47" x2="656.09" y2="443.47" xlink:href="#Naamloos_verloop_777"/>
+    <radialGradient id="Naamloos_verloop_114927" data-name="Naamloos verloop 1149" cx="445.16" cy="443.61" fx="445.16" fy="443.61" r="239.21" xlink:href="#Naamloos_verloop_1149"/>
+    <linearGradient id="Essen9" data-name="Essen" x1="652.42" y1="654.45" x2="652.42" y2="654.45" xlink:href="#Essen"/>
+    <linearGradient id="Naamloos_verloop_77719" data-name="Naamloos verloop 777" x1="426.49" y1="340.88" x2="486.36" y2="340.88" xlink:href="#Naamloos_verloop_777"/>
+    <radialGradient id="Naamloos_verloop_114928" data-name="Naamloos verloop 1149" cx="456.43" cy="340.2" fx="456.43" fy="340.2" r="119.16" xlink:href="#Naamloos_verloop_1149"/>
+    <radialGradient id="Naamloos_verloop_3279" data-name="Naamloos verloop 327" cx="664.77" cy="629.88" fx="664.77" fy="629.88" r="68.08" gradientTransform="translate(5.27)" xlink:href="#Naamloos_verloop_327"/>
+    <radialGradient id="Naamloos_verloop_114929" data-name="Naamloos verloop 1149" cx="665.13" cy="630.02" fx="665.13" fy="630.02" r="68.59" gradientTransform="translate(5.27)" xlink:href="#Naamloos_verloop_1149"/>
+    <radialGradient id="Naamloos_verloop_721" data-name="Naamloos verloop 721" cx="530.16" cy="478.19" fx="530.16" fy="478.19" r="85.92" gradientTransform="translate(-205.74 -438.88) rotate(11.8) scale(1.64 1.74) skewX(-.7)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2d2377"/>
+      <stop offset=".09" stop-color="#2e277a"/>
+      <stop offset=".19" stop-color="#333382"/>
+      <stop offset=".28" stop-color="#3c4891"/>
+      <stop offset=".38" stop-color="#4866a6"/>
+      <stop offset=".48" stop-color="#578bc1"/>
+      <stop offset=".49" stop-color="#598ec3"/>
+      <stop offset=".56" stop-color="#47699f"/>
+      <stop offset=".65" stop-color="#354278"/>
+      <stop offset=".73" stop-color="#28255d"/>
+      <stop offset=".81" stop-color="#1f144c"/>
+      <stop offset=".86" stop-color="#1d0e46"/>
+    </radialGradient>
+    <linearGradient id="Naamloos_verloop_3" data-name="Naamloos verloop 3" x1="495.51" y1="788.25" x2="567.51" y2="788.25" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fccb00"/>
+      <stop offset=".25" stop-color="#fffad2"/>
+      <stop offset=".3" stop-color="#f9f0c0"/>
+      <stop offset=".39" stop-color="#ecd893"/>
+      <stop offset=".51" stop-color="#d7b14c"/>
+      <stop offset=".6" stop-color="#c9961a"/>
+      <stop offset=".81" stop-color="#e9cd75"/>
+      <stop offset=".87" stop-color="#f2dc8e"/>
+      <stop offset="1" stop-color="#fffad2"/>
+    </linearGradient>
+    <radialGradient id="Naamloos_verloop_27" data-name="Naamloos verloop 27" cx="531.86" cy="788.06" fx="531.86" fy="788.06" r="36.63" gradientUnits="userSpaceOnUse">
+      <stop offset=".18" stop-color="#f8f0e4"/>
+      <stop offset=".59" stop-color="#f2d78f"/>
+      <stop offset="1" stop-color="#c58511"/>
+    </radialGradient>
+  </defs>
+  <path class="st50" d="M536.98,170.27c.14.02.28.03.42.05"/>
+  <polygon class="st49" points="465.55 172.04 465.97 172.02 465.57 172.13 465.55 172.04"/>
+  <path class="st50" d="M481.56,600.42"/>
+  <path class="st51" d="M322.79,524.64c1.93,0,1.93-3,0-3s-1.93,3,0,3h0Z"/>
+  <path class="st48" d="M483.25,183.06c1.93,0,1.93-3,0-3s-1.93,3,0,3h0Z"/>
+  <path class="st54" d="M484.09,190.8c1.93,0,1.93-3,0-3s-1.93,3,0,3h0Z"/>
+  <path class="st47" d="M538.88,201.1c11.58,1.35,23.13,3.43,34.52,6.38,11.35,3.06,22.55,6.92,33.37,11.8,10.81,4.88,21.28,10.71,31.09,17.58l3.68,2.58,3.59,2.72c2.42,1.78,4.69,3.75,7.03,5.64,4.56,3.92,9.03,7.97,13.22,12.33,4.25,4.3,8.16,8.91,12,13.59,1.84,2.39,3.73,4.77,5.5,7.23,1.74,2.48,3.55,4.92,5.16,7.48,6.66,10.13,12.45,20.85,17.31,31.96,1.13,2.8,2.34,5.62,3.41,8.4l3.08,8.35,3.04,8.43c.54,1.38.93,2.88,1.38,4.32l1.32,4.37c.43,1.46.9,2.91,1.3,4.38l1.1,4.45,1.09,4.46.54,2.23.43,2.26,1.7,9.05,1.21,9.15c.09.76.22,1.53.29,2.29l.19,2.31.37,4.62c.1,1.54.28,3.08.32,4.63l.11,4.64.12,4.65c.06,1.55-.04,3.1-.05,4.65l-.11,4.66-.06,2.33c-.04.78-.11,1.55-.17,2.33-.26,3.1-.44,6.22-.75,9.32l-1.22,9.29c-.49,3.08-1.13,6.14-1.7,9.22-.15.77-.28,1.54-.45,2.3l-.56,2.28-1.12,4.56c-3.17,12.11-7.62,23.9-13.24,35.05-5.59,11.17-12.42,21.63-20.06,31.33-1.86,2.47-3.9,4.78-5.89,7.13l-3,3.51c-1.04,1.13-2.08,2.26-3.13,3.37-4.18,4.5-8.56,8.77-13.03,12.91l-6.86,6.03c-2.32,1.96-4.73,3.82-7.09,5.71l-1.78,1.41-1.83,1.35-3.65,2.68c-1.23.88-2.44,1.78-3.68,2.63l-3.76,2.51c-10.04,6.66-20.45,12.64-31.27,17.67-10.81,5.03-21.88,9.37-33.28,12.58l-1.36-2.73c9.28-7.22,18.41-14.28,27.18-21.62,8.81-7.28,17.22-14.88,25.25-22.71,8.01-7.85,15.72-15.86,22.82-24.3,3.5-4.25,7.06-8.43,10.28-12.84l2.5-3.24,2.36-3.33c1.57-2.22,3.19-4.4,4.61-6.7,6.04-8.98,11.55-18.23,16.37-27.76,4.84-9.52,9.12-19.28,12.65-29.34,3.55-10.04,6.3-20.43,7.85-31.05.11-.66.23-1.32.33-1.99l.22-2,.44-4.01c.13-1.34.35-2.67.4-4.02l.19-4.04.18-4.04c.06-1.35-.01-2.7-.01-4.05l-.05-4.06-.02-2.03c0-.68-.08-1.35-.12-2.03l-.58-8.13-1.03-8.11-.26-2.03-.36-2.02-.74-4.04-.74-4.04c-.28-1.34-.63-2.67-.94-4.01l-.96-4.01c-.34-1.34-.59-2.67-1.03-4.02l-2.39-8.07-2.45-8.12c-.85-2.68-1.78-5.24-2.66-7.88-3.69-10.42-8.23-20.52-13.62-30.18-1.3-2.45-2.79-4.77-4.2-7.15-1.45-2.36-3.01-4.64-4.53-6.96-3.19-4.52-6.47-9.01-10.08-13.22-14.13-17.16-31.85-31.47-51.59-42.53-19.77-11.06-41.56-18.82-64.08-23.7l.49-3.01Z"/>
+  <path class="st53" d="M465.63,202.85c-22.53,4.88-44.31,12.64-64.08,23.7-19.74,11.06-37.46,25.36-51.59,42.53-3.61,4.22-6.88,8.71-10.08,13.22-1.52,2.31-3.08,4.6-4.53,6.96-1.42,2.38-2.91,4.7-4.2,7.15-5.39,9.65-9.93,19.76-13.62,30.18-.88,2.63-1.81,5.2-2.66,7.88l-2.45,8.12-2.39,8.07c-.44,1.35-.69,2.68-1.03,4.02l-.96,4.01c-.31,1.34-.66,2.67-.94,4.01l-.74,4.04-.74,4.04-.36,2.02-.26,2.03-1.03,8.11-.58,8.13c-.04.68-.11,1.35-.12,2.03l-.02,2.03-.05,4.06c0,1.35-.08,2.7-.01,4.05l.18,4.04.19,4.04c.05,1.35.27,2.68.4,4.02l.44,4.01.22,2c.09.66.22,1.33.33,1.99,1.56,10.62,4.3,21,7.85,31.05,3.53,10.06,7.8,19.82,12.65,29.34,4.82,9.53,10.33,18.77,16.37,27.76,1.43,2.3,3.04,4.49,4.61,6.7l2.36,3.33,2.5,3.24c3.22,4.42,6.78,8.59,10.28,12.84,7.1,8.44,14.81,16.45,22.82,24.3,8.03,7.83,16.44,15.42,25.25,22.71,8.77,7.34,17.9,14.4,27.18,21.62l-1.36,2.73c-11.4-3.21-22.47-7.55-33.28-12.58-10.82-5.03-21.23-11.01-31.27-17.67l-3.76-2.51c-1.25-.85-2.45-1.75-3.68-2.63l-3.65-2.68-1.83-1.35-1.78-1.41c-2.36-1.89-4.77-3.76-7.09-5.71l-6.86-6.03c-4.47-4.14-8.86-8.41-13.03-12.91-1.06-1.11-2.1-2.24-3.13-3.37l-3-3.51c-2-2.34-4.03-4.66-5.89-7.13-7.64-9.7-14.47-20.16-20.06-31.33-5.62-11.15-10.07-22.93-13.24-35.05l-1.12-4.56-.56-2.28c-.17-.76-.3-1.54-.45-2.3-.57-3.08-1.21-6.14-1.7-9.22l-1.22-9.29c-.31-3.1-.49-6.22-.75-9.32-.06-.78-.13-1.55-.17-2.33l-.06-2.33-.11-4.66c-.01-1.55-.12-3.1-.05-4.65l.12-4.65.11-4.64c.04-1.55.22-3.09.32-4.63l.37-4.62.19-2.31c.06-.77.19-1.53.29-2.29l1.21-9.15,1.7-9.05.43-2.26.54-2.23,1.09-4.46,1.1-4.45c.4-1.47.87-2.92,1.3-4.38l1.32-4.37c.46-1.45.85-2.94,1.38-4.32l3.04-8.43,3.08-8.35c1.06-2.79,2.27-5.61,3.41-8.4,4.87-11.11,10.65-21.83,17.31-31.96,1.61-2.56,3.43-5,5.16-7.48,1.77-2.46,3.65-4.83,5.5-7.23,3.84-4.68,7.75-9.29,12-13.59,4.18-4.35,8.66-8.41,13.22-12.33,2.34-1.89,4.61-3.86,7.03-5.64l3.59-2.72,3.68-2.58c9.81-6.87,20.28-12.69,31.09-17.58,10.82-4.88,22.02-8.74,33.37-11.8,11.39-2.95,22.93-5.03,34.52-6.38l.49,3.01Z"/>
+  <path class="st10" d="M1399.56-1809.52"/>
+  <path class="st31" d="M77.15,717.63h35.44l-10.01,6.64c-3.31,40.06-17.76,126.39,51.31,73.46,0,0-.68,24.64-.68,24.64-14.24.13-59.09-.1-74.03,0,13.29-4.28,17.22-106.04-2.02-103.84"/>
+  <path class="st25" d="M374.22,759.99c4.82-1.73,8.43-3.21,11.11-4.13,9.68-1.11,8.68,10.89,6.68,16.89,6-7,13-18,22-14,4,2,3,13-2,17-1-3,2-9-2-8-17,7-13,29-14.71,45.45.36,2.08,1.06,4,2.29,5.69,1.23,1.69,2.97,3.16,5.4,4.36.22-1.43-33.47,2.79-27.37-1.94,8.35,2.44,9.29-65.05-1.41-61.34Z"/>
+  <path class="st42" d="M612.29,723.06c30.28-13.15,17.2-.95,19.88,21,0,0,0,71.72,0,71.72,2.12.58,9.55-.73,7.59,3.75-12.76.97-20.87,12.3-18.75-6.94-13.84,19.51-39.6,12.64-48.56-7.6-10.71-28.81,20.06-69.75,48-43.59-1.87-7.13,6-40.53-8.91-38.25"/>
+  <path class="st9" d="M616.14,768.59c-29.53-38.5-54.24,41.64-16.5,49.41,25.36,3.53,14.32-35.77,16.5-48.94"/>
+  <path class="st40" d="M768.29,722.78l19.88-6.84c4.31,4.34-11.16,55.59,10.87,39.56,44.47-32.35,13.82,67.12,37.04,64.6,1.77,5.83-25.61,2.44-27.84,3.56,1.56-2.21,6.33-4.78,8.81-5.72,0,0-1.03-50.44-1.03-50.44-2.55-7.11-10.94-7.09-17.25-6-16.05,3.41-9.66,43.85-10.97,54.47.58,4.54,5.85,3.78,8.81,5.81-1.52,2.23-35.73,4.41-26.53-1.12,14.5,5.75,3.35-90.07,6.19-93.66-1.02-3.04-6.51-3.03-8.82-4.13"/>
+  <path class="st13" d="M842.54,759.06l19.31-5.91c3.1,5.25-8.1,72.79,8.34,67.31,9.31,4.18-25.74.7-25,1.78,8.85-3.79,3.54-50.51,4.56-57.47-.73-3.08-4.23-5.32-7.22-5.72Z"/>
+  <path class="st35" d="M309.85,875.5"/>
+  <path class="st33" d="M88.51,878.88"/>
+  <path class="st21" d="M583.44,700.09"/>
+  <path class="st52" d="M866.01,736.25c.14,9.73-15.14,9.73-15,0-.14-9.73,15.14-9.73,15,0Z"/>
+  <path class="st46" d="M311.01,877.75c-4.65,4.66-6.69,5.84-11,0,4.65-4.66,6.69-5.83,11,0Z"/>
+  <path class="st7" d="M90.01,877.75c-6.4,7.19-7.17,8.15-13.31,0,6.15-8.15,6.92-7.18,13.31,0Z"/>
+  <polyline class="st18" points="89.51 879.25 185.51 879.25 300.51 879.25 300.51 875.69 238.51 875.25 89.51 875.25"/>
+  <path class="st19" d="M938,875.51"/>
+  <path class="st28" d="M927.34,878.88"/>
+  <path class="st2" d="M704.84,877.76c4.65,4.66,6.69,5.84,11,0-4.65-4.66-6.69-5.83-11,0Z"/>
+  <path class="st14" d="M925.84,877.76c6.4,7.19,7.17,8.15,13.31,0-6.15-8.15-6.92-7.18-13.31,0Z"/>
+  <polyline class="st8" points="926.34 879.26 830.34 879.26 715.34 879.26 715.34 875.69 777.34 875.26 926.34 875.26"/>
+  <path class="st38" d="M434.51,775.25c18.97,1.37-2.91-21.5,26-19,6.89,4.93,7.94,17.4,7,25-11.36,2.61-29.42,7.34-37,17-8.14,14.66,5.59,28.98,21,26,18.27-6.99,11.62-17.28,20-2,6.22,5.79,21.08-1.77,20-10-2.27,1.86-6.62,6.32-10,5-3.77-12.71,4.83-53.56-10-62-12.47-6.8-50.72,1.58-37,20Z"/>
+  <path class="st34" d="M467.51,784.25c.61,14.76,2.76,35.1-19,32-8.41-1.99-7.26-10.33-7-17,2.66-6.95,19.86-12.61,26-15Z"/>
+  <path class="st3" d="M175.51,782.25h46c3.65-26.68-28.95-37.94-47-21-13.72,15.77-13.54,41.17,0,57,14.33,12.37,44.27,5.81,48-14-20.49,24.02-47.89,6.87-47-22Z"/>
+  <path class="st1" d="M176.51,779.25h34c.86-29.6-30.59-28.4-34,0"/>
+  <path class="st12" d="M760.51,750.25v-30c-1.99,10.23-19.16-2.42-24-3-56.65-8.48-87.02,67.74-38.99,100,17.81,10.48,44.96,7.48,63-1,0,0,0-23,0-23-2.49,11.92-12.99,23.24-25,26-42.57,6.57-52.68-48.5-40-79,19.39-31.35,52.91-21.83,65,10Z"/>
+  <path class="st24" d="M926.51,774.25c15.84-12.16-12.74-22.66-23-20-62.25,13.25-2.14,115.63,30,49.99-59.62,57.05-55.42-98.39-7-30"/>
+  <path class="st16" d="M268.51,753.25c-12.4,40.68,20.98,78.47,63,71,5.02-.44,23.25-13.84,26-8,.57-2.36-2.2-39.92,3-39,4.16.03,8.57.98,7-5-2.3,1.62-38.85-4.1-34,4,4.47-.72,10.08.31,12,5-1.72,17.98,7.91,32.41-16,38-92.21,2.33-30.27-164.26,27-69.99-.01-1.89-1.12-27.24-1-29-.93,10.56-16.68-2.64-21-3-28.55-4.13-55.35,8.2-66,36"/>
+  <path class="st6" d="M363.03,857.02v-14.83c-1.87,2.56-32.08-6.2-27.99,5.56,5.3,1.26,26.59-5.18,27.99,9.27Z"/>
+  <path class="st5" d="M339.24,847.44c-1.22,5.54,3.72,62.11-4.2,59.62,0,0,16.15,0,16.15,0-8.11.78-4.74-21.9-5.38-29.65,4.79-.61,11.64-1.12,12.92,9.27,0,0,0-20.39,0-20.39-1.68,7.11-9.52,5.6-12.92,5.56,0-.76,0-24.09,0-24.09"/>
+  <path class="st44" d="M396.41,842.2c35.74-9.91,37.11,39,9.69,37.07-3.11,34,13.25,26.99-9.69,27.79,5.46-.83,2.57-53.94,3.23-59.3-2.83.82-3.68-.69-3.23-5.56Z"/>
+  <path class="st29" d="M406.1,847.76c-5.58,64.45,36.98-7.77-7.35-.32"/>
+  <path class="st17" d="M416.31,878.19l14.55,28.87c-8.87,6.83-15.82-18.25-19.85-27.31"/>
+  <path class="st37" d="M470.69,886.67h11.84c1.34,5.85,6.68,16.27,1.08,20.38,0,0,12.92,0,12.92,0-1.87,1.12-17.41-64.56-18.3-66.72-1.71,4.82-15.73,69.21-20.45,66.72,1.59-1.63,20.95,3.86,8.61-3.7,0,0,4.31-16.68,4.31-16.68"/>
+  <path class="st43" d="M476.08,858.87c-3.3,16.63-10.16,25.26,5.38,22.24,0,0-5.38-22.24-5.38-22.24Z"/>
+  <path class="st23" d="M557.9,847.76c17.73.68,5.5-8.34-3.23-5.56-.88,6.45,1.52,5.68,4.31,5.56,0,0,0,42.62,0,42.62l-21.53-48.18h-11.84c-1.19,7.53,2.64,5.2,5.38,5.56-.94,6.59,3.14,61.12-4.31,61.15,0,0,14,0,14,0-9.09.37-4.26-43.99-5.38-51.89,24.82,43.21,29.15,97.62,26.91-7.41,0,0-3.23-1.85-3.23-1.85"/>
+  <path class="st27" d="M632.19,862.58c.05-11.8,1.78-21.49-7.54-20.38-23.15-7.19-36.38,34.53-19.38,63.01,11.28,9.06,22.77,3.51,29.07-14.83,0,0-9.69,12.98-9.69,12.98-18.48,5.16-19.55-18.05-18.3-42.63,5.23-17.45,20.91-14.85,25.84,1.86Z"/>
+  <path class="st22" d="M692.48,857.02c5.48-25.55-20.21-11.4-26.92-14.83,1.04,15.82,23.74-5.64,26.92,14.83Z"/>
+  <path class="st36" d="M675.66,847.76h0s-.44,24.74-.39,24.09c4.6.61,11.62.79,12.91-7.39,0,.71.01,20.86,0,20.35-.41-10.21-8.74-7.03-11.84-7.37.01.84-.02,26.63.01,25.92,6.75,1.88,15.17-1.38,18.29-11.05,6.21,28.78-23.22,12.7-30.14,16.6,9.08-1.89,4.27-52.45,5.38-61.15"/>
+  <path class="st32" d="M511.7,160.48c-.03-1.05.02-3.76,0-4.77-14.69-1.76,4.11-25.19-.85-35.12-8.88-12.21-20.03-.34-17.39,11.59,2.2,4.72,6.55,10.96,6.48,16.37-.51,2.12,1.25,7.21-2.56,5.97-15.34,11.81,25.08-.36,27.45,13.47-15.04,0-31.16,0-46.2,0,3.9-3.61,9.46-6.94,14.83-7.5"/>
+  <path class="st20" d="M527.9,169.34"/>
+  <path class="st26" d="M480.16,171.39"/>
+  <path class="st30" d="M478.03,169.72"/>
+  <path class="st39" d="M522.62,169.34"/>
+  <path class="st41" d="M524.03,169.72c-5.72,5.46-19.83,1.87-27.17,2.89-5.34-.53-14.99,1.89-18.82-2.89"/>
+  <path class="st45" d="M519.6,180.73c-12.52,57.82,60.49,28.19,45.28,69.65-6.09,40.59-33.4,18.32-57.47,35.7,0,0,9.36-1.85,9.36-1.85,22.32,23.39,49.19-20.32,32.87,4.79-24.84,135.36-145.21,387.98-316.71,393.01,154.28,9.19,345.89-155.91,312.15-317.03,51.28,110.18-84.36,305-188.24,339.23,157.59,21.15,247.89-233.82,184.43-353.37,95.4,91.06-94.95,399.24,114.82,350.64-156.19-56.41.39-248.13-105.16-340.42-34.34-41.91,34.96-91.79,18.72-134.85-38.62-7.13-42.25-18.07-50.07-45.93"/>
+  <path class="st15" d="M652.42,654.45"/>
+  <path class="st4" d="M481.34,176.04c.24.47,4.09-.64,3.95.34,7.09,35.37-22.47,43.19-50.1,48.98-.93,16.16,9.14,37.24,7.47,53.42-.02.19,20.09,33.34,20.15,33.55,5.71,18.38-1.22,44.06-2.79,65.24-.22.7-22.74,30.02-23.12,30.64-2.91,4.67,5.94-25.85,5.9-25.77-13.41,38.26-7.77,85.46,4.23,123.36-66.78-137.46,56.53-147.13-10.13-218.82,2.61-14.02-2.17-37.97-9.18-50.29-.14-15.54,12.21-16.36,23.8-20.37,25.54-5.83,30.43-15.62,29.82-40.29Z"/>
+  <path class="st11" d="M590.12,569.27c15.85,68.94,148.33,112.5,148.33,112.5,0,0-137.26,55.29-148.33-112.5Z"/>
+  <g>
+    <path class="st55" d="M558,409.55c-16.93,119.82-87.95,249.34-202.2,303.41-.82.4-2.19,1.51-1.75,2.05,122.09,38.02,224.42-200.99,203.97-305.49l-.03.02Z"/>
+    <image width="209" height="311" transform="translate(353 409)" xlink:href="data:image/png;base64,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"/>
+  </g>
+  <path class="st0" d="M545.51,754.25c25.75,7.14-.11,60.45,22,69,0,0-31,0-31,0,14.58-1.66,7.48-43.46,9-52-7.21-15.03-19.86-10.77-28,1,0,0,0,44,0,44,22.58,11.51-18,3.82-22,6,14.04.9,6.04-50.42,8-57.01-17.86-10.71,7.27-7.31,12-12,0,0,0,13,0,13,8.3-9.97,16.95-13.99,30-12"/>
+</svg>

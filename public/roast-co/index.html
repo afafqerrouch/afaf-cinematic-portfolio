@@ -1,0 +1,1278 @@
+<!doctype html>
+<html lang="en" class="scroll-pt-20">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Beveiligingsregels (CSP), dezelfde als op de portfolio (html/delen/meta.html): alleen eigen bestanden mogen laden. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="robots" content="noindex" />
+    <meta
+      name="description"
+      content="Roast &amp; Co. – artisan coffee for every moment. Small-batch coffee, roasted in Gent."
+    />
+    <title>Roast &amp; Co. – artisan coffee for every moment</title>
+
+    <!-- Lettertypes: zelf gehost (geen omweg via Google); de twee die meteen zichtbaar zijn vooraf laden -->
+    <link
+      rel="preload"
+      href="/roast-co/fonts/BodoniModa-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/roast-co/fonts/Manrope-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <!-- Alle CSS in één geminimaliseerde bundel (Tailwind + lettertypes + scroll-story): npm run build -->
+    <link rel="icon" href="/roast-co/favicon.svg" type="image/svg+xml" />
+    <!-- Eigen code (TypeScript). GSAP, Lenis en Bootstrap Icons komen uit npm en zitten mee in deze bundel: niets van een CDN. -->
+    <script type="module" crossorigin src="/bundels/roastco-CsIJ4idH.js"></script>
+    <link rel="modulepreload" crossorigin href="/bundels/hamburgermenu-CkuRgfKh.js">
+    <link rel="modulepreload" crossorigin href="/bundels/bewegingsvoorkeur-D6bpy63q.js">
+    <link rel="modulepreload" crossorigin href="/bundels/canvaskader-2GKEqo2H.js">
+    <link rel="stylesheet" crossorigin href="/bundels/roastco-T_6yW5Js.css">
+  </head>
+  <body class="bg-foam font-sans text-ink antialiased">
+    <header
+      class="sticky top-0 z-50 border-b border-ink/10 bg-cream text-espresso"
+    >
+      <div class="portfolio-context">
+        <span>School project demo</span>
+        <a href="/#projecten">Back to portfolio</a>
+      </div>
+      <nav
+        id="mainNav"
+        class="mx-auto flex max-w-6xl flex-wrap items-center justify-between px-4 py-3"
+        aria-label="Main navigation"
+      >
+        <a
+          href="#home"
+          class="flex items-center gap-2 font-display text-2xl font-bold"
+        >
+          <i class="bi bi-cup-hot-fill text-caramel" aria-hidden="true"></i>
+          Roast &amp; Co.
+        </a>
+        <button
+          id="navToggle"
+          type="button"
+          class="rounded-lg border border-ink/30 px-3 py-1 text-2xl lg:hidden"
+          aria-controls="navMenu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <i class="bi bi-list" aria-hidden="true"></i>
+        </button>
+        <div
+          id="navMenu"
+          class="hidden w-full lg:flex lg:w-auto lg:items-center lg:gap-8"
+        >
+          <ul
+            class="flex flex-col py-4 font-medium lg:flex-row lg:gap-6 lg:py-0"
+          >
+            <li>
+              <a
+                class="block py-2 text-xs font-semibold tracking-[0.12em] text-ink/60 uppercase transition hover:text-espresso data-active:text-espresso"
+                href="#home"
+                data-active
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                class="block py-2 text-xs font-semibold tracking-[0.12em] text-ink/60 uppercase transition hover:text-espresso data-active:text-espresso"
+                href="#favorites"
+                >Favorites</a
+              >
+            </li>
+            <li>
+              <a
+                class="block py-2 text-xs font-semibold tracking-[0.12em] text-ink/60 uppercase transition hover:text-espresso data-active:text-espresso"
+                href="#about"
+                >About</a
+              >
+            </li>
+            <li>
+              <a
+                class="block py-2 text-xs font-semibold tracking-[0.12em] text-ink/60 uppercase transition hover:text-espresso data-active:text-espresso"
+                href="#menu"
+                >Menu</a
+              >
+            </li>
+            <li>
+              <a
+                class="block py-2 text-xs font-semibold tracking-[0.12em] text-ink/60 uppercase transition hover:text-espresso data-active:text-espresso"
+                href="#reviews"
+                >Reviews</a
+              >
+            </li>
+            <li>
+              <a
+                class="block py-2 text-xs font-semibold tracking-[0.12em] text-ink/60 uppercase transition hover:text-espresso data-active:text-espresso"
+                href="#contact"
+                >Contact</a
+              >
+            </li>
+          </ul>
+          <a class="btn-pill mb-4 lg:mb-0" href="#visit"
+            >Visit us <i class="bi bi-arrow-right" aria-hidden="true"></i
+          ></a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!--
+        SCROLL-STORY (vervangt de oude hero)
+        Zonder JS of met prefers-reduced-motion: 4 gewone secties onder elkaar,
+        elk met een stilstaand eindbeeld. main2.js zet de klasse "is-animated"
+        op de sectie; dan wordt het één vastgezette (gepinde) scène met canvas.
+      -->
+      <section id="home" class="story" aria-label="Our coffee story">
+        <div class="story-stage">
+          <!-- Tekstlaag: gewone HTML (onderste laag) -->
+          <div class="story-text">
+            <article class="story-panel story-panel--hero" data-id="0">
+              <img
+                class="story-still"
+                src="/roast-co/assets/seq/v1/v01/frame_0000.webp"
+                loading="eager"
+                alt="One roasted coffee bean floating on a cream background"
+                width="1280"
+                height="720"
+              />
+              <div class="story-copy">
+                <h1 class="story-title">
+                  <span class="line"><span>Every bean</span></span>
+                  <span class="line"><span>has a</span></span>
+                  <span class="line"
+                    ><span class="story-title-soft">story</span></span
+                  >
+                </h1>
+                <p class="story-body">
+                  Small-batch beans, roasted in Gent every Monday. Scroll and
+                  follow one bean all the way to your cup.
+                </p>
+              </div>
+            </article>
+
+            <article class="story-panel" data-id="1">
+              <img
+                class="story-still"
+                src="/roast-co/assets/seq/v2/v02/frame_0047.webp"
+                alt="Coffee pouring from a brass spout into a caramel-coloured pour-over dripper on a glass carafe"
+                width="1280"
+                height="720"
+                loading="lazy"
+              />
+              <div class="story-copy">
+                <p class="story-num">1.</p>
+                <h2 class="story-title">
+                  <span class="line"><span>Brewed</span></span>
+                  <span class="line"><span>by hand</span></span>
+                </h2>
+                <p class="story-body">
+                  Every filter coffee is poured slowly, by hand, at the right
+                  temperature. It takes four minutes, and you can taste every
+                  one of them.
+                </p>
+                <div class="story-actions">
+                  <a class="btn-pill" href="#menu">
+                    See the menu
+                    <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                  </a>
+                  <a class="btn-pill btn-pill--ghost" href="#about"
+                    >Our story</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="story-panel" data-id="2">
+              <img
+                class="story-still"
+                src="/roast-co/assets/seq/v3/v03/frame_0047.webp"
+                alt="A glass carafe pouring coffee in a smooth spiral"
+                width="1280"
+                height="720"
+                loading="lazy"
+              />
+              <div class="story-copy">
+                <p class="story-num">2.</p>
+                <h2 class="story-title">
+                  <span class="line"><span>Poured</span></span>
+                  <span class="line"><span>with care</span></span>
+                </h2>
+                <p class="story-body">
+                  We weigh, time and taste every batch. If it is not right, we
+                  pour it again, so the cup on your table always is.
+                </p>
+              </div>
+            </article>
+
+            <article class="story-panel story-panel--right" data-id="3">
+              <img
+                class="story-still"
+                src="/roast-co/assets/seq/v5/v05/frame_0047.webp"
+                alt="A glass carafe pouring coffee into a stone-grey cup"
+                width="1280"
+                height="720"
+                loading="lazy"
+              />
+              <div class="story-copy">
+                <p class="story-num">3.</p>
+                <h2 class="story-title">
+                  <span class="line"><span>Your slow</span></span>
+                  <span class="line"><span>morning</span></span>
+                  <span class="line"><span>in Gent</span></span>
+                </h2>
+                <p class="story-body">
+                  Koffiestraat 12, a window seat and a cappuccino with your name
+                  on it. Open every day from 7:30.
+                </p>
+                <div class="story-actions">
+                  <a class="btn-pill" href="#visit">
+                    Find your cup
+                    <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                  </a>
+                  <a class="btn-pill btn-pill--ghost" href="#contact"
+                    >Reserve a table</a
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!--
+            Beeldlaag: canvas BOVEN de tekst met mix-blend-mode: multiply.
+            Crème × tekst = tekst blijft zichtbaar; de boon/kop staat er echt vóór.
+            pointer-events: none, dus knoppen eronder blijven klikbaar.
+          -->
+          <div class="story-visual" aria-hidden="true">
+            <div class="story-float">
+              <canvas class="story-canvas"></canvas>
+            </div>
+          </div>
+
+          <!-- Labels die bij de laatste scène invliegen (bovenste laag) -->
+          <ul class="story-labels" aria-hidden="true">
+            <li
+              class="story-label"
+              data-id="0"
+              data-r="-10"
+              style="--x: 9%; --y: 14%; --xm: 16%; --ym: 6%"
+            >
+              Origin
+            </li>
+            <li
+              class="story-label story-label--dark"
+              data-id="1"
+              data-r="8"
+              style="--x: 27%; --y: 29%; --xm: 60%; --ym: 12%"
+            >
+              Roast
+            </li>
+            <li
+              class="story-label story-label--tan"
+              data-id="2"
+              data-r="-5"
+              style="--x: 6%; --y: 45%; --xm: 10%; --ym: 28%"
+            >
+              Flavor
+            </li>
+            <li
+              class="story-label story-label--tan"
+              data-id="3"
+              data-r="6"
+              style="--x: 22%; --y: 58%; --xm: 66%; --ym: 32%"
+            >
+              Aroma
+            </li>
+            <li
+              class="story-label"
+              data-id="4"
+              data-r="14"
+              style="--x: 11%; --y: 72%; --xm: 14%; --ym: 44%"
+            >
+              Brew
+            </li>
+          </ul>
+
+          <!-- Voortgang: één stip per scène, links -->
+          <ol class="story-dots" aria-hidden="true">
+            <li data-id="0"></li>
+            <li data-id="1"></li>
+            <li data-id="2"></li>
+            <li data-id="3"></li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="favorites" class="py-16 lg:py-24">
+        <div class="mx-auto max-w-6xl px-4">
+          <div
+            class="mb-12 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between"
+          >
+            <div class="lg:max-w-xl">
+              <p class="eyebrow">Our favourites</p>
+              <h2 class="font-display text-4xl font-bold lg:text-5xl">
+                Three cups our regulars love
+              </h2>
+            </div>
+            <p class="text-ink/75 lg:max-w-sm">
+              Every drink starts with our house espresso blend: chocolatey,
+              round and roasted just a few days ago.
+            </p>
+          </div>
+
+          <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <article
+              class="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm transition duration-300 hover:-translate-y-1.5 hover:shadow-xl motion-reduce:transition-none motion-reduce:hover:translate-y-0"
+            >
+              <div class="overflow-hidden">
+                <img
+                  width="800"
+                  height="600"
+                  decoding="async"
+                  src="/roast-co/img/espresso.webp"
+                  class="aspect-4/3 w-full object-cover transition duration-500 group-hover:scale-105"
+                  alt="A cup of espresso seen from above"
+                  loading="lazy"
+                />
+              </div>
+              <div class="flex flex-1 flex-col p-6">
+                <div class="mb-2 flex items-start justify-between gap-2">
+                  <h3 class="font-display text-2xl font-bold">
+                    Classic Espresso
+                  </h3>
+                  <span
+                    class="rounded-full bg-espresso px-2.5 py-1 text-xs font-bold text-white"
+                    >Bestseller</span
+                  >
+                </div>
+                <p class="text-ink/75">
+                  Short, bold and full of flavour. Notes of dark chocolate and
+                  roasted hazelnut.
+                </p>
+                <div class="mt-auto flex items-center justify-between pt-6">
+                  <span class="text-2xl font-bold">€2,80</span>
+                  <a
+                    href="#menu"
+                    class="rounded-full border border-ink px-4 py-1.5 text-sm font-semibold transition hover:bg-ink hover:text-white"
+                    >Order</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm transition duration-300 hover:-translate-y-1.5 hover:shadow-xl motion-reduce:transition-none motion-reduce:hover:translate-y-0"
+            >
+              <div class="overflow-hidden">
+                <img
+                  width="800"
+                  height="600"
+                  decoding="async"
+                  src="/roast-co/img/cappuccino.webp"
+                  class="aspect-4/3 w-full object-cover transition duration-500 group-hover:scale-105"
+                  alt="A cappuccino with a latte art leaf"
+                  loading="lazy"
+                />
+              </div>
+              <div class="flex flex-1 flex-col p-6">
+                <div class="mb-2 flex items-start justify-between gap-2">
+                  <h3 class="font-display text-2xl font-bold">
+                    Velvet Cappuccino
+                  </h3>
+                  <span
+                    class="rounded-full bg-amber-400 px-2.5 py-1 text-xs font-bold text-espresso"
+                    >Signature</span
+                  >
+                </div>
+                <p class="text-ink/75">
+                  A double shot with silky milk foam. Ask for oat milk at no
+                  extra cost.
+                </p>
+                <div class="mt-auto flex items-center justify-between pt-6">
+                  <span class="text-2xl font-bold">€3,90</span>
+                  <a
+                    href="#menu"
+                    class="rounded-full border border-ink px-4 py-1.5 text-sm font-semibold transition hover:bg-ink hover:text-white"
+                    >Order</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm transition duration-300 hover:-translate-y-1.5 hover:shadow-xl motion-reduce:transition-none motion-reduce:hover:translate-y-0"
+            >
+              <div class="overflow-hidden">
+                <img
+                  width="800"
+                  height="600"
+                  decoding="async"
+                  src="/roast-co/img/iced-latte.webp"
+                  class="aspect-4/3 w-full object-cover transition duration-500 group-hover:scale-105"
+                  alt="An iced caramel latte in a tall glass"
+                  loading="lazy"
+                />
+              </div>
+              <div class="flex flex-1 flex-col p-6">
+                <div class="mb-2 flex items-start justify-between gap-2">
+                  <h3 class="font-display text-2xl font-bold">
+                    Iced Caramel Latte
+                  </h3>
+                  <span
+                    class="rounded-full bg-emerald-700 px-2.5 py-1 text-xs font-bold text-white"
+                    >New</span
+                  >
+                </div>
+                <p class="text-ink/75">
+                  Cold milk, espresso and our homemade salted caramel over ice.
+                </p>
+                <div class="mt-auto flex items-center justify-between pt-6">
+                  <span class="text-2xl font-bold">€4,60</span>
+                  <a
+                    href="#menu"
+                    class="rounded-full border border-ink px-4 py-1.5 text-sm font-semibold transition hover:bg-ink hover:text-white"
+                    >Order</a
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="bg-espresso py-16 text-cream lg:py-24">
+        <div
+          class="mx-auto grid max-w-6xl items-center gap-10 px-4 lg:grid-cols-12 lg:gap-12"
+        >
+          <div class="grid grid-cols-12 gap-4 lg:col-span-6">
+            <img
+              width="700"
+              height="900"
+              decoding="async"
+              src="/roast-co/img/about-barista.webp"
+              class="col-span-7 h-full w-full rounded-2xl object-cover"
+              alt="A barista making pour-over coffee"
+              loading="lazy"
+            />
+            <div class="col-span-5 flex flex-col gap-4">
+              <img
+                width="600"
+                height="600"
+                decoding="async"
+                src="/roast-co/img/about-beans.webp"
+                class="w-full rounded-2xl"
+                alt="Portafilters with coffee beans and ground coffee"
+                loading="lazy"
+              />
+              <div
+                class="flex flex-1 flex-col justify-center rounded-2xl bg-caramel-dark p-6 text-center text-white"
+              >
+                <p class="font-display text-4xl font-bold">10+</p>
+                <p class="text-sm">years of roasting</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 lg:col-start-8">
+            <p class="eyebrow text-caramel">Our story</p>
+            <h2 class="mb-6 font-display text-4xl font-bold lg:text-5xl">
+              Roasted with patience, served with love
+            </h2>
+            <p class="mb-8 text-cream/70">
+              Roast &amp; Co. started as a tiny roaster in a garage. Today we
+              are a neighbourhood coffee bar, but the idea is still the same:
+              great beans, honest prices and time for a chat.
+            </p>
+            <ul class="mb-8 grid gap-4">
+              <li class="flex gap-4">
+                <i
+                  class="bi bi-globe-europe-africa text-2xl text-caramel"
+                  aria-hidden="true"
+                ></i>
+                <div>
+                  <h3 class="mb-1 font-display font-bold">Direct trade</h3>
+                  <p class="text-sm text-cream/70">
+                    We buy straight from farmers and pay above fair-trade
+                    prices.
+                  </p>
+                </div>
+              </li>
+              <li class="flex gap-4">
+                <i
+                  class="bi bi-fire text-2xl text-caramel"
+                  aria-hidden="true"
+                ></i>
+                <div>
+                  <h3 class="mb-1 font-display font-bold">Roasted weekly</h3>
+                  <p class="text-sm text-cream/70">
+                    Small batches, so your coffee is always fresh.
+                  </p>
+                </div>
+              </li>
+              <li class="flex gap-4">
+                <i
+                  class="bi bi-recycle text-2xl text-caramel"
+                  aria-hidden="true"
+                ></i>
+                <div>
+                  <h3 class="mb-1 font-display font-bold">Zero-waste bar</h3>
+                  <p class="text-sm text-cream/70">
+                    Bring your own cup and get €0,30 off.
+                  </p>
+                </div>
+              </li>
+            </ul>
+            <a class="btn btn-outline-light btn-lg" href="#menu"
+              >Discover the menu</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" class="bg-cream py-16 lg:py-24">
+        <div class="mx-auto max-w-6xl px-4">
+          <div class="mb-10 text-center">
+            <p class="eyebrow">The menu</p>
+            <h2 class="mb-4 font-display text-4xl font-bold lg:text-5xl">
+              Something for every moment
+            </h2>
+            <p class="mx-auto max-w-xl text-ink/75">
+              From a quick espresso to a long brunch: pick a category and find
+              your new favourite.
+            </p>
+          </div>
+
+          <div
+            class="mb-12 flex flex-wrap justify-center gap-2"
+            role="tablist"
+            aria-label="Menu categories"
+          >
+            <button
+              class="tab"
+              id="coffee-tab"
+              type="button"
+              role="tab" data-id="0"
+              aria-controls="coffee-pane"
+              aria-selected="true"
+            >
+              <i class="bi bi-cup-hot" aria-hidden="true"></i> Coffee
+            </button>
+            <button
+              class="tab"
+              id="tea-tab"
+              type="button"
+              role="tab" data-id="1"
+              aria-controls="tea-pane"
+              aria-selected="false"
+            >
+              <i class="bi bi-cup-straw" aria-hidden="true"></i> Tea &amp; more
+            </button>
+            <button
+              class="tab"
+              id="bakery-tab"
+              type="button"
+              role="tab" data-id="2"
+              aria-controls="bakery-pane"
+              aria-selected="false"
+            >
+              <i class="bi bi-basket" aria-hidden="true"></i> Bakery
+            </button>
+          </div>
+
+          <div class="grid items-center gap-12 lg:grid-cols-12">
+            <img
+              width="700"
+              height="900"
+              decoding="async"
+              src="/roast-co/img/menu.webp"
+              class="hidden rounded-[2rem] shadow-lg lg:col-span-5 lg:block"
+              alt="Different coffees on a round wooden table, seen from above"
+              loading="lazy"
+            />
+
+            <div class="lg:col-span-7">
+              <div
+                id="coffee-pane"
+                class="animate-fade-in"
+                role="tabpanel"
+                aria-labelledby="coffee-tab"
+                tabindex="0"
+              >
+                <ul class="divide-y divide-ink/15">
+                  <li class="flex justify-between gap-4 py-4">
+                    <div>
+                      <h3 class="font-display text-lg font-bold">Espresso</h3>
+                      <p class="text-sm text-ink/70">
+                        A single shot of our house blend
+                      </p>
+                    </div>
+                    <span class="font-bold whitespace-nowrap">€2,80</span>
+                  </li>
+                  <li class="flex justify-between gap-4 py-4">
+                    <div>
+                      <h3 class="font-display text-lg font-bold">Americano</h3>
+                      <p class="text-sm text-ink/70">
+                        Espresso with hot water, long and smooth
+                      </p>
+                    </div>
+                    <span class="font-bold whitespace-nowrap">€3,20</span>
+                  </li>
+                  <li class="flex justify-between gap-4 py-4">
+                    <div>
+                      <h3 class="font-display text-lg font-bold">
+                        Cappuccino
+                        <span
+                          class="ml-1 rounded-full px-2 py-0.5 align-middle font-sans text-xs font-bold bg-espresso text-white"
+                          >Popular</span
+                        >
+                      </h3>
+                      <p class="text-sm text-ink/70">
+                        Double shot, steamed milk and a thick layer of foam
+                      </p>
+                    </div>
+                    <span class="font-bold whitespace-nowrap">€3,90</span>
+                  </li>
+                  <li class="flex justify-between gap-4 py-4">
+                    <div>
+                      <h3 class="font-display text-lg font-bold">Flat White</h3>
+                      <p class="text-sm text-ink/70">
+                        Ristretto with velvety micro-foam
+                      </p>
+                    </div>
+                    <span class="font-bold whitespace-nowrap">€4,10</span>
+                  </li>
+                  <li class="flex justify-between gap-4 py-4">
+                    <div>
+                      <h3 class="font-display text-lg font-bold">
+                        Cold Brew
+                        <span
+                          class="ml-1 rounded-full px-2 py-0.5 align-middle font-sans text-xs font-bold bg-caramel-dark text-white"
+                          >Seasonal</span
+                        >
+                      </h3>
+                      <p class="text-sm text-ink/70">
+                        Steeped for 18 hours, served over ice
+                      </p>
+                    </div>
+                    <span class="font-bold whitespace-nowrap">€4,20</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div
+                id="tea-pane"
+                class="animate-fade-in"
+                role="tabpanel"
+                aria-labelledby="tea-tab"
+                tabindex="0"
+                hidden
+              >
+                <ul class="divide-y divide-ink/15">
+                  <li class="flex justify-between gap-4 py-4">
+                    <div>
+                      <h3 class="font-display text-lg font-bold">Chai Latte</h3>
+                      <p class="text-sm text-ink/70">
+                        Spiced black tea with steamed milk
+                      </p>
+                    </div>
+                    <span class="font-bold whitespace-nowrap">€4,20</span>
+                  </li>
+                  <li class="flex justify-between gap-4 py-4">
+                    <div>
+                      <h3 class="font-display text-lg font-bold">
+                        Matcha Latte
+                        <span
+                          class="ml-1 rounded-full px-2 py-0.5 align-middle font-sans text-xs font-bold bg-emerald-700 text-white"
+                          >Vegan</span
+                        >
+                      </h3>
+                      <p class="text-sm text-ink/70">
+                        Ceremonial matcha with oat milk
+                      </p>
+                    </div>
+                    <span class="font-bold whitespace-nowrap">€4,50</span>
+                  </li>
+                  <li class="flex justify-between gap-4 py-4">
+                    <div>
+                      <h3 class="font-display text-lg font-bold">Earl Grey</h3>
+                      <p class="text-sm text-ink/70">
+                        Loose-leaf tea with bergamot
+                      </p>
+                    </div>
+                    <span class="font-bold whitespace-nowrap">€3,00</span>
+                  </li>
+                  <li class="flex justify-between gap-4 py-4">
+                    <div>
+                      <h3 class="font-display text-lg font-bold">
+                        Hot Chocolate
+                      </h3>
+                      <p class="text-sm text-ink/70">
+                        Belgian dark chocolate, whipped cream on request
+                      </p>
+                    </div>
+                    <span class="font-bold whitespace-nowrap">€3,80</span>
+                  </li>
+                  <li class="flex justify-between gap-4 py-4">
+                    <div>
+                      <h3 class="font-display text-lg font-bold">
+                        Fresh Orange Juice
+                      </h3>
+                      <p class="text-sm text-ink/70">Squeezed to order</p>
+                    </div>
+                    <span class="font-bold whitespace-nowrap">€4,00</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div
+                id="bakery-pane"
+                class="animate-fade-in"
+                role="tabpanel"
+                aria-labelledby="bakery-tab"
+                tabindex="0"
+                hidden
+              >
+                <ul class="divide-y divide-ink/15">
+                  <li class="flex justify-between gap-4 py-4">
+                    <div>
+                      <h3 class="font-display text-lg font-bold">
+                        Butter Croissant
+                      </h3>
+                      <p class="text-sm text-ink/70">
+                        Baked fresh every morning
+                      </p>
+                    </div>
+                    <span class="font-bold whitespace-nowrap">€2,60</span>
+                  </li>
+                  <li class="flex justify-between gap-4 py-4">
+                    <div>
+                      <h3 class="font-display text-lg font-bold">
+                        Cinnamon Roll
+                        <span
+                          class="ml-1 rounded-full px-2 py-0.5 align-middle font-sans text-xs font-bold bg-espresso text-white"
+                          >Bestseller</span
+                        >
+                      </h3>
+                      <p class="text-sm text-ink/70">
+                        Soft, sticky and still warm
+                      </p>
+                    </div>
+                    <span class="font-bold whitespace-nowrap">€3,40</span>
+                  </li>
+                  <li class="flex justify-between gap-4 py-4">
+                    <div>
+                      <h3 class="font-display text-lg font-bold">
+                        Banana Bread
+                        <span
+                          class="ml-1 rounded-full px-2 py-0.5 align-middle font-sans text-xs font-bold bg-emerald-700 text-white"
+                          >Vegan</span
+                        >
+                      </h3>
+                      <p class="text-sm text-ink/70">
+                        With walnuts and a hint of cinnamon
+                      </p>
+                    </div>
+                    <span class="font-bold whitespace-nowrap">€3,20</span>
+                  </li>
+                  <li class="flex justify-between gap-4 py-4">
+                    <div>
+                      <h3 class="font-display text-lg font-bold">
+                        Carrot Cake
+                      </h3>
+                      <p class="text-sm text-ink/70">
+                        With cream cheese frosting
+                      </p>
+                    </div>
+                    <span class="font-bold whitespace-nowrap">€4,20</span>
+                  </li>
+                  <li class="flex justify-between gap-4 py-4">
+                    <div>
+                      <h3 class="font-display text-lg font-bold">
+                        Avocado Toast
+                      </h3>
+                      <p class="text-sm text-ink/70">
+                        Sourdough, avocado, feta and chili flakes
+                      </p>
+                    </div>
+                    <span class="font-bold whitespace-nowrap">€8,50</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="reviews" class="py-16 lg:py-24">
+        <div class="mx-auto max-w-6xl px-4">
+          <div class="mb-12 text-center">
+            <p class="eyebrow">Reviews</p>
+            <h2 class="font-display text-4xl font-bold lg:text-5xl">
+              What our guests say
+            </h2>
+          </div>
+
+          <div class="grid gap-6 md:grid-cols-3">
+            <figure class="flex flex-col rounded-2xl bg-white p-6 shadow-sm">
+              <div
+                class="mb-4 text-amber-400"
+                role="img"
+                aria-label="5 out of 5 stars"
+              >
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i
+                ><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i
+                ><i class="bi bi-star-fill"></i>
+              </div>
+              <blockquote class="mb-6">
+                <p>
+                  “The best flat white in town, and the staff remembers my name.
+                  My mornings start here.”
+                </p>
+              </blockquote>
+              <figcaption class="mt-auto flex items-center gap-3">
+                <span class="avatar">SV</span>
+                <span>
+                  <strong class="block">Sofie V.</strong>
+                  <span class="text-sm text-ink/70">Regular since 2019</span>
+                </span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="flex flex-col rounded-2xl bg-espresso p-6 text-cream shadow-xl"
+            >
+              <div
+                class="mb-4 text-amber-400"
+                role="img"
+                aria-label="5 out of 5 stars"
+              >
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i
+                ><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i
+                ><i class="bi bi-star-fill"></i>
+              </div>
+              <blockquote class="mb-6">
+                <p>
+                  “Great place to study: fast Wi-Fi, plenty of plugs and a
+                  cinnamon roll that is simply unbeatable.”
+                </p>
+              </blockquote>
+              <figcaption class="mt-auto flex items-center gap-3">
+                <span class="avatar bg-caramel-dark text-white">JM</span>
+                <span>
+                  <strong class="block">Jonas M.</strong>
+                  <span class="text-sm text-cream/70">Student</span>
+                </span>
+              </figcaption>
+            </figure>
+
+            <figure class="flex flex-col rounded-2xl bg-white p-6 shadow-sm">
+              <div
+                class="mb-4 text-amber-400"
+                role="img"
+                aria-label="4 out of 5 stars"
+              >
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i
+                ><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i
+                ><i class="bi bi-star"></i>
+              </div>
+              <blockquote class="mb-6">
+                <p>
+                  “We ordered their beans for our office. Friendly advice and
+                  the coffee tastes as good as in the bar.”
+                </p>
+              </blockquote>
+              <figcaption class="mt-auto flex items-center gap-3">
+                <span class="avatar">LD</span>
+                <span>
+                  <strong class="block">Lina D.</strong>
+                  <span class="text-sm text-ink/70">Office manager</span>
+                </span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <p class="mt-12 text-center text-sm text-ink/70">
+            <i class="bi bi-google mr-1" aria-hidden="true"></i> Rated
+            <strong class="text-ink">4.9 / 5</strong> based on 1,200+ reviews
+          </p>
+        </div>
+      </section>
+
+      <section
+        id="visit"
+        class="relative isolate bg-[url(img/cta-cafe.webp)] bg-cover bg-center py-16 text-center text-white lg:py-24"
+      >
+        <div class="absolute inset-0 -z-10 bg-espresso/85"></div>
+        <div class="mx-auto max-w-4xl px-4">
+          <p class="eyebrow text-caramel">Come say hi</p>
+          <h2 class="mb-4 font-display text-5xl font-bold lg:text-6xl">
+            Visit our coffee bar
+          </h2>
+          <p class="mb-8 text-lg text-white/75 lg:text-xl">
+            Grab a window seat, bring a friend or your laptop. Our baristas are
+            ready for you.
+          </p>
+          <div class="mb-12 flex flex-col justify-center gap-4 sm:flex-row">
+            <a
+              class="btn btn-roast btn-lg"
+              href="https://www.google.com/maps/search/?api=1&amp;query=Gent"
+              target="_blank"
+              rel="noopener"
+            >
+              <i class="bi bi-map" aria-hidden="true"></i> Get directions
+            </a>
+            <a class="btn btn-outline-light btn-lg" href="#contact"
+              >Reserve a table</a
+            >
+          </div>
+
+          <div class="grid gap-4 md:grid-cols-3">
+            <div
+              class="rounded-2xl border border-white/25 bg-white/10 p-6 backdrop-blur-sm"
+            >
+              <i
+                class="bi bi-geo-alt text-3xl text-caramel"
+                aria-hidden="true"
+              ></i>
+              <h3 class="mt-2 mb-1 font-display font-bold">Address</h3>
+              <p class="text-sm text-white/75">
+                Koffiestraat 12<br />9000 Gent
+              </p>
+            </div>
+            <div
+              class="rounded-2xl border border-white/25 bg-white/10 p-6 backdrop-blur-sm"
+            >
+              <i
+                class="bi bi-clock text-3xl text-caramel"
+                aria-hidden="true"
+              ></i>
+              <h3 class="mt-2 mb-1 font-display font-bold">Opening hours</h3>
+              <p class="text-sm text-white/75">
+                Mon–Fri 7:30–18:00<br />Sat–Sun 9:00–17:00
+              </p>
+            </div>
+            <div
+              class="rounded-2xl border border-white/25 bg-white/10 p-6 backdrop-blur-sm"
+            >
+              <i
+                class="bi bi-wifi text-3xl text-caramel"
+                aria-hidden="true"
+              ></i>
+              <h3 class="mt-2 mb-1 font-display font-bold">Free Wi-Fi</h3>
+              <p class="text-sm text-white/75">
+                Plenty of plugs,<br />perfect for studying
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="py-16 lg:py-24">
+        <div
+          class="mx-auto grid max-w-6xl gap-10 px-4 lg:grid-cols-12 lg:gap-12"
+        >
+          <div class="lg:col-span-5">
+            <p class="eyebrow">Contact</p>
+            <h2 class="mb-4 font-display text-4xl font-bold lg:text-5xl">
+              Questions, events or a big order?
+            </h2>
+            <p class="mb-8 text-ink/75">
+              Send us a message and we will get back to you within one working
+              day.
+            </p>
+            <ul class="mb-8 grid gap-4">
+              <li class="flex items-center gap-3">
+                <span
+                  class="grid size-12 place-items-center rounded-full bg-cream text-xl text-caramel-dark"
+                  ><i class="bi bi-telephone" aria-hidden="true"></i
+                ></span>
+                <a href="tel:+3291234567" class="hover:text-caramel-dark"
+                  >+32 9 123 45 67</a
+                >
+              </li>
+              <li class="flex items-center gap-3">
+                <span
+                  class="grid size-12 place-items-center rounded-full bg-cream text-xl text-caramel-dark"
+                  ><i class="bi bi-envelope" aria-hidden="true"></i
+                ></span>
+                <a
+                  href="mailto:hello@roastandco.example"
+                  class="hover:text-caramel-dark"
+                  >hello@roastandco.example</a
+                >
+              </li>
+              <li class="flex items-center gap-3">
+                <span
+                  class="grid size-12 place-items-center rounded-full bg-cream text-xl text-caramel-dark"
+                  ><i class="bi bi-instagram" aria-hidden="true"></i
+                ></span>
+                <span>@roastandco</span>
+              </li>
+            </ul>
+            <img
+              width="900"
+              height="600"
+              decoding="async"
+              src="/roast-co/img/contact-terrace.webp"
+              class="hidden rounded-2xl lg:block"
+              alt="A sunny café terrace in a cosy street"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="rounded-2xl bg-white p-6 shadow-sm md:p-10">
+              <h3 class="mb-6 font-display text-2xl font-bold">
+                Send us a message
+              </h3>
+
+              <div
+                id="formSuccess"
+                class="mb-6 flex items-center gap-2 rounded-lg border border-emerald-300 bg-emerald-50 px-4 py-3 text-emerald-800"
+                role="alert"
+                hidden
+              >
+                <i class="bi bi-check-circle" aria-hidden="true"></i> Thank you!
+                This is a demo, so nothing was sent or saved.
+              </div>
+
+              <form
+                id="contactForm"
+                class="grid gap-4 sm:grid-cols-2"
+                action="#contact"
+                data-demo-melding="formSuccess"
+              >
+                <div class="relative">
+                  <input
+                    type="text"
+                    id="firstName"
+                    class="field peer"
+                    placeholder=" "
+                    autocomplete="given-name"
+                    required
+                  />
+                  <label for="firstName" class="field-label">First name</label>
+                  <p class="field-error">Please enter your first name.</p>
+                </div>
+                <div class="relative">
+                  <input
+                    type="text"
+                    id="lastName"
+                    class="field peer"
+                    placeholder=" "
+                    autocomplete="family-name"
+                    required
+                  />
+                  <label for="lastName" class="field-label">Last name</label>
+                  <p class="field-error">Please enter your last name.</p>
+                </div>
+                <div class="relative sm:col-span-2">
+                  <input
+                    type="email"
+                    id="email"
+                    class="field peer"
+                    placeholder=" "
+                    autocomplete="email"
+                    required
+                  />
+                  <label for="email" class="field-label">Email address</label>
+                  <p class="field-error">Please enter a valid email address.</p>
+                </div>
+                <div class="relative sm:col-span-2">
+                  <select
+                    id="subject"
+                    class="field peer appearance-none"
+                    required
+                  >
+                    <option value="" selected disabled>Choose a subject</option>
+                    <option>General question</option>
+                    <option>Table reservation</option>
+                    <option>Private event</option>
+                    <option>Beans for my office</option>
+                  </select>
+                  <label for="subject" class="field-label">Subject</label>
+                  <p class="field-error">Please choose a subject.</p>
+                  <i
+                    class="bi bi-chevron-down pointer-events-none absolute top-5 right-4"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <div class="relative sm:col-span-2">
+                  <textarea
+                    id="message"
+                    class="field peer h-40 resize-y"
+                    placeholder=" "
+                    required
+                  ></textarea>
+                  <label for="message" class="field-label">Your message</label>
+                  <p class="field-error">Please write a short message.</p>
+                </div>
+                <label class="flex items-center gap-2 sm:col-span-2">
+                  <input
+                    type="checkbox"
+                    id="newsletter"
+                    class="size-4 accent-caramel-dark"
+                  />
+                  Keep me posted about new roasts
+                </label>
+                <button
+                  class="btn btn-roast btn-lg w-full sm:col-span-2"
+                  type="submit"
+                >
+                  Send message <i class="bi bi-send" aria-hidden="true"></i>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer" class="bg-espresso pt-16 pb-8 text-cream">
+      <div class="mx-auto max-w-6xl px-4">
+        <div class="grid grid-cols-2 gap-8 pb-10 lg:grid-cols-12">
+          <div class="col-span-2 lg:col-span-4">
+            <a
+              class="mb-4 inline-flex items-center gap-2 font-display text-2xl font-bold"
+              href="#home"
+            >
+              <i class="bi bi-cup-hot-fill text-caramel" aria-hidden="true"></i>
+              Roast &amp; Co.
+            </a>
+            <p class="mb-6 text-sm text-cream/70">
+              Artisan coffee for every moment. Roasted in Gent, served with a
+              smile.
+            </p>
+            <div class="flex gap-2">
+              <a
+                class="grid size-10 place-items-center rounded-full border border-white/40 transition hover:bg-white hover:text-espresso"
+                href="#"
+                aria-label="Instagram"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a
+                class="grid size-10 place-items-center rounded-full border border-white/40 transition hover:bg-white hover:text-espresso"
+                href="#"
+                aria-label="Facebook"
+                ><i class="bi bi-facebook"></i
+              ></a>
+              <a
+                class="grid size-10 place-items-center rounded-full border border-white/40 transition hover:bg-white hover:text-espresso"
+                href="#"
+                aria-label="TikTok"
+                ><i class="bi bi-tiktok"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-2">
+            <h2 class="mb-4 text-sm font-bold tracking-wider uppercase">
+              Explore
+            </h2>
+            <ul class="grid gap-2 text-sm">
+              <li>
+                <a
+                  class="text-cream/70 underline-offset-4 hover:text-white hover:underline"
+                  href="#favorites"
+                  >Favorites</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-cream/70 underline-offset-4 hover:text-white hover:underline"
+                  href="#about"
+                  >About</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-cream/70 underline-offset-4 hover:text-white hover:underline"
+                  href="#menu"
+                  >Menu</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-cream/70 underline-offset-4 hover:text-white hover:underline"
+                  href="#reviews"
+                  >Reviews</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-2">
+            <h2 class="mb-4 text-sm font-bold tracking-wider uppercase">
+              Visit
+            </h2>
+            <address class="text-sm text-cream/70 not-italic">
+              Koffiestraat 12<br />
+              9000 Gent<br />
+              Mon–Fri 7:30–18:00<br />
+              Sat–Sun 9:00–17:00
+            </address>
+          </div>
+
+          <div class="col-span-2 lg:col-span-4">
+            <h2 class="mb-4 text-sm font-bold tracking-wider uppercase">
+              Newsletter
+            </h2>
+            <p class="mb-4 text-sm text-cream/70">
+              Newsletter signup preview for this school project.
+            </p>
+            <form class="flex" action="#footer" data-demo-melding="newsletterDemo">
+              <label for="newsletterEmail" class="sr-only">Email address</label>
+              <input
+                type="email"
+                id="newsletterEmail"
+                class="min-w-0 flex-1 rounded-l-lg border border-white/20 bg-white/10 px-4 py-2 placeholder:text-cream/50 focus:border-caramel focus:outline-none"
+                placeholder="you@example.com"
+              />
+              <button
+                class="rounded-r-lg bg-caramel-dark px-4 font-semibold text-white transition hover:bg-caramel"
+                type="submit"
+              >
+                Subscribe
+              </button>
+            </form>
+            <p id="newsletterDemo" class="mt-2 text-sm text-cream/70" role="status" hidden>
+              This is a demo, so nothing was sent or saved.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="flex flex-col justify-between gap-2 border-t border-white/15 pt-6 text-sm text-cream/60 sm:flex-row"
+        >
+          <p>
+            &copy; 2026 Roast &amp; Co. &middot; A school project built with
+            Tailwind CSS 4
+          </p>
+          <p>
+            Photos:
+            <a
+              class="underline hover:text-white"
+              href="https://unsplash.com"
+              target="_blank"
+              rel="noopener"
+              >Unsplash</a
+            >
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </body>
+</html>

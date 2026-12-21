@@ -1,0 +1,5 @@
+# Alle zoekmachines mogen de site lezen. De demo Roast & Co heeft zelf "noindex".
+User-agent: *
+Allow: /
+
+Sitemap: https://afaftech.be/sitemap.xml
