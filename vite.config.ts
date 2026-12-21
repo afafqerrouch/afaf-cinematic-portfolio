@@ -36,15 +36,46 @@ const netteAdressen: Connect.NextHandleFunction = (req, _res, next) => {
   next();
 };
 
+// Een adres dat niet bestaat (bv. /skilssss) geeft online de pagina "Pagina niet gevonden".
+// De lokale server zou de startpagina tonen. Hier doen we lokaal hetzelfde als online:
+// bestaat er in de opgegeven map geen pagina voor het adres, dan sturen we 404.html terug.
+function onbekendAdres(map: string, secties: string[]): Connect.NextHandleFunction {
+  return (req, res, next) => {
+    const pad = (req.url ?? '').split('?')[0];
+    const laatsteDeel = pad.slice(pad.lastIndexOf('/') + 1);
+
+    // Bestanden (met een punt in de naam) en de eigen adressen van Vite (/@vite/...) slaan we over.
+    const isPagina = pad !== '/' && !laatsteDeel.includes('.') && !pad.startsWith('/@');
+    const bestand = pad.endsWith('/') ? `${pad}index.html` : `${pad}.html`;
+
+    if (!isPagina || secties.includes(pad) || existsSync(join(map, bestand))) {
+      next();
+      return;
+    }
+
+    res.statusCode = 404;
+    res.setHeader('Content-Type', 'text/html; charset=utf-8');
+    res.end(readFileSync(join(map, '404.html')));
+  };
+}
+
 function zoalsOnline(): Plugin {
+  const publicMap = join(import.meta.dirname, 'public');
+  const distMap = join(import.meta.dirname, 'dist');
+  const secties = navItems.map((item) => item.href);
+
   return {
     name: 'zoals-online',
     configureServer(server) {
       server.middlewares.use(nietGevonden);
       server.middlewares.use(netteAdressen);
+      // Lokaal bestaan de secties alleen in de code, dus die geven we apart mee.
+      server.middlewares.use(onbekendAdres(publicMap, secties));
     },
     configurePreviewServer(server) {
       server.middlewares.use(nietGevonden);
+      // In dist/ staat na het bouwen voor elke sectie een eigen bestand.
+      server.middlewares.use(onbekendAdres(distMap, []));
     },
   };
 }
