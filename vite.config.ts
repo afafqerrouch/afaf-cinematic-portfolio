@@ -1,7 +1,10 @@
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { defineConfig } from 'vite';
 import type { Connect, Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
+import { navItems } from './src/data/navigation.ts';
 
 // De lokale server van Vite stuurt bij elk onbekend adres de startpagina terug.
 // GitHub Pages doet dat niet: daar krijg je "404 niet gevonden".
@@ -16,11 +19,29 @@ const nietGevonden: Connect.NextHandleFunction = (req, res, next) => {
   next();
 };
 
+// GitHub Pages toont een pagina ook zonder "index.html" of ".html" in het adres:
+// /melt/ geeft melt/index.html en /dream-garden/lookbook geeft dream-garden/lookbook.html.
+// De lokale server doet dat niet voor de map public/, dus doen we het hier zelf.
+const netteAdressen: Connect.NextHandleFunction = (req, _res, next) => {
+  const [pad, vraag = ''] = (req.url ?? '').split('?');
+  const laatsteDeel = pad.slice(pad.lastIndexOf('/') + 1);
+
+  if (pad !== '/' && !laatsteDeel.includes('.')) {
+    const bestand = pad.endsWith('/') ? `${pad}index.html` : `${pad}.html`;
+
+    if (existsSync(join(import.meta.dirname, 'public', bestand))) {
+      req.url = vraag ? `${bestand}?${vraag}` : bestand;
+    }
+  }
+  next();
+};
+
 function zoalsOnline(): Plugin {
   return {
     name: 'zoals-online',
     configureServer(server) {
       server.middlewares.use(nietGevonden);
+      server.middlewares.use(netteAdressen);
     },
     configurePreviewServer(server) {
       server.middlewares.use(nietGevonden);
@@ -28,8 +49,28 @@ function zoalsOnline(): Plugin {
   };
 }
 
+// De site is één pagina, maar elke sectie heeft een eigen adres (afaftech.be/contact).
+// Na het bouwen maken we daarom per sectie een kopie van index.html: dist/contact.html enz.
+// Zo vindt GitHub Pages het adres ook als iemand er rechtstreeks naartoe surft,
+// en staat de naam van de sectie meteen in het tabblad.
+function paginaPerSectie(): Plugin {
+  return {
+    name: 'pagina-per-sectie',
+    apply: 'build',
+    closeBundle() {
+      const dist = join(import.meta.dirname, 'dist');
+      const startpagina = readFileSync(join(dist, 'index.html'), 'utf8');
+
+      for (const item of navItems) {
+        const pagina = startpagina.replace(/<title>.*?<\/title>/, `<title>${item.title} · Afaf Qerrouech</title>`);
+        writeFileSync(join(dist, `${item.href.slice(1)}.html`), pagina);
+      }
+    },
+  };
+}
+
 export default defineConfig({
-  plugins: [react(), tailwindcss(), zoalsOnline()],
+  plugins: [react(), tailwindcss(), zoalsOnline(), paginaPerSectie()],
   // Vite zoekt bij het starten naar pakketten om klaar te zetten.
   // Alleen onze eigen index.html telt mee, niet de kant-en-klare demo's in public/.
   optimizeDeps: {

@@ -8,7 +8,7 @@ export const projects: Project[] = [
     category: 'INTERACTIEF WEBCONCEPT',
     description:
       'Een site over chocolade. Terwijl je scrolt, zie je een cacaoboon veranderen in een bonbon. Je bepaalt zelf hoe snel het gaat.',
-    url: '/melt/index.html',
+    url: '/melt/',
     linkLabel: 'BEKIJK LIVE',
     tech: ['JavaScript', 'GSAP', 'ScrollTrigger', 'Lenis', 'Canvas', 'WebP'],
     metrics: [
@@ -23,7 +23,7 @@ export const projects: Project[] = [
     category: 'FRONTEND / MOTIONPROTOTYPE',
     description:
       'Een prototype in het Frans voor een cursus patroontekenen. Er zijn zes modules, elk met een eigen kleur, en de cursusboeken draaien in 3D door het beeld.',
-    url: '/le-grand-chic/index.html',
+    url: '/le-grand-chic/',
     linkLabel: 'BEKIJK PROTOTYPE',
     tech: ['HTML', 'CSS', 'Three.js', 'GSAP'],
     metrics: [
@@ -53,7 +53,7 @@ export const projects: Project[] = [
     category: 'MOTIONSTUDIE / INTERACTIEF LOOKBOOK',
     description:
       'Een oefening met een modecollectie van HIJOY. Het lookbook blijft staan en de beelden schuiven en zoomen terwijl je scrolt. Een bloem met een oog brengt je van het begin naar de collectie.',
-    url: '/dream-garden/index3.html',
+    url: '/dream-garden/lookbook',
     linkLabel: 'BEKIJK DEMO',
     tech: ['JavaScript', 'GSAP', 'ScrollTrigger', 'Tailwind CSS'],
     metrics: [
@@ -68,7 +68,7 @@ export const projects: Project[] = [
     category: 'FRONTEND / SCHOOLPROJECT',
     description:
       'Een website voor een koffiebar in Gent die niet echt bestaat. Eerst volg je een koffieboon tot in het kopje, daarna kan je door het menu bladeren.',
-    url: '/roast-co/index.html',
+    url: '/roast-co/',
     linkLabel: 'BEKIJK LIVE',
     tech: ['JavaScript', 'GSAP ScrollTrigger', 'Lenis', 'Tailwind CSS'],
     metrics: [

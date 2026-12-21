@@ -57,7 +57,7 @@ function HeroSection() {
         {/* Navigation Bar */}
         <header className="relative flex items-center justify-between w-full pointer-events-auto">
           <a
-            href="#top"
+            href="/"
             className="inline-flex h-11 items-center text-xs sm:text-sm font-semibold tracking-[0.35em] uppercase text-[#EAD8C7] hover:opacity-75 transition-opacity"
             style={{ fontFamily: "'Montserrat', sans-serif" }}
           >
@@ -87,7 +87,7 @@ function HeroSection() {
 
           {/* Laptop en desktop: knop naar contact */}
           <a
-            href="#contact"
+            href="/contact"
             className="group hidden lg:flex items-center space-x-2 text-[11px] tracking-[0.24em] font-light uppercase py-2 px-4 border border-[#8C6D4F]/50 hover:border-[#D4AF37] text-[#EAD8C7] transition-all duration-300 backdrop-blur-sm"
             style={{ fontFamily: "'Montserrat', sans-serif" }}
           >
@@ -157,7 +157,7 @@ function HeroSection() {
             >
               {/* Explore My Work CTA */}
               <a
-                href="#projecten"
+                href="/projecten"
                 className="relative inline-flex items-center space-x-3 whitespace-nowrap hover:scale-[1.02] px-5 sm:px-7 py-3.5 border border-[#8C6D4F] bg-[#120F0C]/80 hover:border-[#D4AF37] text-[#EAD8C7] hover:text-[#FFF5EB] text-[11px] font-medium tracking-[0.24em] uppercase transition-all duration-300 shadow-[0_0_25px_rgba(212,175,55,0.18)]"
               >
                 <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-[#E8D7C5]/40 to-transparent pointer-events-none" />
@@ -169,7 +169,7 @@ function HeroSection() {
 
               {/* Tweede knop: naar het contactformulier */}
               <a
-                href="#contact"
+                href="/contact"
                 className="relative inline-flex items-center space-x-2 whitespace-nowrap hover:scale-[1.02] px-5 sm:px-7 py-3.5 border border-[#8C6D4F]/40 hover:border-[#8C6D4F] text-[#BFA895] hover:text-[#EAD8C7] text-[11px] font-medium tracking-[0.24em] uppercase transition-all duration-300"
               >
                 <span>NEEM CONTACT OP</span>

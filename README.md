@@ -25,12 +25,22 @@ Andere commando's: `npm run build` (maakt de map `dist` om online te zetten) en 
 | Skills | `src/data/skills.ts` |
 | Tijdlijn (ervaring) | `src/data/timeline.ts` |
 | Cijfers onder de bio | `src/data/stats.ts` |
-| Links in de menubalk | `src/data/navigation.ts` |
+| Links in de menubalk, adressen en tabtitels | `src/data/navigation.ts` |
 | Titel, rollen, citaat in de hero | `src/components/HeroSection.tsx` |
 | Bio | `src/components/AboutSection.tsx` |
 | E-mailadres en LinkedIn | bovenaan in `src/components/ContactSection.tsx` |
 | Hero-foto | `public/images/hero-end.webp` (desktop) en `hero-mobile.webp` (gsm) |
 | Foto's | `public/images/` |
+
+## Adressen
+
+Elke sectie heeft een eigen adres zonder hekje en een eigen naam in het tabblad:
+`afaftech.be/over-mij`, `/projecten`, `/skills`, `/ervaring` en `/contact`.
+
+- `src/hooks/useSectieAdres.ts` scrolt bij een klik naar de sectie en past het adres en de tabtitel aan.
+- `vite.config.ts` maakt bij `npm run build` per sectie een kopie van de startpagina (`dist/contact.html` enz.), zodat het adres ook werkt als iemand er rechtstreeks naartoe surft.
+- Oude adressen zoals `/#contact` en `/index.html` blijven werken en worden automatisch het nette adres.
+- De demo's open je zonder bestandsnaam: `/melt/`, `/le-grand-chic/`, `/roast-co/` en `/dream-garden/lookbook`.
 
 ## Schermbreedtes
 
