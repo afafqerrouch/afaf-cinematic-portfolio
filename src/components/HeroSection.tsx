@@ -145,7 +145,7 @@ function HeroSection() {
             >
               <p>
                 Ik ontwerp en ontwikkel razendsnelle, visueel opvallende websites met vloeiende scrolanimaties voor
-                ambitieuze merken — inclusief volledige maandelijkse zorg en onderhoud.
+                ambitieuze merken, met optioneel maandelijks onderhoud.
               </p>
             </div>
 

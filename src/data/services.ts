@@ -1,6 +1,7 @@
 import type { PackageOption, ServicePackage } from '../types/servicePackage';
 
 // De drie pakketten in de sectie "Diensten & pakketten". Een prijs aanpassen doe je hier.
+// De beloftes van het abonnement volgen de Overeenkomst WebSolo Care: beloof hier niet meer dan in het contract staat.
 export const servicePackages: ServicePackage[] = [
   {
     id: 'website',
@@ -13,7 +14,7 @@ export const servicePackages: ServicePackage[] = [
       'Volledig uniek maatwerk design (geen standaard templates)',
       'Interactieve GSAP-animaties & 60 FPS vloeiende ervaring',
       '100% geoptimaliseerd voor mobiel en zoekmachines (SEO)',
-      'Supersnelle oplevering binnen 1 tot 2 weken',
+      'Oplevering binnen 7 tot 14 werkdagen, zodra alle inhoud binnen is',
       'Inclusief conversiegericht contact- of offerteformulier',
     ],
     buttonLabel: 'Vraag vrijblijvend voorstel aan',
@@ -44,13 +45,13 @@ export const servicePackages: ServicePackage[] = [
     badge: 'MAANDELIJKSE ZEKERHEID',
     price: '€ 175 / maand',
     description:
-      'Jij focust op jouw bedrijf, ik zorg dat jouw website altijd snel, veilig en up-to-date blijft.',
+      'Jij focust op jouw bedrijf, ik zorg voor de hosting, de updates en de beveiliging van jouw website.',
     bullets: [
-      'Inclusief razendsnelle hosting, SSL-beveiliging & dagelijkse back-ups',
-      'Onbeperkte kleine aanpassingen aan teksten, foto’s en pagina’s',
-      'Maandelijkse snelheids-, SEO- en prestatiecontrole',
-      'Prioriteit bij technische vragen of nieuwe uitbreidingen',
-      'Maandelijks opzegbaar zonder verborgen kosten',
+      'Hosting, SSL-certificaat en dagelijkse back-ups',
+      'Updates, beveiliging en bewaking van jouw website',
+      'Tot 3 inhoudswijzigingen per maand (elk tot 30 minuten)',
+      'Maandelijks SEO-rapport en snelheidscontrole',
+      'Antwoord binnen 2 werkdagen, maandelijks opzegbaar met 1 maand opzegtermijn',
     ],
     buttonLabel: 'Kies voor zekerheid',
     optionLabel: 'Zorgeloos Groei-Abonnement (€ 175/maand)',
