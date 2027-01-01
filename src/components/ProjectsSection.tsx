@@ -1,4 +1,4 @@
-// ProjectsSection: de projecten als stapelkaarten.
+// ProjectsSection: de case studies als stapelkaarten.
 // De inhoud komt uit data/projects.ts. Op een breed scherm stapelen de kaarten, op een smal scherm staan ze onder elkaar.
 import { motion } from 'framer-motion';
 import { lazy, Suspense } from 'react';
@@ -34,7 +34,7 @@ function ProjectsSection() {
             className="text-[11px] font-medium tracking-[0.35em] uppercase text-[#D4AF37]"
             style={{ fontFamily: "'Montserrat', sans-serif" }}
           >
-            02 / PROJECTEN
+            02 / CASE STUDIES
           </span>
           <div className="w-20 h-[1px] bg-gradient-to-r from-[#D4AF37]/80 via-[#8C6D4F]/40 to-transparent" />
         </motion.div>
@@ -52,10 +52,10 @@ function ProjectsSection() {
             style={{ fontFamily: "'Bebas Neue', sans-serif" }}
           >
             <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#FFFFFF] via-[#D5CBC0] to-[#605448] drop-shadow-[0_4px_12px_rgba(0,0,0,0.8)]">
-              MIJN
+              CASE
             </span>
             <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#F7E7C4] via-[#C99E5D] to-[#543B1A] drop-shadow-[0_8px_25px_rgba(201,158,93,0.35)]">
-              PROJECTEN.
+              STUDIES.
             </span>
           </h2>
 
@@ -63,7 +63,7 @@ function ProjectsSection() {
             className="text-xs sm:text-sm font-light text-[#A8988B] max-w-sm mt-4 md:mt-0 leading-relaxed"
             style={{ fontFamily: "'Montserrat', sans-serif" }}
           >
-            Zeven projecten. Bij elk project kan je doorklikken naar het resultaat.
+            Zeven cases, van concept tot werkende webapp. Bij elke case kan je doorklikken naar de live demo.
           </p>
         </motion.div>
 

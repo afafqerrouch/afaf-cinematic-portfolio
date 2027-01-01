@@ -105,63 +105,62 @@ function HeroSection() {
           <div
             className="w-full max-w-lg lg:max-w-[30rem] xl:max-w-[40rem] pointer-events-auto z-20"
           >
-            {/* Massive Condensed Headline */}
-            <div className="hero-stap relative mb-3.5 select-none" style={{ animationDelay: '0.2s' }}>
+            {/* Kleine regel boven de titel */}
+            <div className="hero-stap mb-4" style={{ animationDelay: '0.2s' }}>
+              <p
+                className="text-[9.5px] sm:text-[11px] md:text-xs font-normal tracking-[0.18em] sm:tracking-[0.28em] uppercase text-[#C4B29E]"
+                style={{ fontFamily: "'Montserrat', sans-serif" }}
+              >
+                CREATIVE FRONTEND STUDIO <span className="text-[#A98C6E] mx-1">•</span> REGIO KORTRIJK
+              </p>
+            </div>
+
+            {/* Grote titel in drie regels */}
+            <div className="hero-stap relative mb-4 select-none" style={{ animationDelay: '0.36s' }}>
               <h1
-                className="text-[clamp(3.4rem,17vw,6rem)] lg:text-[clamp(5.5rem,10.5vw,7.8rem)] tracking-tight uppercase leading-[0.83]"
+                className="text-[clamp(2.1rem,11.4vw,4.6rem)] lg:text-[clamp(3.5rem,5.7vw,5.6rem)] tracking-tight uppercase leading-[0.86]"
                 style={{ fontFamily: "'Bebas Neue', sans-serif" }}
               >
                 {/* Regel 1 */}
-                <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#FFFFFF] via-[#D5CBC0] to-[#605448] drop-shadow-[0_4px_12px_rgba(0,0,0,0.85)]">
-                  IK BOUW
+                <span className="block whitespace-nowrap text-transparent bg-clip-text bg-gradient-to-b from-[#FFFFFF] via-[#D5CBC0] to-[#605448] drop-shadow-[0_4px_12px_rgba(0,0,0,0.85)]">
+                  IK BOUW INTERACTIEVE
                 </span>
 
                 {/* Regel 2 */}
-                <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#F7E7C4] via-[#C99E5D] to-[#543B1A] drop-shadow-[0_8px_25px_rgba(201,158,93,0.35)]">
-                  WEBSITES DIE
+                <span className="block whitespace-nowrap text-transparent bg-clip-text bg-gradient-to-b from-[#F7E7C4] via-[#C99E5D] to-[#543B1A] drop-shadow-[0_8px_25px_rgba(201,158,93,0.35)]">
+                  WEBSITES DIE KLANTEN
                 </span>
 
                 {/* Regel 3 */}
-                <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#DFBE8A] via-[#9B7640] to-[#342410] drop-shadow-[0_10px_30px_rgba(155,118,64,0.4)]">
-                  BEWEGEN
+                <span className="block whitespace-nowrap text-transparent bg-clip-text bg-gradient-to-b from-[#DFBE8A] via-[#9B7640] to-[#342410] drop-shadow-[0_10px_30px_rgba(155,118,64,0.4)]">
+                  OVERTUIGEN.
                 </span>
               </h1>
             </div>
 
-            {/* Subtitle Technologies */}
-            <div className="hero-stap mb-4" style={{ animationDelay: '0.36s' }}>
-              <p
-                className="text-[10px] sm:text-[11px] md:text-xs font-normal tracking-[0.28em] uppercase text-[#C4B29E]"
-                style={{ fontFamily: "'Montserrat', sans-serif" }}
-              >
-                WEBONTWIKKELAAR IN OPLEIDING <span className="text-[#A98C6E] mx-1">•</span> FRONTEND <span className="text-[#A98C6E] mx-1">•</span> INTERACTIE
-              </p>
-            </div>
-
-            {/* 3-Line Description */}
+            {/* Korte uitleg onder de titel */}
             <div
               className="hero-stap text-xs sm:text-sm md:text-[13.5px] font-light text-[#A8988B] leading-[1.8] tracking-wide max-w-lg mb-6 space-y-1"
               style={{ fontFamily: "'Montserrat', sans-serif", animationDelay: '0.52s' }}
             >
               <p>
-                Ik ben Afaf en ik leer websites bouwen bij Syntra West.
-                <br />
-                Het liefst maak ik pagina's waar iets gebeurt als je scrolt.
+                Ik ontwerp en ontwikkel razendsnelle, visueel opvallende websites met vloeiende scrolanimaties voor
+                ambitieuze merken — inclusief volledige maandelijkse zorg en onderhoud.
               </p>
             </div>
 
             {/* CTA Buttons */}
             <div
-              className="hero-stap flex flex-row flex-wrap items-center gap-3 sm:gap-6"
+              className="hero-stap flex flex-col items-stretch sm:flex-row sm:flex-wrap sm:items-center gap-3 sm:gap-6"
               style={{ fontFamily: "'Montserrat', sans-serif", animationDelay: '0.68s' }}
             >
               {/* Explore My Work CTA */}
               <a
                 href="/projecten"
-                className="relative inline-flex items-center space-x-3 whitespace-nowrap hover:scale-[1.02] px-5 sm:px-7 py-3.5 border border-[#8C6D4F] bg-[#120F0C]/80 hover:border-[#D4AF37] text-[#EAD8C7] hover:text-[#FFF5EB] text-[11px] font-medium tracking-[0.24em] uppercase transition-all duration-300 shadow-[0_0_25px_rgba(212,175,55,0.18)]"
+                className="relative inline-flex items-center justify-between sm:justify-start space-x-3 whitespace-nowrap hover:scale-[1.02] px-5 sm:px-7 py-3.5 border border-[#8C6D4F] bg-[#120F0C]/80 hover:border-[#D4AF37] text-[#EAD8C7] hover:text-[#FFF5EB] text-[11px] font-medium tracking-[0.24em] uppercase transition-all duration-300 shadow-[0_0_25px_rgba(212,175,55,0.18)]"
               >
                 <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-[#E8D7C5]/40 to-transparent pointer-events-none" />
-                <span>BEKIJK PROJECTEN</span>
+                <span>BEKIJK CASE STUDIES</span>
                 <span className="transform transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 text-xs">
                   ↗
                 </span>
@@ -170,9 +169,9 @@ function HeroSection() {
               {/* Tweede knop: naar het contactformulier */}
               <a
                 href="/contact"
-                className="relative inline-flex items-center space-x-2 whitespace-nowrap hover:scale-[1.02] px-5 sm:px-7 py-3.5 border border-[#8C6D4F]/40 hover:border-[#8C6D4F] text-[#BFA895] hover:text-[#EAD8C7] text-[11px] font-medium tracking-[0.24em] uppercase transition-all duration-300"
+                className="relative inline-flex items-center justify-between sm:justify-start space-x-2 sm:whitespace-nowrap hover:scale-[1.02] px-5 sm:px-7 py-3.5 border border-[#8C6D4F]/40 hover:border-[#8C6D4F] text-[#BFA895] hover:text-[#EAD8C7] text-[11px] font-medium leading-relaxed tracking-[0.16em] sm:tracking-[0.24em] uppercase transition-all duration-300"
               >
-                <span>NEEM CONTACT OP</span>
+                <span>VRAAG EEN VRIJBLIJVEND VOORSTEL AAN</span>
                 <span className="transform transition-transform duration-300 group-hover:translate-y-0.5 text-xs">
                   ↓
                 </span>
@@ -194,8 +193,8 @@ function HeroSection() {
               className="text-[9.5px] font-medium tracking-[0.24em] uppercase text-[#E0D3C5] space-y-1 mb-3"
               style={{ fontFamily: "'Montserrat', sans-serif" }}
             >
-              <p>IK LEER HET MEEST</p>
-              <p>DOOR HET ZELF TE BOUWEN.</p>
+              <p>DESIGN DAT BEWEEGT,</p>
+              <p>TECHNIEK DIE WERKT.</p>
             </div>
 
             {/* 3. Gold Accent Line */}

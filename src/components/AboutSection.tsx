@@ -1,4 +1,4 @@
-// AboutSection: wie ik ben.
+// AboutSection: wie ik ben en wat ik voor een klant doe.
 // Links de titel, de bio en de cijfers; rechts het portret in een gouden kader
 // dat licht meedraait met de muis.
 import { useRef, useState } from 'react';
@@ -120,26 +120,36 @@ function AboutSection() {
             {/* Cinematic Headline with Glow Flare */}
             <motion.div variants={fadeUpVariants} className="relative mb-6 select-none">
               <h2
-                className="text-5xl sm:text-6xl md:text-7xl lg:text-[5.4rem] tracking-tight uppercase leading-[0.88]"
+                className="text-[clamp(2.1rem,11vw,4.5rem)] lg:text-[clamp(3.1rem,4.9vw,4.9rem)] tracking-tight uppercase leading-[0.88]"
                 style={{ fontFamily: "'Bebas Neue', sans-serif" }}
               >
                 <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#FFFFFF] via-[#D5CBC0] to-[#605448] drop-shadow-[0_4px_10px_rgba(0,0,0,0.85)]">
-                  EVEN
+                  DESIGN DAT BEWEEGT,
                 </span>
                 <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#F7E7C4] via-[#C99E5D] to-[#543B1A] drop-shadow-[0_8px_25px_rgba(201,158,93,0.3)]">
-                  VOORSTELLEN.
+                  TECHNIEK DIE WERKT.
                 </span>
               </h2>
             </motion.div>
 
-            {/* Concise Bio Paragraph */}
-            <motion.p
+            {/* Bio in twee alinea's */}
+            <motion.div
               variants={fadeUpVariants}
-              className="text-xs sm:text-sm md:text-[14.5px] font-light text-[#B3A497] leading-[1.85] tracking-wide mb-10 max-w-xl"
+              className="text-xs sm:text-sm md:text-[14.5px] font-light text-[#B3A497] leading-[1.85] tracking-wide mb-10 max-w-xl space-y-4"
               style={{ fontFamily: "'Montserrat', sans-serif" }}
             >
-              Ik ben <span className="text-[#F3DBB3] font-medium">Afaf Qerrouech</span> en ik kom uit de regio Kortrijk. Ik volg de opleiding Full Stack Developer bij Syntra West. Frontend doe ik het liefst: de kant van een website die je ziet en waar je op klikt. In de les leer ik nu ook wat erachter zit, zoals accounts en een databank. Na de opleiding wil ik als junior developer aan de slag.
-            </motion.p>
+              <p>
+                Ik ben <span className="text-[#F3DBB3] font-medium">Afaf Qerrouech</span>, Creative Frontend Developer
+                gevestigd in regio Kortrijk. Waar standaard websites vaak statisch en inwisselbaar zijn, creëer ik
+                digitale ervaringen die blijven hangen.
+              </p>
+              <p>
+                Door moderne webtechnologie (React, TypeScript, GSAP) te combineren met slimme AI-workflows, lever ik
+                hoogwaardige websites en webapplicaties op in een fractie van de traditionele doorlooptijd. Van
+                interactieve productpresentaties tot volledige webapps met databank: ik zorg dat jouw merk online het
+                verschil maakt.
+              </p>
+            </motion.div>
 
             {/* De vier cijfers uit data/stats.ts */}
             <motion.div 
@@ -156,8 +166,14 @@ function AboutSection() {
                   >
                     {stat.value}
                   </span>
-                  <span className="text-[10px] font-medium tracking-[0.22em] uppercase text-[#A8988B] mt-0.5">
+                  <span className="text-[10px] font-medium tracking-[0.22em] uppercase text-[#E0D3C5] mt-0.5">
                     {stat.label}
+                  </span>
+                  <span
+                    className="text-[11px] font-light leading-snug text-[#A8988B] mt-1.5"
+                    style={{ fontFamily: "'Montserrat', sans-serif" }}
+                  >
+                    {stat.note}
                   </span>
                 </div>
               ))}

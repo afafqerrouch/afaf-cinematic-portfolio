@@ -1,6 +1,6 @@
-# Afaf Qerrouech — cinematic portfolio
+# AfafTech — Creative Frontend Studio
 
-Een one-page portfolio in React, TypeScript en Tailwind CSS.
+Een one-page site in React, TypeScript en Tailwind CSS.
 Opbouw en beweging komen uit het project `cinematic-portfolio` van @sl.devspace
 (github.com/lohithadamisetti123/cinematic-portfolio). Alle teksten en foto's zijn van Afaf.
 
@@ -21,12 +21,12 @@ Andere commando's: `npm run build` (maakt de map `dist` om online te zetten) en 
 
 | Wat | Bestand |
 |---|---|
-| Projecten | `src/data/projects.ts` |
+| Case studies | `src/data/projects.ts` |
+| Pakketten en prijzen | `src/data/services.ts` |
 | Skills | `src/data/skills.ts` |
-| Tijdlijn (ervaring) | `src/data/timeline.ts` |
 | Cijfers onder de bio | `src/data/stats.ts` |
 | Links in de menubalk, adressen en tabtitels | `src/data/navigation.ts` |
-| Titel, rollen, citaat in de hero | `src/components/HeroSection.tsx` |
+| Titel, tekst en citaat in de hero | `src/components/HeroSection.tsx` |
 | Bio | `src/components/AboutSection.tsx` |
 | E-mailadres en LinkedIn | bovenaan in `src/components/ContactSection.tsx` |
 | Hero-foto | `public/images/hero-end.webp` (desktop) en `hero-mobile.webp` (gsm) |
@@ -35,7 +35,7 @@ Andere commando's: `npm run build` (maakt de map `dist` om online te zetten) en 
 ## Adressen
 
 Elke sectie heeft een eigen adres zonder hekje en een eigen naam in het tabblad:
-`afaftech.be/over-mij`, `/projecten`, `/skills`, `/ervaring` en `/contact`.
+`afaftech.be/over-mij`, `/projecten`, `/diensten`, `/skills` en `/contact`.
 
 - `src/hooks/useSectieAdres.ts` scrolt bij een klik naar de sectie en past het adres en de tabtitel aan.
 - `vite.config.ts` maakt bij `npm run build` per sectie een kopie van de startpagina (`dist/contact.html` enz.), zodat het adres ook werkt als iemand er rechtstreeks naartoe surft.

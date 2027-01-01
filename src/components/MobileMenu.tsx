@@ -64,10 +64,10 @@ function MobileMenu() {
               ref={index === 0 ? firstLinkRef : undefined}
               href={item.href}
               onClick={() => setOpen(false)}
-              className="border-b border-[#8C6D4F]/25 py-4 text-4xl uppercase tracking-wide text-[#EAD8C7] transition-colors hover:text-[#F7E7C4]"
+              className="border-b border-[#8C6D4F]/25 py-4 text-[clamp(1.75rem,8.2vw,2.25rem)] uppercase tracking-wide text-[#EAD8C7] transition-colors hover:text-[#F7E7C4]"
               style={{ fontFamily: "'Bebas Neue', sans-serif" }}
             >
-              {item.name}
+              {item.longName}
             </a>
           ))}
         </nav>

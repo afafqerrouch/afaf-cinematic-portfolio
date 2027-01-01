@@ -1,18 +1,18 @@
 import type { Project } from '../types/project';
 
-// De projecten in de stapelkaarten. Een project toevoegen = een object toevoegen.
+// De cases in de stapelkaarten. Een case toevoegen = een object toevoegen.
 export const projects: Project[] = [
   {
     number: '01',
     title: 'MELT.',
-    category: 'INTERACTIEF WEBCONCEPT',
+    category: 'CONCEPT CASE • LUXE FOOD & CHOCOLADE',
     description:
-      'Een site over chocolade. Terwijl je scrolt, zie je een cacaoboon veranderen in een bonbon. Je bepaalt zelf hoe snel het gaat.',
+      'Interactief productconcept voor luxe chocolatiers en foodmerken. Scrolgestuurde storytelling (336 canvas-frames) die ambacht en kwaliteit voelbaar maakt.',
     url: '/melt/',
     linkLabel: 'BEKIJK LIVE',
     tech: ['JavaScript', 'GSAP', 'ScrollTrigger', 'Lenis', 'Canvas', 'WebP'],
     metrics: [
-      { label: 'TYPE', value: 'Interactief webconcept' },
+      { label: 'TYPE', value: 'Concept case' },
       { label: 'BEWEGING', value: '336 beelden op canvas' },
       { label: 'TOEGANKELIJK', value: 'Stilstaand beeld mogelijk' },
     ],
@@ -20,9 +20,9 @@ export const projects: Project[] = [
   {
     number: '02',
     title: 'Le Grand Chic',
-    category: 'FRONTEND / MOTIONPROTOTYPE',
+    category: 'MOTIONPROTOTYPE • E-LEARNING & MODE',
     description:
-      'Een prototype in het Frans voor een cursus patroontekenen. Er zijn zes modules, elk met een eigen kleur, en de cursusboeken draaien in 3D door het beeld.',
+      'Franstalig prototype voor een online cursus patroontekenen. Zes modules, elk met een eigen kleur, en cursusboeken die in 3D door het beeld draaien.',
     url: '/le-grand-chic/',
     linkLabel: 'BEKIJK PROTOTYPE',
     tech: ['HTML', 'CSS', 'Three.js', 'GSAP'],
@@ -35,14 +35,14 @@ export const projects: Project[] = [
   {
     number: '03',
     title: 'Maandbalans',
-    category: 'WEBAPP / TEAMPROJECT SYNTRA WEST',
+    category: 'WEBAPP & MVP • FINTECH / SAAS',
     description:
-      'Een budgetplanner die ik samen met Jens maakte bij Syntra West. Je ziet wat je deze maand uitgaf en wat er per categorie nog over is. Zit je aan 80% van een budget, dan krijg je een waarschuwing.',
+      'Full-stack webapplicatie gebouwd met TypeScript en Supabase (PostgreSQL) voor realtime financieel beheer, gebruikersauthenticatie en overzichtelijke dashboards.',
     url: 'https://afafqerrouch.github.io/maandbalans-v2/',
     linkLabel: 'BEKIJK LIVE',
     tech: ['TypeScript', 'Tailwind CSS', 'Vite', 'Supabase', 'PostgreSQL'],
     metrics: [
-      { label: 'TYPE', value: 'Webapp' },
+      { label: 'TYPE', value: 'Webapp & MVP' },
       { label: 'TEAM', value: 'Samen met Jens' },
       { label: 'FUNCTIE', value: 'Zoeken en filteren' },
     ],
@@ -50,14 +50,14 @@ export const projects: Project[] = [
   {
     number: '04',
     title: 'Dream Garden',
-    category: 'MOTIONSTUDIE / INTERACTIEF LOOKBOOK',
+    category: 'CONCEPT CASE • FASHION & LOOKBOOK',
     description:
-      'Een oefening met een modecollectie van HIJOY. Het lookbook blijft staan en de beelden schuiven en zoomen terwijl je scrolt. Een bloem met een oog brengt je van het begin naar de collectie.',
+      'Interactief lookbook-concept voor modemerken, uitgewerkt met een collectie van HIJOY. Het lookbook blijft staan terwijl de beelden schuiven en zoomen op het ritme van je scroll.',
     url: '/dream-garden/lookbook',
     linkLabel: 'BEKIJK DEMO',
     tech: ['JavaScript', 'GSAP', 'ScrollTrigger', 'Tailwind CSS'],
     metrics: [
-      { label: 'TYPE', value: 'Motionstudie' },
+      { label: 'TYPE', value: 'Concept case' },
       { label: 'INHOUD', value: 'Drie looks' },
       { label: 'BEWEGING', value: 'Lagen schuiven en zoomen' },
     ],
@@ -65,14 +65,14 @@ export const projects: Project[] = [
   {
     number: '05',
     title: 'Roast & Co.',
-    category: 'FRONTEND / SCHOOLPROJECT',
+    category: 'CONCEPT CASE • HORECA & HOSPITALITY',
     description:
-      'Een website voor een koffiebar in Gent die niet echt bestaat. Eerst volg je een koffieboon tot in het kopje, daarna kan je door het menu bladeren.',
+      'Conceptwebsite voor horeca & hospitality: combineert visuele beleving met een overzichtelijke menukaart en directe reservatieflow. Hier volg je een koffieboon tot in het kopje.',
     url: '/roast-co/',
     linkLabel: 'BEKIJK LIVE',
     tech: ['JavaScript', 'GSAP ScrollTrigger', 'Lenis', 'Tailwind CSS'],
     metrics: [
-      { label: 'TYPE', value: 'Schoolproject' },
+      { label: 'TYPE', value: 'Concept case' },
       { label: 'BEWEGING', value: 'Scrollgestuurd canvas' },
       { label: 'INHOUD', value: 'Menu per categorie' },
     ],
@@ -80,14 +80,14 @@ export const projects: Project[] = [
   {
     number: '06',
     title: 'Tamarind',
-    category: 'FRONTEND / SCROLLANIMATIE',
+    category: 'CONCEPT CASE • HORECA & HOSPITALITY',
     description:
-      'Een website voor een wok & noodle bar. Bovenaan zie je in drie stappen hoe een pad thai gemaakt wordt. Daaronder staan de kaart, reserveren en contact.',
+      'Conceptwebsite voor horeca & hospitality: combineert visuele beleving met een overzichtelijke menukaart en directe reservatieflow. Bovenaan zie je in drie stappen hoe een pad thai ontstaat.',
     url: 'https://syntrawestcloud.be/fullstack/2026/afaf/spaghetti/',
     linkLabel: 'BEKIJK LIVE',
     tech: ['JavaScript', 'GSAP', 'ScrollTrigger', 'Lenis', 'Canvas'],
     metrics: [
-      { label: 'TYPE', value: 'Website' },
+      { label: 'TYPE', value: 'Concept case' },
       { label: 'BEWEGING', value: 'Scrollgestuurd canvas' },
       { label: 'INHOUD', value: 'Kaart en reserveren' },
     ],
@@ -95,14 +95,14 @@ export const projects: Project[] = [
   {
     number: '07',
     title: 'Velaro Aurea GTS',
-    category: 'CONCEPTSITE / LEERPROJECT',
+    category: 'CONCEPT CASE • 360° PRODUCT CONFIGURATOR',
     description:
-      'Een site voor een sportieve SUV die niet echt bestaat. Je kan de wagen ronddraaien, een rijmodus kiezen en zelf een kleur en pakketten uitzoeken. De beelden zijn gerenderd in Blender.',
+      '360° interactieve productconfigurator voor high-end merken. Klanten kiezen realtime kleuren, pakketten en modi — ideaal voor automotive, vastgoed en interieur.',
     url: 'https://syntrawestcloud.be/fullstack/2026/afaf/velaro/',
     linkLabel: 'BEKIJK LIVE',
     tech: ['JavaScript', 'GSAP', 'ScrollTrigger', 'SplitText', 'Lenis', 'Blender'],
     metrics: [
-      { label: 'TYPE', value: 'Leerproject' },
+      { label: 'TYPE', value: 'Concept case' },
       { label: 'INTERACTIE', value: '360° en configurator' },
       { label: 'BEELD', value: 'Gerenderd in Blender' },
     ],

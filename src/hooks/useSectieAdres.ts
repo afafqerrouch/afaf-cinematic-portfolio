@@ -8,7 +8,7 @@ import { navItems } from '../data/navigation';
 // 3. het tabblad krijgt de naam van de sectie.
 // Dit staat niet in de cursus: het gebruikt de History API van de browser (pushState en popstate).
 
-const NAAM = 'Afaf Qerrouech';
+const NAAM = 'AfafTech';
 const START_TITEL = document.title; // de titel uit index.html, voor de startpagina
 const ZOEKTIJD_MS = 4000; // zo lang wachten we tot een sectie geladen is
 

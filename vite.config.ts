@@ -93,7 +93,9 @@ function paginaPerSectie(): Plugin {
       const startpagina = readFileSync(join(dist, 'index.html'), 'utf8');
 
       for (const item of navItems) {
-        const pagina = startpagina.replace(/<title>.*?<\/title>/, `<title>${item.title} · Afaf Qerrouech</title>`);
+        // Een &-teken moet in HTML als &amp; geschreven worden.
+        const titel = item.title.replace(/&/g, '&amp;');
+        const pagina = startpagina.replace(/<title>.*?<\/title>/, `<title>${titel} · AfafTech</title>`);
         writeFileSync(join(dist, `${item.href.slice(1)}.html`), pagina);
       }
     },

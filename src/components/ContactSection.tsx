@@ -1,9 +1,11 @@
 // ContactSection: het contactformulier en de voettekst.
 // Er is geen server. Na "Verstuur" opent het e-mailprogramma van de bezoeker,
 // met het bericht al ingevuld en gericht aan hello@afaftech.be.
+// Het gekozen pakket komt van App: een klik op een knop in "Diensten & pakketten" vult de keuzelijst al in.
 import { useState } from 'react';
 import type { FormEvent } from 'react';
 import { motion } from 'framer-motion';
+import { packageOptions } from '../data/services';
 
 const EMAIL = 'hello@afaftech.be';
 const LINKEDIN = 'https://www.linkedin.com/in/afaf-qerrouech-9548a9139/';
@@ -14,7 +16,12 @@ type ContactForm = {
   message: string;
 };
 
-function ContactSection() {
+type ContactSectionProps = {
+  gekozenPakket: string; // id van het pakket, of '' als er niets gekozen is
+  onKiesPakket: (id: string) => void;
+};
+
+function ContactSection({ gekozenPakket, onKiesPakket }: ContactSectionProps) {
   const [formData, setFormData] = useState<ContactForm>({ name: '', email: '', message: '' });
   const [sent, setSent] = useState(false);
 
@@ -22,8 +29,14 @@ function ContactSection() {
     e.preventDefault();
 
     // encodeURIComponent maakt van spaties en leestekens een veilige tekst voor een link.
-    const subject = encodeURIComponent(`Bericht van ${formData.name} via het portfolio`);
-    const body = encodeURIComponent(`${formData.message}\n\n${formData.name}\n${formData.email}`);
+    // Het label van het gekozen pakket opzoeken, bv. "High-Impact Website (Vanaf € 1.450)".
+    const pakket = packageOptions.find((optie) => optie.id === gekozenPakket);
+    const onderwerp = pakket ? pakket.label : 'Algemene vraag';
+
+    const subject = encodeURIComponent(`Aanvraag van ${formData.name} via afaftech.be: ${onderwerp}`);
+    const body = encodeURIComponent(
+      `Gewenst pakket / onderwerp: ${onderwerp}\n\n${formData.message}\n\n${formData.name}\n${formData.email}`,
+    );
 
     window.location.href = `mailto:${EMAIL}?subject=${subject}&body=${body}`;
     setSent(true);
@@ -64,14 +77,14 @@ function ContactSection() {
                 className="mb-8"
               >
                 <h2
-                  className="text-5xl sm:text-6xl md:text-7xl tracking-tight uppercase leading-[0.85] select-none"
+                  className="text-[clamp(2.3rem,11vw,4.5rem)] lg:text-[clamp(2.8rem,4.1vw,4.4rem)] tracking-tight uppercase leading-[0.85] select-none"
                   style={{ fontFamily: "'Bebas Neue', sans-serif" }}
                 >
                   <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#FFFFFF] via-[#D5CBC0] to-[#605448] drop-shadow-[0_4px_12px_rgba(0,0,0,0.8)]">
-                    STUUR ME
+                    KLAAR VOOR EEN
                   </span>
                   <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#F7E7C4] via-[#C99E5D] to-[#543B1A] drop-shadow-[0_8px_25px_rgba(201,158,93,0.35)]">
-                    EEN BERICHT.
+                    WEBSITE DIE OPVALT?
                   </span>
                 </h2>
               </motion.div>
@@ -80,8 +93,8 @@ function ContactSection() {
                 className="text-xs sm:text-[13px] font-light text-[#A8988B] leading-relaxed max-w-md"
                 style={{ fontFamily: "'Montserrat', sans-serif" }}
               >
-                Zoek je een junior developer of heb je een vraag over een project? Schrijf me gerust, ik antwoord
-                zo snel ik kan.
+                Wil je jouw bedrijf presenteren met een moderne, interactieve website of heb je een idee voor een
+                webapplicatie? Stuur me een bericht voor een vrijblijvend kennismakingsgesprek van 15 minuten.
               </p>
 
               {/* Het adres staat ook leesbaar op de pagina, voor wie geen e-mailprogramma heeft */}
@@ -185,6 +198,29 @@ function ContactSection() {
 
                 <div>
                   <label
+                    htmlFor="contact-pakket"
+                    className="block text-[9.5px] font-mono tracking-[0.2em] uppercase text-[#A98C6E] mb-2"
+                  >
+                    {'// GEWENST PAKKET / ONDERWERP'}
+                  </label>
+                  <select
+                    id="contact-pakket"
+                    value={gekozenPakket}
+                    onChange={(e) => onKiesPakket(e.target.value)}
+                    className="w-full bg-[#120F0C] border border-[#8C6D4F]/30 focus:border-[#D4AF37] text-xs text-white px-4 py-3 outline-none rounded-sm transition-colors [color-scheme:dark]"
+                    style={{ fontFamily: "'Montserrat', sans-serif" }}
+                  >
+                    <option value="">Maak een keuze (optioneel)</option>
+                    {packageOptions.map((optie) => (
+                      <option key={optie.id} value={optie.id}>
+                        {optie.label}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+
+                <div>
+                  <label
                     htmlFor="contact-bericht"
                     className="block text-[9.5px] font-mono tracking-[0.2em] uppercase text-[#A98C6E] mb-2"
                   >
@@ -215,11 +251,11 @@ function ContactSection() {
         </div>
 
         {/* Voettekst */}
-        <div className="pt-16 mt-16 border-t border-[#8C6D4F]/15 flex flex-col sm:flex-row items-center justify-between text-center sm:text-left gap-4">
-          <span className="text-[10px] font-mono tracking-widest text-[#A98C6E] uppercase">
-            PORTFOLIO {'//'} EDITIE 2026
+        <div className="pt-16 mt-16 border-t border-[#8C6D4F]/15 flex flex-col lg:flex-row items-center justify-between text-center lg:text-left gap-4">
+          <span className="text-[10px] font-mono tracking-widest text-[#A98C6E] uppercase leading-relaxed">
+            AfafTech • Creative Frontend Studio | Regio Kortrijk, België • Officiële zakelijke facturatie via Smart.be
           </span>
-          <span className="text-[10px] font-mono text-[#A98C6E]">
+          <span className="text-[10px] font-mono text-[#A98C6E] whitespace-nowrap">
             © {new Date().getFullYear()} • AFAF QERROUECH
           </span>
         </div>
