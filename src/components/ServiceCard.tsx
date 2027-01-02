@@ -38,10 +38,17 @@ function ServiceCard({ pakket, onKiesPakket }: ServiceCardProps) {
       </h3>
 
       <p
-        className="text-4xl sm:text-[2.6rem] tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-[#F7E7C4] via-[#C99E5D] to-[#7A5A2B] mb-4"
+        className="text-4xl sm:text-[2.6rem] tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-[#F7E7C4] via-[#C99E5D] to-[#7A5A2B] mb-1"
         style={{ fontFamily: "'Bebas Neue', sans-serif" }}
       >
         {pakket.price}
+      </p>
+
+      {/* Onder elke prijs staat duidelijk dat de btw er nog bij komt */}
+      <p
+        className="text-[10px] font-mono tracking-[0.2em] uppercase text-[#A8988B] mb-4"
+      >
+        exclusief 21 % btw
       </p>
 
       <p
